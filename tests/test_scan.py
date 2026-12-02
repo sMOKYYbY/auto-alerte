@@ -461,29 +461,36 @@ def test_unlimited_budget_and_roof_required(monkeypatch):
                                                        price=9000, text="Marge"))["reasons"]
 
 
-def test_marktplaats_paging_30_per_page(monkeypatch):
-    """Le site renvoie 30 annonces par page : il faut toutes les pages, pas seulement la première."""
+def test_marktplaats_paging_and_year_slices(monkeypatch):
+    """30 annonces par page, et le site répète les mêmes au-delà de 60 résultats : découpage par année."""
     import types
-    total = 75
+    per_year = {2010: 45, 2011: 70, 2012: 20}
     calls = []
 
     def fake_get(url, params=None, headers=None, method="GET", tries=3):
-        off = int(dict(params)["offset"]); calls.append(off)
-        n = max(0, min(30, total - off))
-        items = [{"itemId": f"m{off + i}", "title": "Volkswagen Golf 2.0 GTI DSG schuifdak",
-                  "priceInfo": {"priceCents": 900000}, "vipUrl": f"/v/x/m{off + i}",
-                  "extendedAttributes": [{"key": "constructionYear", "value": "2011"}]} for i in range(n)]
+        prm = dict(params); off = int(prm["offset"])
+        y = int([v for k, v in params if v.startswith("constructionYear")][0].split(":")[1])
+        y1 = int([v for k, v in params if v.startswith("constructionYear")][0].split(":")[2])
+        total = sum(n for yy, n in per_year.items() if y <= yy <= y1)
+        cap = 60                                    # au-delà, le site renvoie toujours la fin de la liste
+        start = min(off, max(0, min(total, cap) - 30))
+        n = max(0, min(30, total - start))
+        calls.append((y, y1, off))
+        items = [{"itemId": f"m{y}-{y1}-{start + i}", "title": "Volkswagen Golf 2.0 GTI DSG schuifdak",
+                  "priceInfo": {"priceCents": 900000}, "vipUrl": f"/v/x/{start + i}",
+                  "extendedAttributes": [{"key": "constructionYear", "value": str(y)}]} for i in range(n)]
         js = {"listings": items, "totalResultCount": total}
         return types.SimpleNamespace(status_code=200, json=lambda: js, text="")
     monkeypatch.setattr(scan, "get", fake_get)
     monkeypatch.setattr(scan, "pause", lambda: None)
-    monkeypatch.setitem(scan.CONFIG, "models", {"golf6gti": {"years": [2009, 2013]}})
+    monkeypatch.setitem(scan.CONFIG, "models", {"golf6gti": {"years": [2010, 2012]}})
     scan.INCOMPLETE.clear()
-    res, ok = scan.mp_search(40, "Marktplaats")
-    assert len(res) == 75 and calls == [0, 30, 60] and ok and "Marktplaats" not in scan.INCOMPLETE
-    scan.INCOMPLETE.clear()
-    res, ok = scan.mp_search(1, "Marktplaats")                    # balayage rapide : 1 page
-    assert len(res) == 30 and "Marktplaats" in scan.INCOMPLETE    # partiel → pas de « retirées »
+    res, ok = scan.mp_search(40, "Marktplaats")                       # balayage complet : par année
+    assert {(y, y1) for y, y1, _ in calls} == {(2010, 2010), (2011, 2011), (2012, 2012)}
+    assert len(res) == 45 + 60 + 20 and "Marktplaats" in scan.INCOMPLETE     # 2011 dépasse la limite du site
+    calls.clear(); scan.INCOMPLETE.clear()
+    res, ok = scan.mp_search(scan.CONFIG["pages_quick_scan"], "Marktplaats")   # rapide : une seule recherche
+    assert {(y, y1) for y, y1, _ in calls} == {(2010, 2012)} and len(res) == 60
 
 
 def test_negated_tuning_and_golf7_performance():

@@ -579,38 +579,49 @@ def mp_parse(raw, model, site="Marktplaats"):
 
 
 def mp_search(pages, site="Marktplaats"):
+    """Le site ne descend pas au-delà d'environ 300 résultats par recherche (il répète ensuite les mêmes).
+    En balayage complet, on découpe donc par année ; en balayage rapide, une seule recherche (les plus récentes)."""
     S = MP_SITES[site]
     results, ok = [], True
     for model, query, l2 in [q for q in MP_QUERIES if q[0] in active_families()]:
-        offset, total, got = 0, None, 0
-        for page in range(pages):
-            r = get(f"https://{S['host']}/lrp/api/search", params=mp_params(query, l2, offset, years=family_years(model), family=model),
-                    headers={"Accept": "application/json, text/plain, */*",
-                             "Referer": f"https://{S['host']}/", "Sec-Fetch-Mode": "cors",
-                             "Sec-Fetch-Site": "same-origin"})
-            if r is None or r.status_code != 200:
-                log(f"  {site} {query} p{page}: HTTP {getattr(r, 'status_code', 'ERR')}")
-                ok = False
-                break
-            try:
-                data = r.json()
-            except ValueError:
-                log(f"  {site}: réponse non JSON"); ok = False; break
-            items = data.get("listings") or []
-            for raw in items:
-                p = mp_parse(raw, model, site)
-                if p:
-                    results.append(p)
-            total = data.get("totalResultCount")
-            got += len(items)
-            offset += len(items)
-            log(f"  {site} {query} p{page}: {len(items)} annonces (total site {total})")
-            if not items or (total is not None and offset >= total):
-                break
+        y0, y1 = family_years(model)
+        slices = [(y, y) for y in range(y0, y1 + 1)] if pages > CONFIG["pages_quick_scan"] else [(y0, y1)]
+        for years in slices:
+            offset, total, seen = 0, None, set()
+            for page in range(pages):
+                r = get(f"https://{S['host']}/lrp/api/search", params=mp_params(query, l2, offset, years=years, family=model),
+                        headers={"Accept": "application/json, text/plain, */*",
+                                 "Referer": f"https://{S['host']}/", "Sec-Fetch-Mode": "cors",
+                                 "Sec-Fetch-Site": "same-origin"})
+                if r is None or r.status_code != 200:
+                    log(f"  {site} {query} {years} p{page}: HTTP {getattr(r, 'status_code', 'ERR')}")
+                    ok = False
+                    break
+                try:
+                    data = r.json()
+                except ValueError:
+                    log(f"  {site}: réponse non JSON"); ok = False; break
+                items = data.get("listings") or []
+                total = data.get("totalResultCount")
+                new = 0
+                for raw in items:
+                    iid = str(raw.get("itemId", ""))
+                    if iid in seen:
+                        continue
+                    seen.add(iid)
+                    new += 1
+                    p = mp_parse(raw, model, site)
+                    if p:
+                        results.append(p)
+                offset += len(items)
+                if not items or not new or (total is not None and offset >= total):
+                    break
+                pause()
+            log(f"  {site} {query} {years[0]}-{years[1]}: {len(seen)}/{total} annonces")
+            if total and len(seen) < 0.9 * total:
+                INCOMPLETE.add(site)            # balayage partiel : ne pas déclarer d'annonces « retirées »
+                log(f"  {site} {query} {years}: balayage partiel")
             pause()
-        if total and got < 0.9 * total:
-            INCOMPLETE.add(site)            # balayage partiel : ne pas déclarer d'annonces « retirées »
-            log(f"  {site} {query}: {got}/{total} annonces lues (balayage partiel)")
     return results, ok
 
 
@@ -940,7 +951,7 @@ def main():
         state = {"source_status": state.get("source_status", {})}
     state["search_id"] = sid
     first_run = not state.get("bootstrapped")
-    RULES_VERSION = 14
+    RULES_VERSION = 15
     rules_sig = f"{RULES_VERSION}:{json.dumps(CONFIG.get('models') or {}, sort_keys=True)}"
     if state.get("rules_version") != rules_sig:
         state.pop("last_full_sweep", None)
