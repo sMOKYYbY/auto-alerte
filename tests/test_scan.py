@@ -459,3 +459,36 @@ def test_unlimited_budget_and_roof_required(monkeypatch):
     assert c["model"] == "golf6gti" and c["status"] == "match"
     assert "pas de toit ouvrant" in scan.evaluate(base(title="Volkswagen Golf 2.0 GTI DSG", year=2011,
                                                        price=9000, text="Marge"))["reasons"]
+
+
+def test_marktplaats_paging_30_per_page(monkeypatch):
+    """Le site renvoie 30 annonces par page : il faut toutes les pages, pas seulement la première."""
+    import types
+    total = 75
+    calls = []
+
+    def fake_get(url, params=None, headers=None, method="GET", tries=3):
+        off = int(dict(params)["offset"]); calls.append(off)
+        n = max(0, min(30, total - off))
+        items = [{"itemId": f"m{off + i}", "title": "Volkswagen Golf 2.0 GTI DSG schuifdak",
+                  "priceInfo": {"priceCents": 900000}, "vipUrl": f"/v/x/m{off + i}",
+                  "extendedAttributes": [{"key": "constructionYear", "value": "2011"}]} for i in range(n)]
+        js = {"listings": items, "totalResultCount": total}
+        return types.SimpleNamespace(status_code=200, json=lambda: js, text="")
+    monkeypatch.setattr(scan, "get", fake_get)
+    monkeypatch.setattr(scan, "pause", lambda: None)
+    monkeypatch.setitem(scan.CONFIG, "models", {"golf6gti": {"years": [2009, 2013]}})
+    scan.INCOMPLETE.clear()
+    res, ok = scan.mp_search(40, "Marktplaats")
+    assert len(res) == 75 and calls == [0, 30, 60] and ok and "Marktplaats" not in scan.INCOMPLETE
+    scan.INCOMPLETE.clear()
+    res, ok = scan.mp_search(1, "Marktplaats")                    # balayage rapide : 1 page
+    assert len(res) == 30 and "Marktplaats" in scan.INCOMPLETE    # partiel → pas de « retirées »
+
+
+def test_negated_tuning_and_golf7_performance():
+    c = scan.evaluate(base(title="Volkswagen Golf 2.0 GTI DSG schuifdak", year=2011,
+                           text="Marge. Motor en bak zijn nooit gechipt of getuned!"))
+    assert "moteur modifié" not in c["warnings"]
+    c = scan.evaluate(base(title="Volkswagen Golf 2.0 TSI GTI Perf. DSG pano", year=2013, price=16500, text="Marge"))
+    assert "autre version/génération" in c["reasons"]

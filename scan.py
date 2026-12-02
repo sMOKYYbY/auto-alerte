@@ -166,6 +166,18 @@ DAMAGE = RX(r"pour\s*pi[èe]ces|moteur\s*(?:hs|cass[ée])|bo[iî]te\s*(?:hs|cass
             r"start\s*niet|rijdt\s*niet|loopt\s*niet|voor\s*onderdelen|export\s*only|alleen\s*export|"
             r"ketting\s*(?:hoorbaar|rammelt|ratelt)|mechatronic\w*\s*(?:defect|kapot)")
 TUNED = RX(r"stage\s*[123]\b|\bremap\b|chip\s*tun\w*|getuned|gechipt|\b(?:2[6-9]\d|[34]\d{2})\s*\+?\s*(?:pk|ch|cv|hp)\b")
+NEGATION = RX(r"(?:nooit|niet|geen|never|not|jamais|pas|sans|zonder)\W+(?:\w+\W+){0,2}$")
+
+
+def is_tuned(blob):
+    """Moteur reprogrammé, sauf si l'annonce dit le contraire (« nooit getuned », « jamais reprogrammée »)."""
+    for mm in TUNED.finditer(blob):
+        before = blob[max(0, mm.start() - 30):mm.start()]
+        if not NEGATION.search(before):
+            return True
+    return False
+
+
 DIESEL = RX(r"\btdi\b|\bgtd\b|diesel|\bblue\s*tdi\b")
 NO_GEN = RX(r"$^")
 
@@ -237,7 +249,8 @@ MODELS = {
         "exclude": RX(r"gti[\s-]*(?:pakket|pack|look|style|uitvoering|line)|\b1\.[2-9]\s*(?:tsi|fsi|tdi|mpi|i)?\b|golf\s*(?:4|iv)\b|\bmk\s*4\b|sportsvan|golf\s*plus|\bplus\b|cabrio|\bgtd\b|\bgte\b|"
                       r"golf\s*(?:7|8|vii|viii)\b|\bmk\s*[78]\b|variant"),
         "gen_sure": RX(r"golf\s*(?:6|vi)\b|\bmk\s*6\b|edition\s*35|\b155\s*kw\b|\b211\s*(?:pk|ch|hp)\b|\b5k\b"),
-        "gen_wrong": RX(r"golf\s*(?:7|vii|8|viii)\b|\bmk\s*[78]\b|\b(?:162|169)\s*kw\b|\b(?:220|230|245)\s*(?:pk|ch|hp)\b"),
+        "gen_wrong": RX(r"golf\s*(?:7|vii|8|viii)\b|\bmk\s*[78]\b|\b(?:162|169)\s*kw\b|\b(?:220|230|245)\s*(?:pk|ch|hp)\b|"
+                        r"performance|\bperf\.|clubsport|\btcr\b"),
     },
     "golf5gti": {
         "label": "VW Golf 5 GTI", "family": "golf", "petrol_only": True,
@@ -487,7 +500,7 @@ def evaluate(c: dict) -> dict:
 
     if DAMAGE.search(blob):
         warn.append("à réparer / projet ?")
-    if TUNED.search(blob):
+    if is_tuned(blob):
         warn.append("moteur modifié")
 
     c["checks"] = checks
@@ -500,6 +513,8 @@ def evaluate(c: dict) -> dict:
 # --------------------------------------------------------------------------
 # Source 1 : Marktplaats (API JSON du site)
 # --------------------------------------------------------------------------
+INCOMPLETE = set()   # sources dont le dernier balayage n'a pas tout couvert
+
 MP_SITES = {   # même API (Adevinta) pour les Pays-Bas et la Belgique
     "Marktplaats": {"host": "www.marktplaats.nl", "app": "app.marktplaats.nl", "link": "link.marktplaats.nl",
                     "locale": "nl-NL", "prefix": "mp", "country": "NL"},
@@ -567,8 +582,9 @@ def mp_search(pages, site="Marktplaats"):
     S = MP_SITES[site]
     results, ok = [], True
     for model, query, l2 in [q for q in MP_QUERIES if q[0] in active_families()]:
+        offset, total, got = 0, None, 0
         for page in range(pages):
-            r = get(f"https://{S['host']}/lrp/api/search", params=mp_params(query, l2, page * 100, years=family_years(model), family=model),
+            r = get(f"https://{S['host']}/lrp/api/search", params=mp_params(query, l2, offset, years=family_years(model), family=model),
                     headers={"Accept": "application/json, text/plain, */*",
                              "Referer": f"https://{S['host']}/", "Sec-Fetch-Mode": "cors",
                              "Sec-Fetch-Site": "same-origin"})
@@ -585,10 +601,16 @@ def mp_search(pages, site="Marktplaats"):
                 p = mp_parse(raw, model, site)
                 if p:
                     results.append(p)
-            log(f"  {site} {query} p{page}: {len(items)} annonces (total site {data.get('totalResultCount')})")
-            if len(items) < 100:
+            total = data.get("totalResultCount")
+            got += len(items)
+            offset += len(items)
+            log(f"  {site} {query} p{page}: {len(items)} annonces (total site {total})")
+            if not items or (total is not None and offset >= total):
                 break
             pause()
+        if total and got < 0.9 * total:
+            INCOMPLETE.add(site)            # balayage partiel : ne pas déclarer d'annonces « retirées »
+            log(f"  {site} {query}: {got}/{total} annonces lues (balayage partiel)")
     return results, ok
 
 
@@ -698,6 +720,7 @@ def as_search(pages, site="AutoScout24"):
     S = AS_SITES[site]
     results, ok = [], True
     for model, path in [q for q in AS_QUERIES if q[0] in active_families()]:
+        as_total, as_got = None, 0
         for page in range(1, pages + 1):
             r = get(S["base"] + S["lst"] + path, params=as_params(page, years=family_years(model), cy=S["cy"], family=model),
                     headers={"Accept": "text/html"})
@@ -714,10 +737,15 @@ def as_search(pages, site="AutoScout24"):
                 if p:
                     results.append(p)
             total = values_for_keys(data, ["numberOfResults", "totalResults"])
+            as_total = total[0] if total and isinstance(total[0], int) else as_total
+            as_got += len(nodes)
             log(f"  {site} {model} p{page}: {len(nodes)} annonces (total site {total[:1]})")
             if len(nodes) < 15:
                 break
             pause()
+        if as_total and as_got < 0.9 * as_total:
+            INCOMPLETE.add(site)
+            log(f"  {site} {model}: {as_got}/{as_total} annonces lues (balayage partiel)")
     return results, ok
 
 
@@ -898,6 +926,7 @@ def export(db, state):
 # Main
 # --------------------------------------------------------------------------
 def main():
+    INCOMPLETE.clear()
     dry = "--dry-run" in sys.argv
     state = load(DATA / "state.json", {})
     db = load(DATA / "db.json", {})
@@ -911,7 +940,7 @@ def main():
         state = {"source_status": state.get("source_status", {})}
     state["search_id"] = sid
     first_run = not state.get("bootstrapped")
-    RULES_VERSION = 13
+    RULES_VERSION = 14
     rules_sig = f"{RULES_VERSION}:{json.dumps(CONFIG.get('models') or {}, sort_keys=True)}"
     if state.get("rules_version") != rules_sig:
         state.pop("last_full_sweep", None)
@@ -962,7 +991,8 @@ def main():
 
     if full:
         for uid, c in db.items():
-            if uid not in seen_now and c["source"] in [s for s, v in src_status.items() if v.get("ok")]:
+            if uid not in seen_now and c["source"] in [s for s, v in src_status.items() if v.get("ok")] \
+                    and c["source"] not in INCOMPLETE:
                 c["gone"] = True
         state["last_full_sweep"] = NOW_ISO
 
