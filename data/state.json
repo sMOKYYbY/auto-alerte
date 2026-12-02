@@ -2,31 +2,31 @@
  "source_status": {
   "Marktplaats": {
    "fails": 0,
-   "last_count": 279,
-   "last_run": "2026-12-02T15:22:26+00:00",
+   "last_count": 974,
+   "last_run": "2026-12-02T15:26:29+00:00",
    "ok": true
   },
   "AutoScout24": {
    "fails": 0,
    "last_count": 283,
-   "last_run": "2026-12-02T15:22:26+00:00",
+   "last_run": "2026-12-02T15:26:29+00:00",
    "ok": true
   },
   "2dehands": {
    "fails": 0,
-   "last_count": 256,
-   "last_run": "2026-12-02T15:22:26+00:00",
+   "last_count": 471,
+   "last_run": "2026-12-02T15:26:29+00:00",
    "ok": true
   },
   "AutoScout24.be": {
    "fails": 0,
    "last_count": 58,
-   "last_run": "2026-12-02T15:22:26+00:00",
+   "last_run": "2026-12-02T15:26:29+00:00",
    "ok": true
   }
  },
  "search_id": "golf6-golf5gti-polo6",
- "rules_version": "15:{\"golf5gti\": {\"budget\": null, \"max_km\": 200000, \"roof_required\": true, \"vat_required\": false, \"years\": [2004, 2009]}, \"golf6gti\": {\"budget\": null, \"max_km\": 200000, \"roof_required\": true, \"vat_required\": false, \"years\": [2009, 2013]}}",
+ "rules_version": "16:{\"golf5gti\": {\"budget\": null, \"max_km\": 200000, \"roof_required\": true, \"vat_required\": false, \"years\": [2004, 2009]}, \"golf6gti\": {\"budget\": null, \"max_km\": 200000, \"roof_required\": true, \"vat_required\": false, \"years\": [2009, 2013]}}",
  "bootstrapped": true,
  "notified": [
   "2d:m2382421999",
@@ -39,8 +39,11 @@
   "2d:m2461081346",
   "2d:m2461149423",
   "2d:m2461266021",
+  "2d:m2461579812",
   "2d:m2462387703",
   "2d:m2463151626",
+  "2d:m2463727107",
+  "2d:m2463727116",
   "2d:m2464423037",
   "2d:m2464806945",
   "2d:m2465149263",
@@ -62,6 +65,7 @@
   "2d:m2469455835",
   "2d:m2469747471",
   "2d:m2469795809",
+  "2d:m2470417667",
   "2d:m2471162776",
   "2d:m2472007082",
   "as:00afbbc9-8798-4d67-8e71-abbf4c943fe9",
@@ -98,6 +102,7 @@
   "mp:m2429277535",
   "mp:m2433827067",
   "mp:m2439009303",
+  "mp:m2439082669",
   "mp:m2441936525",
   "mp:m2443018990",
   "mp:m2445590151",
@@ -120,10 +125,12 @@
   "mp:m2460559233",
   "mp:m2460590985",
   "mp:m2460633524",
+  "mp:m2460859869",
   "mp:m2460897401",
   "mp:m2460901497",
   "mp:m2460914145",
   "mp:m2461049359",
+  "mp:m2461064996",
   "mp:m2462204167",
   "mp:m2462617052",
   "mp:m2462659352",
@@ -132,6 +139,7 @@
   "mp:m2463102622",
   "mp:m2463303252",
   "mp:m2463360458",
+  "mp:m2463605856",
   "mp:m2463734002",
   "mp:m2463848274",
   "mp:m2464211326",
@@ -167,7 +175,7 @@
   "mp:m2470387858",
   "mp:m2471741073"
  ],
- "last_run": "2026-12-02T15:22:26+00:00",
+ "last_run": "2026-12-02T15:26:29+00:00",
  "sources_bootstrapped": [
   "Marktplaats",
   "AutoScout24",
@@ -183,5 +191,5 @@
   "gti7",
   "polo6"
  ],
- "last_full_sweep": "2026-12-02T15:22:26+00:00"
+ "last_full_sweep": "2026-12-02T15:26:29+00:00"
 }
