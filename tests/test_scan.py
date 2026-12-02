@@ -413,7 +413,7 @@ def with_real_config(fn):
 def test_real_config_only_gti_searched():
     assert set(scan.active_models()) == {"golf6gti", "golf5gti"}
     assert scan.active_families() == ["golf"]
-    assert scan.search_budget_incl("golf") == int(11000 * 1.21 * 1.02)
+    assert scan.search_budget_incl("golf") is None          # budget illimité
     assert scan.family_years("golf") == (2004, 2013)
 
 
@@ -421,16 +421,17 @@ def test_real_config_only_gti_searched():
 def test_real_config_golf6_gti_rules():
     c = scan.evaluate(base(title="Volkswagen Golf 2.0 GTI 155kW DSG 2010 Grijs", year=2010, price=9000,
                            km=158513, seller_type="particulier", text="DSG"))
-    assert c["model"] == "golf6gti" and c["status"] == "match" and c["checks"]["toit"] == "non", c
-    assert scan.evaluate(base(title="Volkswagen Golf 2.0 GTI DSG", year=2011, price=11500,
-                              text="BTW/marge: Marge, DSG"))["status"] == "rejete"   # budget 11 000 €
+    assert c["model"] == "golf6gti" and "pas de toit ouvrant" in c["reasons"]           # toit obligatoire
+    big = scan.evaluate(base(title="Volkswagen Golf 2.0 GTI Edition 35 DSG Panoramadak", year=2012, price=18500,
+                             text="BTW/marge: Marge, DSG"))
+    assert big["status"] == "match"                                                    # pas de plafond de prix
     assert scan.evaluate(base(title="Volkswagen Golf 2.0 GTI", year=2011, price=8000,
                               transmission="Handgeschakeld", text="Marge"))["status"] == "rejete"
     assert scan.evaluate(base(title="Volkswagen Golf 1.4 TSI Highline DSG schuifdak", year=2011,
                               text="Marge"))["reasons"] == ["recherche arrêtée"]
     assert scan.evaluate(base(family="polo", title="Volkswagen Polo 1.0 TSI DSG", year=2019,
                               text="Marge"))["reasons"] == ["recherche arrêtée"]
-    c5 = scan.evaluate(base(title="Volkswagen Golf 2.0 TFSI GTI DSG", year=2007, price=7500, text="Marge"))
+    c5 = scan.evaluate(base(title="Volkswagen Golf 2.0 TFSI GTI DSG schuifdak", year=2007, price=7500, text="Marge"))
     assert c5["model"] == "golf5gti" and c5["status"] == "match"
 
 
@@ -444,3 +445,17 @@ def test_fake_gti_and_tuned_power():
     assert "moteur modifié" in c["warnings"]
     ok = scan.evaluate(base(title="Volkswagen Golf 2.0 GTI 155KW DSG 2010 Grijs", year=2010, price=9000, text="211 pk"))
     assert "moteur modifié" not in ok["warnings"]
+
+
+def test_unlimited_budget_and_roof_required(monkeypatch):
+    monkeypatch.setitem(scan.CONFIG, "models", {
+        "golf6gti": {"years": [2009, 2013], "max_km": 200000, "budget": None, "vat_required": False, "roof_required": True},
+        "golf5gti": {"years": [2004, 2009], "max_km": 200000, "budget": None, "vat_required": False, "roof_required": True}})
+    assert scan.search_budget_incl("golf") is None
+    assert not any("PriceCents" in v for _, v in scan.mp_params("golf", 157, 0, family="golf"))
+    assert "priceto" not in scan.as_params(1, family="golf")
+    c = scan.evaluate(base(title="Volkswagen Golf 2.0 GTI Edition 35 DSG Panoramadak", year=2012, price=16950,
+                           text="BTW/marge: Marge"))
+    assert c["model"] == "golf6gti" and c["status"] == "match"
+    assert "pas de toit ouvrant" in scan.evaluate(base(title="Volkswagen Golf 2.0 GTI DSG", year=2011,
+                                                       price=9000, text="Marge"))["reasons"]

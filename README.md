@@ -7,8 +7,8 @@ des annonces et t'envoie un **WhatsApp** à chaque nouvelle annonce qui colle à
 
 | Modèle | Années | Km max | Budget | Boîte | Toit ouvrant |
 |---|---|---|---|---|---|
-| Golf 6 GTI | 2009–2013 | 200 000 | 11 000 € | DSG | un plus, pas obligatoire |
-| Golf 5 GTI | 2004–2009 | 200 000 | 11 000 € | DSG | un plus, pas obligatoire |
+| Golf 6 GTI | 2009–2013 | 200 000 | illimité | DSG | obligatoire |
+| Golf 5 GTI | 2004–2009 | 200 000 | illimité | DSG | obligatoire |
 
 Budget = coût réel : prix HT si la TVA est récupérable (⭐), sinon prix affiché (marge ou particulier).
 Les autres recherches (Golf 7.5, GTI 7.5, A3, Golf 6, Polo 6) restent dans le code : il suffit de les remettre dans `models` pour les relancer.

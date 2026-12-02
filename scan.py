@@ -310,6 +310,8 @@ def search_budget_incl(family=None):
     """Plafond TTC envoyé aux sites pour une famille : budget HT le plus haut, TVA comprise, + 2 %."""
     tops = [profile(k)["budget"] for k in active_models() if family in (None, MODELS[k]["family"])] or \
            [profile(k)["budget"] for k in MODELS]
+    if any(t is None for t in tops):
+        return None                     # budget illimité ("budget": null) : pas de plafond de prix
     return int(max(tops) * (1 + CONFIG["vat_rate"]) * 1.02)
 
 
@@ -471,7 +473,7 @@ def evaluate(c: dict) -> dict:
         cost = price
     else:
         cost = price_ht if not c.get("detail_done") else price
-        if c.get("detail_done") and price and price_ht and price_ht <= budget < price:
+        if budget and c.get("detail_done") and price and price_ht and price_ht <= budget < price:
             cost = price_ht
             warn.append("dans le budget seulement si TVA récupérable")
     c["cost"] = cost
@@ -480,7 +482,7 @@ def evaluate(c: dict) -> dict:
         reasons.append("prix inconnu")
     elif price < 1500:
         reasons.append("prix anormal (pièces ?)")
-    elif cost and cost > budget:
+    elif budget and cost and cost > budget:
         reasons.append(f"budget : {cost:,} €".replace(",", "."))
 
     if DAMAGE.search(blob):
@@ -519,8 +521,7 @@ def mp_params(query, l2, offset, limit=100, years=None, family=None):
         ("l1CategoryId", "91"), ("l2CategoryIds[]", str(l2)),
         ("attributeRanges[]", f"constructionYear:{y0}:{y1}"),
         ("attributeRanges[]", f"mileage::{family_max_km(family)}"),
-        ("attributeRanges[]", f"PriceCents::{max_incl * 100}"),
-    ]
+    ] + ([("attributeRanges[]", f"PriceCents::{max_incl * 100}")] if max_incl else [])
 
 
 def mp_attrs(raw):
@@ -634,8 +635,8 @@ def as_params(page, years=None, cy="NL", family=None):
     y0, y1 = years or (CONFIG.get("year_min", 2000), CONFIG.get("year_max", 2030))
     return {"atype": "C", "cy": cy, "ustate": "N,U", "damaged_listing": "exclude",
             "fregfrom": y0, "fregto": y1,
-            "kmto": family_max_km(family), "priceto": max_incl, "gear": "A",
-            "sort": "age", "desc": "1", "page": page}
+            "kmto": family_max_km(family), "gear": "A",
+            "sort": "age", "desc": "1", "page": page, **({"priceto": max_incl} if max_incl else {})}
 
 
 def next_data(html):
@@ -911,13 +912,14 @@ def main():
     state["search_id"] = sid
     first_run = not state.get("bootstrapped")
     RULES_VERSION = 13
-    if state.get("rules_version") != RULES_VERSION:
+    rules_sig = f"{RULES_VERSION}:{json.dumps(CONFIG.get('models') or {}, sort_keys=True)}"
+    if state.get("rules_version") != rules_sig:
         state.pop("last_full_sweep", None)
         for c in db.values():
             if c.get("detail_done") and not c.get("text") and not c.get("gone"):
                 c["detail_done"] = False        # texte effacé par une ancienne version : à relire une fois
             c["needs_eval"] = True          # toutes les annonces sont réévaluées avec les nouvelles règles
-        state["rules_version"] = RULES_VERSION
+        state["rules_version"] = rules_sig
 
     last_full = state.get("last_full_sweep")
     hours_since = (NOW - datetime.fromisoformat(last_full)).total_seconds() / 3600 if last_full else 1e9

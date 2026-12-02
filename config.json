@@ -9,9 +9,9 @@
         2013
       ],
       "max_km": 200000,
-      "budget": 11000,
+      "budget": null,
       "vat_required": false,
-      "roof_required": false
+      "roof_required": true
     },
     "golf5gti": {
       "years": [
@@ -19,12 +19,12 @@
         2009
       ],
       "max_km": 200000,
-      "budget": 11000,
+      "budget": null,
       "vat_required": false,
-      "roof_required": false
+      "roof_required": true
     }
   },
-  "_models_aide": "Seuls les modèles listés ici sont recherchés. Modèles possibles : golf6gti, golf5gti, golf6, golf7, gti7, a3, polo6. budget = coût max (HT si TVA récupérable, sinon prix affiché) ; vat_required true = TVA récupérable obligatoire ; roof_required false = toit ouvrant pas obligatoire",
+  "_models_aide": "Seuls les modèles listés ici sont recherchés. Modèles possibles : golf6gti, golf5gti, golf6, golf7, gti7, a3, polo6. budget = coût max (null = illimité) (HT si TVA récupérable, sinon prix affiché) ; vat_required true = TVA récupérable obligatoire ; roof_required false = toit ouvrant pas obligatoire",
   "interior_probable_ok": true,
   "notify_statuses": [
     "match",
