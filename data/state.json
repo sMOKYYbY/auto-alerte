@@ -3,25 +3,25 @@
   "Marktplaats": {
    "fails": 0,
    "last_count": 30,
-   "last_run": "2026-12-01T18:05:26+00:00",
+   "last_run": "2026-12-02T15:02:34+00:00",
    "ok": true
   },
   "AutoScout24": {
    "fails": 0,
-   "last_count": 119,
-   "last_run": "2026-12-01T18:05:26+00:00",
+   "last_count": 243,
+   "last_run": "2026-12-02T15:02:34+00:00",
    "ok": true
   },
   "2dehands": {
    "fails": 0,
    "last_count": 30,
-   "last_run": "2026-12-01T18:05:26+00:00",
+   "last_run": "2026-12-02T15:02:34+00:00",
    "ok": true
   },
   "AutoScout24.be": {
    "fails": 0,
-   "last_count": 56,
-   "last_run": "2026-12-01T18:05:26+00:00",
+   "last_count": 53,
+   "last_run": "2026-12-02T15:02:34+00:00",
    "ok": true
   }
  },
@@ -68,12 +68,21 @@
   "as:1f02a4db-9ad8-4e86-afb5-de24dc6d975c",
   "as:2ff91322-4251-4ea4-9348-174a2c527d9a",
   "as:30a11c3e-c87b-4b3e-8782-0e28902c62ff",
+  "as:3c70c510-bd20-4b7f-89c8-4e0d1662498a",
+  "as:47f885c6-0615-4ab1-94e0-741d67f0d0da",
+  "as:4c6c3be2-6385-4943-9015-e7851f770fc8",
   "as:52c8f20b-03d6-467a-94b9-196516d0ea64",
   "as:5c99ee59-8847-4f6a-ac6b-cb5404c55b2b",
   "as:6374f5ea-303e-41af-b6f1-9f8075cce451",
   "as:7791735e-f6b0-45d5-9a9e-1c9f1c4da023",
+  "as:898c5501-b586-4e56-b65d-cd8edcf02853",
+  "as:928ac879-0e73-45b7-8a6a-b90f396fe621",
+  "as:a18faf24-9ad8-4690-b4fa-d69cbebdc067",
+  "as:a626e6da-d9af-41be-aba5-3ed1bd67539b",
+  "as:a88dc383-0fc7-4260-9148-e6076be6b288",
   "as:ccb8c72a-8cc0-49f3-bd85-1e399085ce83",
   "as:e75de6a0-5d28-484c-97b7-6966decaf394",
+  "as:efab1952-4332-4856-8285-0749cf2940a6",
   "as:f6ec2e20-a9c5-48cf-931f-054f65df12f1",
   "asbe:2e561407-0427-4527-8bea-e47afd7031c6",
   "asbe:688fdd3c-1ed4-4b4f-ac44-69480c27de0e",
@@ -149,7 +158,7 @@
   "mp:m2470387858",
   "mp:m2471741073"
  ],
- "last_run": "2026-12-01T18:05:26+00:00",
+ "last_run": "2026-12-02T15:02:34+00:00",
  "sources_bootstrapped": [
   "Marktplaats",
   "AutoScout24",
@@ -165,5 +174,5 @@
   "gti7",
   "polo6"
  ],
- "last_full_sweep": "2026-12-01T18:05:26+00:00"
+ "last_full_sweep": "2026-12-02T15:02:34+00:00"
 }
