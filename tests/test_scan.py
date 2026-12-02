@@ -468,7 +468,8 @@ def test_marktplaats_paging_and_year_slices(monkeypatch):
     calls = []
 
     def fake_get(url, params=None, headers=None, method="GET", tries=3):
-        prm = dict(params); off = int(prm["offset"])
+        prm = dict(params); lim = int(prm["limit"])
+        off = (int(prm["offset"]) // lim) * 30               # le site : page = offset ÷ limit, 30 annonces par page
         y = int([v for k, v in params if v.startswith("constructionYear")][0].split(":")[1])
         y1 = int([v for k, v in params if v.startswith("constructionYear")][0].split(":")[2])
         total = sum(n for yy, n in per_year.items() if y <= yy <= y1)

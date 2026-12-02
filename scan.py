@@ -526,7 +526,10 @@ MP_VIP = "https://app.marktplaats.nl/app/vip/v4/item/{}"
 MP_QUERIES = [("golf", "golf", 157), ("polo", "polo", 157), ("a3", "a3", 93)]  # (famille, requête, l2CategoryId : 157 VW, 93 Audi)
 
 
-def mp_params(query, l2, offset, limit=100, years=None, family=None):
+MP_PAGE = 30   # le site renvoie 30 annonces par page et calcule la page comme offset ÷ limit
+
+
+def mp_params(query, l2, offset, limit=MP_PAGE, years=None, family=None):
     max_incl = search_budget_incl(family)
     y0, y1 = years or (CONFIG.get("year_min", 2000), CONFIG.get("year_max", 2030))
     return [
@@ -589,7 +592,7 @@ def mp_search(pages, site="Marktplaats"):
         for years in slices:
             offset, total, seen = 0, None, set()
             for page in range(pages):
-                r = get(f"https://{S['host']}/lrp/api/search", params=mp_params(query, l2, offset, years=years, family=model),
+                r = get(f"https://{S['host']}/lrp/api/search", params=mp_params(query, l2, offset, limit=MP_PAGE, years=years, family=model),
                         headers={"Accept": "application/json, text/plain, */*",
                                  "Referer": f"https://{S['host']}/", "Sec-Fetch-Mode": "cors",
                                  "Sec-Fetch-Site": "same-origin"})
@@ -951,7 +954,7 @@ def main():
         state = {"source_status": state.get("source_status", {})}
     state["search_id"] = sid
     first_run = not state.get("bootstrapped")
-    RULES_VERSION = 15
+    RULES_VERSION = 16
     rules_sig = f"{RULES_VERSION}:{json.dumps(CONFIG.get('models') or {}, sort_keys=True)}"
     if state.get("rules_version") != rules_sig:
         state.pop("last_full_sweep", None)
