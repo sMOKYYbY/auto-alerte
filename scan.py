@@ -392,7 +392,7 @@ COLOR_FIELD = [
 ]
 AS_URL_COLOR = RX(r'-(?:benzine|diesel|elektrisch|hybride|lpg|overige|essence)-([a-z]+)-cat_')
 COLOR_ALIASES = {
-    "blanc": r"\b(?:wit|witte|white|blanc|blanche|wei(?:ss|ß)e?|bianco|blanco)\b",
+    "blanc": r"(?:\b|candy|parelmoer|pearl)(?:wit|witte|white|blanc|blanche|wei(?:ss|ß)e?|bianco|blanco)\b",
     "noir": r"\b(?:zwart|zwarte|black|noir|noire|schwarz|nero)\b",
     "gris": r"\b(?:grijs|grijze|grey|gray|gris|grau|zilver|silver|argent)\b",
     "rouge": r"\b(?:rood|rode|red|rouge|rot|rosso)\b",
@@ -416,7 +416,8 @@ def find_color(c, blob):
     for rx in COLOR_FIELD:
         mm = rx.search(blob)
         if mm and mm.group(1).strip():
-            return mm.group(1).strip()
+            v = re.split(r"\s{2,}", mm.group(1).strip())[0].split()[:3]
+            return " ".join(v)
     mm = AS_URL_COLOR.search(c.get("url") or "")
     if mm:
         return mm.group(1)
@@ -1028,7 +1029,7 @@ def main():
         state = {"source_status": state.get("source_status", {})}
     state["search_id"] = sid
     first_run = not state.get("bootstrapped")
-    RULES_VERSION = 17
+    RULES_VERSION = 18
     rules_sig = f"{RULES_VERSION}:{json.dumps(CONFIG.get('models') or {}, sort_keys=True)}"
     if state.get("rules_version") != rules_sig:
         state.pop("last_full_sweep", None)
