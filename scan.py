@@ -116,6 +116,7 @@ def key_snippets(text: str, limit: int = 1500) -> str:
     pats = [ROOF, AUTO, MANUAL, VAT_FIELD, VAT_YES, VAT_NO, DIESEL, DAMAGE, TUNED, R_LINE_INTERIOR, S_LINE_INTERIOR,
             RX(r"r[\s-]?line|s[\s-]?line|\bgti\b|exterieur|interieur")] + EXCL_PRICE
     pats += [m["gen_sure"] for m in MODELS.values()] + [m["gen_wrong"] for m in MODELS.values()]
+    pats += DOORS_FIELD + COLOR_FIELD + [DOORS_TEXT]
     spans = []
     for rx in pats:
         for mm in rx.finditer(text):
@@ -376,6 +377,53 @@ def vat_status(c, blob):
     return "non indiqué"
 
 
+# Carrosserie : nombre de portes et couleur (champs structurés d'abord, puis titre)
+DOORS_FIELD = [
+    RX(r'"numberOfDoors"[^{}]{0,120}?"value":\s*"?(\d)'),
+    RX(r'"(?:doors|doorCount|numberOfDoors)"\s*:\s*"?(\d)'),
+    RX(r'(?:aantal\s*deuren|nombre\s*de\s*portes|deuren|portes|doors)\s*:\s*(\d)\b'),
+]
+DOORS_TITLE = RX(r'\b([2-5])[\s-]*(?:deurs|deur|drs|dr|d|portes?|p|doors?)\b')
+DOORS_TEXT = RX(r'\b([2-5])[\s-]*(?:deurs|deur|drs|portes|doors)\b')
+COLOR_FIELD = [
+    RX(r'"key":\s*"color"[^{}]{0,80}?"value":\s*"([^"]{2,40})"'),
+    RX(r'"(?:bodyColou?r|bodyColorOriginal|exteriorColou?r)"\s*:\s*"([^"]{2,40})"'),
+    RX(r'(?<![\w-])(?:kleur|lakkleur|carrosseriekleur|couleur(?:\s*ext[ée]rieure?)?|colou?r)\s*:\s*([^\n|,;:"]{2,40})'),
+]
+AS_URL_COLOR = RX(r'-(?:benzine|diesel|elektrisch|hybride|lpg|overige|essence)-([a-z]+)-cat_')
+COLOR_ALIASES = {
+    "blanc": r"\b(?:wit|witte|white|blanc|blanche|wei(?:ss|ß)e?|bianco|blanco)\b",
+    "noir": r"\b(?:zwart|zwarte|black|noir|noire|schwarz|nero)\b",
+    "gris": r"\b(?:grijs|grijze|grey|gray|gris|grau|zilver|silver|argent)\b",
+    "rouge": r"\b(?:rood|rode|red|rouge|rot|rosso)\b",
+    "bleu": r"\b(?:blauw|blauwe|blue|bleu|blau)\b",
+}
+TITLE_COLOR = RX(r"\b(wit|witte|white|blanc(?:he)?|candy\s*white|zwart|black|noir|grijs|grey|gris|rood|red|rouge|blauw|blue|bleu|zilver|silver)\b")
+
+
+def find_doors(c, blob):
+    for rx in DOORS_FIELD:
+        mm = rx.search(blob)
+        if mm:
+            return int(mm.group(1))
+    found = {int(x) for x in DOORS_TITLE.findall(c.get("title", ""))}
+    if len(found) != 1:      # description : seulement si une seule valeur, sans ambiguïté
+        found = found or {int(x) for x in DOORS_TEXT.findall(blob)}
+    return found.pop() if len(found) == 1 else c.get("doors")
+
+
+def find_color(c, blob):
+    for rx in COLOR_FIELD:
+        mm = rx.search(blob)
+        if mm and mm.group(1).strip():
+            return mm.group(1).strip()
+    mm = AS_URL_COLOR.search(c.get("url") or "")
+    if mm:
+        return mm.group(1)
+    mm = TITLE_COLOR.search(c.get("title", ""))
+    return mm.group(1) if mm else c.get("color")
+
+
 def evaluate(c: dict) -> dict:
     """Ajoute à c : checks, status ('match' | 'a_verifier' | 'rejete'), reasons, price_ht, cost."""
     title = c.get("title", "")
@@ -451,6 +499,22 @@ def evaluate(c: dict) -> dict:
     checks["toit"] = "oui" if roof else "non"
     if not roof and prof.get("roof_required", True):
         reasons.append("pas de toit ouvrant")
+
+    # Portes et couleur (écartée seulement si l'annonce le dit ; inconnu = gardée)
+    c["doors"] = find_doors(c, blob)
+    c["color"] = find_color(c, blob)
+    min_doors = prof.get("min_doors")
+    if c["doors"]:
+        checks["portes"] = "5" if c["doors"] >= 4 else "3"
+        if min_doors and c["doors"] < min_doors - 1:   # 4/5 portes = 5 portes ; 2/3 = 3 portes
+            reasons.append("3 portes")
+    else:
+        checks["portes"] = "?"
+    checks["couleur"] = c["color"] or "?"
+    for name in prof.get("exclude_colors") or []:
+        if c["color"] and re.search(COLOR_ALIASES.get(name.lower(), re.escape(name)), c["color"], re.I):
+            reasons.append(f"couleur {c['color'].lower()}")
+            break
 
     # Intérieur R-Line / S line (Golf 7.5 et A3 ; GTI : de série)
     if "interior_yes" in m:
@@ -778,6 +842,14 @@ def as_detail(c):
         parts.append(json.dumps(eq, ensure_ascii=False))
     for v in values_for_keys(det, ["modelVersionInput", "transmission", "transmissionType", "gearbox"]):
         parts.append(str(v))
+    for v in values_for_keys(det, ["doors", "numberOfDoors", "doorCount"]):
+        if isinstance(v, (int, str)) and str(v).strip()[:1].isdigit():
+            parts.append(f"Aantal deuren: {str(v).strip()[:1]}")
+            break
+    for v in values_for_keys(det, ["bodyColor", "bodyColour", "bodyColorOriginal"]):
+        if isinstance(v, str) and v.strip():
+            parts.append(f"Kleur: {v.strip()}")
+            break
     flags = [v for v in values_for_keys(det, ["taxDeductible", "vatDeductible", "isVatDeductible"])
              if isinstance(v, bool)]
     vat_flag = True if True in flags else (False if flags else None)
@@ -895,7 +967,9 @@ def notif_text(c, prefix):
         c.get("title", "")[:90],
         price_line(c) + deal_s,
         f"📅 {c.get('first_reg') or c.get('year')} · 🛣️ {fmt_eur(c.get('km'))} km",
-        f"Toit {ck.get('toit')} · Auto {ck.get('auto')}" + (f" · Intérieur {ck['interieur']}" if ck.get("interieur") else "")
+        f"Toit {ck.get('toit')} · Auto {ck.get('auto')} · {ck.get('portes') or '?'} portes"
+        + (f" · {ck['couleur']}" if ck.get("couleur") not in (None, "?") else "")
+        + (f" · Intérieur {ck['interieur']}" if ck.get("interieur") else "")
         + f" · TVA {ck.get('tva')}",
     ]
     if c.get("warnings"):
@@ -954,7 +1028,7 @@ def main():
         state = {"source_status": state.get("source_status", {})}
     state["search_id"] = sid
     first_run = not state.get("bootstrapped")
-    RULES_VERSION = 16
+    RULES_VERSION = 17
     rules_sig = f"{RULES_VERSION}:{json.dumps(CONFIG.get('models') or {}, sort_keys=True)}"
     if state.get("rules_version") != rules_sig:
         state.pop("last_full_sweep", None)
@@ -962,6 +1036,8 @@ def main():
             if c.get("detail_done") and not c.get("text") and not c.get("gone"):
                 c["detail_done"] = False        # texte effacé par une ancienne version : à relire une fois
             c["needs_eval"] = True          # toutes les annonces sont réévaluées avec les nouvelles règles
+            if c.get("status") in ("match", "a_verifier") and not c.get("gone") and not c.get("body_read"):
+                c["detail_done"] = False    # relire la fiche une fois pour les portes / la couleur
         state["rules_version"] = rules_sig
 
     last_full = state.get("last_full_sweep")
@@ -1030,7 +1106,7 @@ def main():
             c["detail_done"] = False
         evaluate(c)
         hard = [r for r in c["reasons"] if r.startswith(("année", "autre version", "Variant", "modèle"))
-                or "km" in r or r.startswith(("budget", "diesel", "Golf 5", "recherche arrêtée"))
+                or "km" in r or r.startswith(("budget", "diesel", "Golf 5", "recherche arrêtée", "3 portes", "couleur"))
                 or (r == "pas automatique" and c.get("transmission"))]
         if not c["detail_done"] and not hard:
             queue.append(c)
@@ -1053,6 +1129,7 @@ def main():
             c["text"] = clean_text((c.get("text", "") + "\n" + txt)[:30000])
             c["vat_flag"] = flag
             c["detail_done"] = True
+            c["body_read"] = True
             c["needs_eval"] = False
             c.pop("detail_tries", None)
             evaluate(c)
@@ -1163,7 +1240,10 @@ def main():
         elif c.get("detail_done") and soft:
             c["text"] = key_snippets(c.get("text") or "")      # assez pour réévaluer sans relire la fiche
         else:
-            c["text"] = (c.get("text") or "")[:5000]
+            # début de la fiche + passages utiles de la suite (sinon le toit, listé loin dans les options,
+            # disparaît et une réévaluation plus tard — baisse de prix — écarterait l'annonce à tort)
+            t = c.get("text") or ""
+            c["text"] = t if len(t) <= 5000 else t[:5000] + " … " + key_snippets(t[5000:], 3000)
     state["last_run"] = NOW_ISO
     save(DATA / "db.json", db)
     save(DATA / "state.json", state)

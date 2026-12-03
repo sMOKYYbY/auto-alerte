@@ -11,7 +11,11 @@
       "max_km": 200000,
       "budget": null,
       "vat_required": false,
-      "roof_required": true
+      "roof_required": true,
+      "min_doors": 5,
+      "exclude_colors": [
+        "blanc"
+      ]
     },
     "golf5gti": {
       "years": [
@@ -21,7 +25,11 @@
       "max_km": 200000,
       "budget": null,
       "vat_required": false,
-      "roof_required": true
+      "roof_required": true,
+      "min_doors": 5,
+      "exclude_colors": [
+        "blanc"
+      ]
     }
   },
   "_models_aide": "Seuls les modèles listés ici sont recherchés. Modèles possibles : golf6gti, golf5gti, golf6, golf7, gti7, a3, polo6. budget = coût max (null = illimité) (HT si TVA récupérable, sinon prix affiché) ; vat_required true = TVA récupérable obligatoire ; roof_required false = toit ouvrant pas obligatoire",
@@ -38,5 +46,6 @@
     1.5,
     3.5
   ],
-  "dashboard_url": "https://smokyyby.github.io/auto-alerte/"
+  "dashboard_url": "https://smokyyby.github.io/auto-alerte/",
+  "_models_aide_carrosserie": "min_doors 5 = écarte les 3 portes ; exclude_colors = couleurs écartées (blanc, noir, gris, rouge, bleu). Écartée seulement si l'annonce l'indique ; inconnu = gardée."
 }

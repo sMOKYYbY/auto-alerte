@@ -5,10 +5,12 @@ des annonces et t'envoie un **WhatsApp** à chaque nouvelle annonce qui colle à
 
 **Critères (modifiables dans `config.json` → `models`)**
 
-| Modèle | Années | Km max | Budget | Boîte | Toit ouvrant |
-|---|---|---|---|---|---|
-| Golf 6 GTI | 2009–2013 | 200 000 | illimité | DSG | obligatoire |
-| Golf 5 GTI | 2004–2009 | 200 000 | illimité | DSG | obligatoire |
+| Modèle | Années | Km max | Budget | Boîte | Toit ouvrant | Carrosserie |
+|---|---|---|---|---|---|---|
+| Golf 6 GTI | 2009–2013 | 200 000 | illimité | DSG | obligatoire | 5 portes, pas blanche |
+| Golf 5 GTI | 2004–2009 | 200 000 | illimité | DSG | obligatoire | 5 portes, pas blanche |
+
+Portes et couleur : l'annonce n'est écartée que si elle indique 3 portes ou blanc ; si rien n'est indiqué, elle reste (« portes ? »).
 
 Budget = coût réel : prix HT si la TVA est récupérable (⭐), sinon prix affiché (marge ou particulier).
 Les autres recherches (Golf 7.5, GTI 7.5, A3, Golf 6, Polo 6) restent dans le code : il suffit de les remettre dans `models` pour les relancer.

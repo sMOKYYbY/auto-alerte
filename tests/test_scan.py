@@ -500,3 +500,32 @@ def test_negated_tuning_and_golf7_performance():
     assert "moteur modifié" not in c["warnings"]
     c = scan.evaluate(base(title="Volkswagen Golf 2.0 TSI GTI Perf. DSG pano", year=2013, price=16500, text="Marge"))
     assert "autre version/génération" in c["reasons"]
+
+
+@with_real_config
+def test_three_doors_and_white_rejected_unknown_kept():
+    t = "Volkswagen Golf 2.0 GTI DSG schuifdak"
+    mp = lambda doors, color: ('[{"key": "color", "label": "Kleur", "value": "%s", "dataType": "String"}, '
+                               '{"key": "numberOfDoors", "label": "Aantal deuren", "value": "%s"}]' % (color, doors))
+    ok = scan.evaluate(base(title=t, year=2011, text="Marge " + mp(5, "Grijs")))
+    assert ok["status"] == "match" and ok["checks"]["portes"] == "5" and ok["doors"] == 5, ok
+    three = scan.evaluate(base(title=t, year=2011, text="Marge " + mp(3, "Zwart")))
+    assert three["status"] == "rejete" and "3 portes" in three["reasons"]
+    white = scan.evaluate(base(title=t, year=2011, text="Marge " + mp(5, "Wit")))
+    assert white["status"] == "rejete" and any(r.startswith("couleur") for r in white["reasons"])
+    # 2dehands (texte du vendeur), titre, URL AutoScout24
+    assert scan.evaluate(base(title=t, year=2011, text="Marge\nKleur:  Candy wit \nInterieurkleur: Black"))["status"] == "rejete"
+    assert scan.evaluate(base(title=t + " 3-deurs", year=2011, text="Marge"))["status"] == "rejete"
+    assert scan.evaluate(base(title=t, year=2011, text="Marge",
+                              url="https://www.autoscout24.nl/aanbod/volkswagen-golf-2-0-gti-benzine-wit-cat_ma74-1"))["status"] == "rejete"
+    # inconnu : gardée ; « 3D navigatie » ou « witte stiksels » ne comptent pas
+    unk = scan.evaluate(base(title=t, year=2011, text="Marge, 3D navigatie, witte stiksels, interieurkleur: wit"))
+    assert unk["status"] == "match" and unk["checks"]["portes"] == "?", unk
+    # 4/5 portes = 5 portes
+    assert scan.evaluate(base(title=t + " 4/5 deurs", year=2011, text="Marge " + mp(4, "Zwart")))["status"] == "match"
+
+
+def test_trimmed_text_keeps_roof_for_later_reevaluation():
+    long = "x " * 3000 + ' {"key": "options", "value": "Elektrisch schuifdak"} ' + "y " * 500
+    kept = long[:5000] + " … " + scan.key_snippets(long[5000:], 3000)
+    assert scan.ROOF.search(kept)
