@@ -2,26 +2,26 @@
  "source_status": {
   "Marktplaats": {
    "fails": 0,
-   "last_count": 1003,
-   "last_run": "2026-12-12T03:30:17+00:00",
+   "last_count": 860,
+   "last_run": "2026-12-12T18:55:17+00:00",
    "ok": true
   },
   "AutoScout24": {
    "fails": 0,
-   "last_count": 289,
-   "last_run": "2026-12-12T03:30:17+00:00",
+   "last_count": 290,
+   "last_run": "2026-12-12T18:55:17+00:00",
    "ok": true
   },
   "2dehands": {
    "fails": 0,
-   "last_count": 474,
-   "last_run": "2026-12-12T03:30:17+00:00",
+   "last_count": 491,
+   "last_run": "2026-12-12T18:55:17+00:00",
    "ok": true
   },
   "AutoScout24.be": {
    "fails": 0,
    "last_count": 63,
-   "last_run": "2026-12-12T03:30:17+00:00",
+   "last_run": "2026-12-12T18:55:17+00:00",
    "ok": true
   }
  },
@@ -70,6 +70,7 @@
   "2d:m2472007082",
   "2d:m2475518114",
   "2d:m2475518117",
+  "2d:m2476315059",
   "as:00afbbc9-8798-4d67-8e71-abbf4c943fe9",
   "as:17908df5-ea6a-45e4-b469-a5f7f0de2dbd",
   "as:1f02a4db-9ad8-4e86-afb5-de24dc6d975c",
@@ -181,7 +182,7 @@
   "mp:m2475283286",
   "mp:m2475402707"
  ],
- "last_run": "2026-12-12T03:30:17+00:00",
+ "last_run": "2026-12-12T18:55:17+00:00",
  "sources_bootstrapped": [
   "Marktplaats",
   "AutoScout24",
@@ -197,5 +198,5 @@
   "gti7",
   "polo6"
  ],
- "last_full_sweep": "2026-12-12T03:30:17+00:00"
+ "last_full_sweep": "2026-12-12T18:55:17+00:00"
 }
