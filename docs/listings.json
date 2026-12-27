@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:58:01+00:00",
+ "updated": "2026-12-27T18:45:38+00:00",
  "config": {
   "search_id": "golf6-golf5gti-polo6",
   "vat_rate": 0.21,
@@ -51,26 +51,26 @@
  "sources": {
   "Marktplaats": {
    "fails": 0,
-   "last_count": 1002,
-   "last_run": "2026-12-27T13:58:01+00:00",
+   "last_count": 90,
+   "last_run": "2026-12-27T18:45:38+00:00",
    "ok": true
   },
   "AutoScout24": {
    "fails": 0,
-   "last_count": 272,
-   "last_run": "2026-12-27T13:58:01+00:00",
+   "last_count": 60,
+   "last_run": "2026-12-27T18:45:38+00:00",
    "ok": true
   },
   "2dehands": {
    "fails": 0,
-   "last_count": 508,
-   "last_run": "2026-12-27T13:58:01+00:00",
+   "last_count": 90,
+   "last_run": "2026-12-27T18:45:38+00:00",
    "ok": true
   },
   "AutoScout24.be": {
    "fails": 0,
    "last_count": 60,
-   "last_run": "2026-12-27T13:58:01+00:00",
+   "last_run": "2026-12-27T18:45:38+00:00",
    "ok": true
   }
  },
@@ -347,7 +347,7 @@
    "status": "match",
    "seller_type": "pro",
    "vat_flag": null,
-   "deal_pct": -33,
+   "deal_pct": -40,
    "gone": true,
    "price_history": [
     [
@@ -551,7 +551,7 @@
    "status": "match",
    "seller_type": "pro",
    "vat_flag": null,
-   "deal_pct": -14,
+   "deal_pct": -22,
    "gone": true
   },
   {
@@ -827,7 +827,7 @@
     "as:a4921159-de6b-42d9-984c-96c8573087db",
     "mp:m2475283286"
    ],
-   "deal_pct": -1,
+   "deal_pct": -10,
    "gone": false
   },
   {
@@ -849,7 +849,7 @@
    "seller": "Auto Kasva",
    "image": "https://prod.pictures.autoscout24.net/listing-images/a4921159-de6b-42d9-984c-96c8573087db_74e0b918-93d6-4cbe-bb26-3d945161d726.jpg/250x188.webp",
    "first_seen": "2026-12-10T04:35:24+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": true,
    "needs_eval": false,
    "price_ht": 7397,
@@ -877,7 +877,7 @@
     "as:a4921159-de6b-42d9-984c-96c8573087db",
     "mp:m2475283286"
    ],
-   "deal_pct": -1,
+   "deal_pct": -10,
    "gone": false
   },
   {
@@ -913,7 +913,7 @@
    "status": "match",
    "seller_type": "particulier",
    "vat_flag": null,
-   "deal_pct": 0,
+   "deal_pct": -10,
    "gone": true,
    "price_history": [
     [
@@ -965,7 +965,7 @@
    "status": "match",
    "seller_type": "pro",
    "vat_flag": null,
-   "deal_pct": 3,
+   "deal_pct": -7,
    "gone": true,
    "price_history": [
     [
@@ -1010,7 +1010,7 @@
    "status": "match",
    "seller_type": "pro",
    "vat_flag": null,
-   "deal_pct": 8,
+   "deal_pct": -3,
    "gone": true
   },
   {
@@ -1047,7 +1047,7 @@
    "status": "match",
    "seller_type": "pro",
    "vat_flag": null,
-   "deal_pct": -11,
+   "deal_pct": -13,
    "gone": true
   },
   {
@@ -1081,7 +1081,7 @@
    "reasons": [],
    "warnings": [],
    "status": "match",
-   "deal_pct": 22,
+   "deal_pct": 10,
    "gone": true,
    "seller_type": "pro",
    "vat_flag": null
@@ -1120,7 +1120,7 @@
    "reasons": [],
    "warnings": [],
    "status": "match",
-   "deal_pct": 6,
+   "deal_pct": 3,
    "gone": true,
    "seller_type": "pro",
    "vat_flag": null,
@@ -1172,7 +1172,7 @@
    "status": "match",
    "seller_type": "pro",
    "vat_flag": false,
-   "deal_pct": 6,
+   "deal_pct": 3,
    "gone": false,
    "also_on": [
     "Marktplaats"
@@ -1231,7 +1231,7 @@
     "as:f1b06611-aa7d-4c10-a2fe-9b922fad6481",
     "mp:m2474987739"
    ],
-   "deal_pct": 6,
+   "deal_pct": 3,
    "gone": false
   },
   {
@@ -1266,7 +1266,7 @@
    "reasons": [],
    "warnings": [],
    "status": "match",
-   "deal_pct": -9,
+   "deal_pct": -11,
    "gone": true,
    "seller_type": "pro",
    "vat_flag": null,
@@ -1402,7 +1402,7 @@
    "seller_type": "pro",
    "vat_flag": null,
    "body_read": true,
-   "deal_pct": 15,
+   "deal_pct": 13,
    "gone": false,
    "price_history": [
     [
@@ -1447,7 +1447,7 @@
    "reasons": [],
    "warnings": [],
    "status": "match",
-   "deal_pct": 16,
+   "deal_pct": 13,
    "gone": true,
    "seller_type": "pro",
    "vat_flag": null,
@@ -1502,7 +1502,7 @@
    "seller_type": "pro",
    "vat_flag": null,
    "body_read": true,
-   "deal_pct": 16,
+   "deal_pct": 13,
    "gone": false
   },
   {
@@ -1541,7 +1541,7 @@
    "status": "match",
    "seller_type": "pro",
    "vat_flag": null,
-   "deal_pct": 44,
+   "deal_pct": 30,
    "gone": false,
    "also_on": [
     "AutoScout24"
@@ -1591,7 +1591,7 @@
    "status": "match",
    "seller_type": "pro",
    "vat_flag": false,
-   "deal_pct": 44,
+   "deal_pct": 30,
    "gone": false,
    "also_on": [
     "Marktplaats"
@@ -1638,7 +1638,7 @@
    "reasons": [],
    "warnings": [],
    "status": "match",
-   "deal_pct": 16,
+   "deal_pct": 13,
    "gone": true,
    "seller_type": "pro",
    "vat_flag": null,
@@ -1722,7 +1722,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/a5b5530d-a427-46d3-89c2-5cdab60ae91c_f2cb114f-d5e4-47ef-8e61-f222e03e9d6f.jpg/250x188.webp",
    "first_seen": "2026-12-06T22:49:50+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": true,
    "needs_eval": false,
    "price_ht": 10743,
@@ -1794,7 +1794,7 @@
    "reasons": [],
    "warnings": [],
    "status": "match",
-   "deal_pct": 13,
+   "deal_pct": 11,
    "gone": true,
    "seller_type": "pro",
    "vat_flag": null,
@@ -1841,7 +1841,7 @@
    "seller_type": "pro",
    "vat_flag": null,
    "body_read": true,
-   "deal_pct": 13,
+   "deal_pct": 11,
    "gone": true
   },
   {
@@ -1883,7 +1883,7 @@
    "seller_type": "pro",
    "vat_flag": null,
    "body_read": true,
-   "deal_pct": 13,
+   "deal_pct": 11,
    "gone": false
   },
   {
@@ -1922,11 +1922,62 @@
    "status": "match",
    "seller_type": "pro",
    "vat_flag": null,
-   "deal_pct": 42,
+   "deal_pct": 39,
    "gone": false,
    "doors": null,
    "color": "Rood",
-   "body_read": true
+   "body_read": true,
+   "also_on": [],
+   "dup_group": [
+    "2d:m2470417667",
+    "2d:m2481387842"
+   ]
+  },
+  {
+   "uid": "2d:m2481387842",
+   "source": "2dehands",
+   "country": "BE",
+   "id": "m2481387842",
+   "model": "golf6gti",
+   "family": "golf",
+   "fuel": "Benzine",
+   "title": "Volkswagen Golf GTI 2.0 TSI 35 Years DSG / DCC / NAVIGATION",
+   "url": "https://www.2dehands.be/v/auto-s/volkswagen/m2481387842-volkswagen-golf-gti-2-0-tsi-35-years-dsg-dcc-navigation",
+   "price": 15990,
+   "km": 150526,
+   "year": 2011,
+   "transmission": "Automaat",
+   "city": "Sombreffe",
+   "seller": "CLASS CARS",
+   "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/2d6d99ab-52c9-4264-a1b9-17bb50f0a272?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": true,
+   "needs_eval": false,
+   "price_ht": 13215,
+   "doors": null,
+   "color": "Rood",
+   "cost": 15990,
+   "checks": {
+    "generation": "ok",
+    "auto": "oui",
+    "toit": "oui",
+    "portes": "?",
+    "couleur": "Rood",
+    "tva": "marge"
+   },
+   "reasons": [],
+   "warnings": [],
+   "status": "match",
+   "seller_type": "pro",
+   "vat_flag": null,
+   "body_read": true,
+   "also_on": [],
+   "dup_group": [
+    "2d:m2470417667",
+    "2d:m2481387842"
+   ],
+   "deal_pct": 39
   },
   {
    "uid": "mp:m2460914145",
@@ -2134,7 +2185,7 @@
    "reasons": [],
    "warnings": [],
    "status": "match",
-   "deal_pct": 114,
+   "deal_pct": 109,
    "gone": true,
    "seller_type": "pro",
    "vat_flag": null
@@ -2178,7 +2229,7 @@
    "seller_type": "pro",
    "vat_flag": null,
    "body_read": true,
-   "deal_pct": 114,
+   "deal_pct": 109,
    "gone": false,
    "also_on": [
     "AutoScout24"
@@ -2207,7 +2258,7 @@
    "seller": "Avant AutoService",
    "image": "https://prod.pictures.autoscout24.net/listing-images/c56b21d0-08ba-4906-b6ec-8bce6669e45d_d29a594c-386e-44a1-a2f7-b7e0a138a0cd.jpg/250x188.webp",
    "first_seen": "2026-12-07T15:44:54+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": true,
    "needs_eval": false,
    "price_ht": 19831,
@@ -2235,7 +2286,7 @@
     "as:c56b21d0-08ba-4906-b6ec-8bce6669e45d",
     "mp:m2472877561"
    ],
-   "deal_pct": 114,
+   "deal_pct": 109,
    "gone": false
   },
   {
@@ -3261,7 +3312,7 @@
     "dans le budget seulement si TVA récupérable"
    ],
    "status": "a_verifier",
-   "deal_pct": -10,
+   "deal_pct": -11,
    "gone": true,
    "seller_type": "pro",
    "vat_flag": null
@@ -3302,7 +3353,7 @@
    "status": "a_verifier",
    "seller_type": "pro",
    "vat_flag": null,
-   "deal_pct": -10,
+   "deal_pct": -11,
    "gone": true
   },
   {
@@ -3339,7 +3390,7 @@
     "dans le budget seulement si TVA récupérable"
    ],
    "status": "a_verifier",
-   "deal_pct": -9,
+   "deal_pct": -11,
    "gone": true,
    "seller_type": "pro",
    "vat_flag": null
@@ -3420,7 +3471,7 @@
    "status": "a_verifier",
    "seller_type": "particulier",
    "vat_flag": null,
-   "deal_pct": -6,
+   "deal_pct": -9,
    "gone": true,
    "doors": null,
    "color": "Rood",
@@ -3517,7 +3568,7 @@
     "moteur modifié"
    ],
    "status": "a_verifier",
-   "deal_pct": -17,
+   "deal_pct": -18,
    "gone": true,
    "seller_type": "particulier",
    "vat_flag": null
@@ -13142,7 +13193,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -54,
+   "deal_pct": -47,
    "gone": true,
    "doors": null,
    "color": null
@@ -14315,7 +14366,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -56,
+   "deal_pct": -57,
    "gone": false
   },
   {
@@ -15681,7 +15732,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -60,
+   "deal_pct": -61,
    "gone": true
   },
   {
@@ -15718,7 +15769,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -42,
+   "deal_pct": -47,
    "gone": true
   },
   {
@@ -16034,7 +16085,7 @@
    "seller": "Dynand Dijkstra",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/58dd649b-38a1-4203-930f-3263e54dc41f?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-11-12T16:27:50+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": true,
    "needs_eval": false,
    "price_ht": 3719,
@@ -16057,7 +16108,7 @@
    "status": "rejete",
    "seller_type": "particulier",
    "vat_flag": null,
-   "deal_pct": -50,
+   "deal_pct": -55,
    "gone": false,
    "doors": null,
    "color": null
@@ -17435,7 +17486,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -39,
+   "deal_pct": -45,
    "gone": true,
    "price_history": [
     [
@@ -18516,7 +18567,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -47,
+   "deal_pct": -40,
    "gone": true
   },
   {
@@ -19598,7 +19649,7 @@
     "moteur modifié"
    ],
    "status": "rejete",
-   "deal_pct": -34,
+   "deal_pct": -41,
    "gone": true
   },
   {
@@ -19830,7 +19881,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -34,
+   "deal_pct": -40,
    "gone": false,
    "price_history": [
     [
@@ -20657,7 +20708,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -44,
+   "deal_pct": -36,
    "gone": true,
    "doors": null,
    "color": null
@@ -22764,7 +22815,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -33,
+   "deal_pct": -40,
    "gone": false,
    "price_history": [
     [
@@ -27343,7 +27394,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -37,
+   "deal_pct": -28,
    "gone": true
   },
   {
@@ -27468,7 +27519,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -37,
+   "deal_pct": -28,
    "gone": true,
    "doors": 5,
    "color": null
@@ -30160,7 +30211,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -35,
+   "deal_pct": -26,
    "gone": false,
    "doors": null,
    "color": null
@@ -30282,7 +30333,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -35,
+   "deal_pct": -26,
    "gone": true
   },
   {
@@ -33287,7 +33338,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -36,
+   "deal_pct": -38,
    "price_history": [
     [
      "2026-12-13",
@@ -33864,7 +33915,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -19,
+   "deal_pct": -27,
    "gone": false,
    "price_history": [
     [
@@ -35827,7 +35878,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -33,
+   "deal_pct": -35,
    "gone": false,
    "price_history": [
     [
@@ -40449,7 +40500,7 @@
    "status": "rejete",
    "seller_type": "pro",
    "vat_flag": null,
-   "deal_pct": -39,
+   "deal_pct": -31,
    "gone": false,
    "doors": 5,
    "color": "grijs Motorinhoud",
@@ -42143,7 +42194,7 @@
     "mp:m2464781272",
     "mp:m2476459926"
    ],
-   "deal_pct": -12,
+   "deal_pct": -20,
    "gone": true,
    "doors": null,
    "color": null
@@ -45498,7 +45549,7 @@
     "mp:m2464781272",
     "mp:m2476459926"
    ],
-   "deal_pct": -12,
+   "deal_pct": -20,
    "gone": true
   },
   {
@@ -45564,7 +45615,7 @@
    "seller": "Eduard Auto's",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6e754196-5444-45b0-acec-3f8c6c19265a?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-16T15:13:23+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": 6570,
@@ -45586,7 +45637,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -12,
+   "deal_pct": -20,
    "gone": false,
    "price_history": [
     [
@@ -46121,7 +46172,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -29,
+   "deal_pct": -31,
    "gone": false
   },
   {
@@ -49499,7 +49550,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -11,
+   "deal_pct": -20,
    "gone": true,
    "doors": null,
    "color": null
@@ -49628,7 +49679,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -11,
+   "deal_pct": -20,
    "gone": false
   },
   {
@@ -50439,7 +50490,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -11,
+   "deal_pct": -20,
    "gone": false
   },
   {
@@ -51474,7 +51525,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -27,
+   "deal_pct": -28,
    "gone": true
   },
   {
@@ -53301,6 +53352,52 @@
    "gone": true
   },
   {
+   "uid": "mp:m2481305537",
+   "source": "Marktplaats",
+   "country": "NL",
+   "id": "m2481305537",
+   "model": "golf6gti",
+   "family": "golf",
+   "fuel": "Benzine",
+   "title": "Volkswagen Golf 2.0 GTI 155KW DSG 2010 Grijs Pano bomvol",
+   "url": "https://www.marktplaats.nl/v/auto-s/volkswagen/m2481305537-volkswagen-golf-2-0-gti-155kw-dsg-2010-grijs-pano-bomvol",
+   "price": 6950,
+   "km": 187402,
+   "year": 2010,
+   "transmission": "Automaat",
+   "city": "Oss",
+   "seller": "Turgut",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/46233a41-14f1-42f0-ac29-decc9863ac4c?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": true,
+   "needs_eval": false,
+   "price_ht": 5744,
+   "doors": 3,
+   "color": "Zilver of Grijs",
+   "cost": 6950,
+   "checks": {
+    "generation": "non",
+    "auto": "oui",
+    "toit": "oui",
+    "portes": "3",
+    "couleur": "Zilver of Grijs",
+    "tva": "particulier"
+   },
+   "reasons": [
+    "autre version/génération",
+    "3 portes"
+   ],
+   "warnings": [
+    "moteur modifié"
+   ],
+   "status": "rejete",
+   "seller_type": "particulier",
+   "vat_flag": null,
+   "body_read": true,
+   "deal_pct": -30
+  },
+  {
    "uid": "mp:m2459851612",
    "source": "Marktplaats",
    "country": "NL",
@@ -54681,7 +54778,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -25,
+   "deal_pct": -27,
    "gone": false,
    "price_history": [
     [
@@ -54867,7 +54964,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -6,
+   "deal_pct": -15,
    "gone": false
   },
   {
@@ -56619,7 +56716,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -6,
+   "deal_pct": -15,
    "gone": true
   },
   {
@@ -58180,7 +58277,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -24,
+   "deal_pct": -26,
    "gone": true
   },
   {
@@ -59098,7 +59195,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -22,
+   "deal_pct": -24,
    "gone": false,
    "price_history": [
     [
@@ -62396,7 +62493,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -16,
+   "deal_pct": -4,
    "gone": true
   },
   {
@@ -65592,10 +65689,15 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -16,
+   "deal_pct": -4,
    "gone": false,
    "doors": null,
-   "color": null
+   "color": null,
+   "also_on": [],
+   "dup_group": [
+    "mp:m2470372063",
+    "mp:m2481334796"
+   ]
   },
   {
    "uid": "mp:m2472949220",
@@ -65636,7 +65738,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -32,
+   "deal_pct": -33,
    "gone": false
   },
   {
@@ -65679,6 +65781,52 @@
    "status": "rejete",
    "deal_pct": -20,
    "gone": false
+  },
+  {
+   "uid": "mp:m2481334796",
+   "source": "Marktplaats",
+   "country": "NL",
+   "id": "m2481334796",
+   "model": "golf5gti",
+   "family": "golf",
+   "fuel": "Benzine",
+   "title": "Volkswagen Golf 2.0 TFSI GTI Limited Edition 240 / CarPlay",
+   "url": "https://www.marktplaats.nl/v/auto-s/volkswagen/m2481334796-volkswagen-golf-2-0-tfsi-gti-limited-edition-240-carplay",
+   "price": 8950,
+   "km": 186313,
+   "year": 2008,
+   "transmission": "Handgeschakeld",
+   "city": "Heerhugowaard",
+   "seller": "Elco Auto",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/0f95add1-1ba9-48c7-b8f6-dd59029813f4?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": false,
+   "needs_eval": false,
+   "price_ht": 7397,
+   "doors": 5,
+   "color": "zwart metallic technische",
+   "cost": 7397,
+   "checks": {
+    "generation": "ok",
+    "auto": "non",
+    "toit": "non",
+    "portes": "5",
+    "couleur": "zwart metallic technische",
+    "tva": "non indiqué"
+   },
+   "reasons": [
+    "pas automatique",
+    "pas de toit ouvrant"
+   ],
+   "warnings": [],
+   "status": "rejete",
+   "also_on": [],
+   "dup_group": [
+    "mp:m2470372063",
+    "mp:m2481334796"
+   ],
+   "deal_pct": -4
   },
   {
    "uid": "asbe:3aa541ab-f162-4517-9449-41bf4546cfd5",
@@ -66363,7 +66511,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -20,
+   "deal_pct": -22,
    "gone": true,
    "doors": null,
    "color": null
@@ -66451,7 +66599,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 0,
+   "deal_pct": -10,
    "gone": false
   },
   {
@@ -67569,7 +67717,7 @@
     "as:4c6c3be2-6385-4943-9015-e7851f770fc8",
     "mp:m2472920254"
    ],
-   "deal_pct": -20,
+   "deal_pct": -22,
    "gone": false,
    "price_history": [
     [
@@ -67654,7 +67802,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 0,
+   "deal_pct": -10,
    "gone": true
   },
   {
@@ -70053,7 +70201,7 @@
    "status": "rejete",
    "seller_type": "particulier",
    "vat_flag": null,
-   "deal_pct": -17,
+   "deal_pct": -25,
    "gone": false,
    "price_history": [
     [
@@ -70157,7 +70305,7 @@
    "status": "rejete",
    "seller_type": "particulier",
    "vat_flag": null,
-   "deal_pct": -17,
+   "deal_pct": -25,
    "gone": false,
    "doors": null,
    "color": "Blauw",
@@ -70208,7 +70356,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -19,
+   "deal_pct": -21,
    "gone": true,
    "price_history": [
     [
@@ -72038,7 +72186,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -12,
+   "deal_pct": 0,
    "gone": false
   },
   {
@@ -72211,7 +72359,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/ec56a633-d4dd-43d5-8be5-31503d1b300d_616bde66-2430-4129-bf13-008a6dcda296.jpg/250x188.webp",
    "first_seen": "2026-12-05T17:51:23+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": true,
    "needs_eval": false,
    "price_ht": 6405,
@@ -76869,7 +77017,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -11,
+   "deal_pct": 1,
    "gone": true,
    "price_history": [
     [
@@ -77679,7 +77827,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -11,
+   "deal_pct": 1,
    "gone": true
   },
   {
@@ -77763,7 +77911,7 @@
    "warnings": [],
    "price_ht": 7851,
    "cost": 7851,
-   "deal_pct": -28,
+   "deal_pct": -29,
    "price_history": [
     [
      "2026-12-10",
@@ -78941,7 +79089,7 @@
    "seller_type": "pro",
    "vat_flag": null,
    "body_read": true,
-   "deal_pct": -29,
+   "deal_pct": -30,
    "gone": false
   },
   {
@@ -78988,7 +79136,7 @@
    "seller_type": "particulier",
    "vat_flag": false,
    "body_read": true,
-   "deal_pct": -11,
+   "deal_pct": -20,
    "gone": true,
    "price_history": [
     [
@@ -79080,7 +79228,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -14,
+   "deal_pct": -16,
    "gone": true
   },
   {
@@ -79752,7 +79900,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -13,
+   "deal_pct": -15,
    "gone": true,
    "price_history": [
     [
@@ -81198,7 +81346,7 @@
    "seller": "Autobedrijf R. Meijer",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/91435985-929b-4936-a028-d37815a0e707?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-06T22:49:50+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": 8058,
@@ -81219,7 +81367,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -13,
+   "deal_pct": -15,
    "gone": false,
    "price_history": [
     [
@@ -84714,7 +84862,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -25,
+   "deal_pct": -26,
    "gone": true,
    "doors": null,
    "color": null
@@ -89680,7 +89828,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -25,
+   "deal_pct": -26,
    "gone": true,
    "price_history": [
     [
@@ -89730,7 +89878,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -11,
+   "deal_pct": -13,
    "gone": false,
    "price_history": [
     [
@@ -89779,7 +89927,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -25,
+   "deal_pct": -26,
    "gone": false
   },
   {
@@ -89899,7 +90047,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -6,
+   "deal_pct": 7,
    "gone": true,
    "price_history": [
     [
@@ -90794,7 +90942,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -11,
+   "deal_pct": -13,
    "gone": true,
    "price_history": [
     [
@@ -92291,7 +92439,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -24,
+   "deal_pct": -26,
    "gone": false,
    "also_on": [],
    "dup_group": [
@@ -96138,7 +96286,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -11,
+   "deal_pct": -13,
    "gone": true
   },
   {
@@ -96159,7 +96307,7 @@
    "seller": "Van Galen Automotive B.V.",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d9de3e6e-7bea-49c4-8bc7-f315bfda0f31?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T21:04:39+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": 8264,
@@ -96993,7 +97141,7 @@
    "status": "rejete",
    "seller_type": "pro",
    "vat_flag": null,
-   "deal_pct": -36,
+   "deal_pct": -37,
    "gone": true,
    "also_on": [
     "AutoScout24"
@@ -97047,7 +97195,7 @@
    "status": "rejete",
    "seller_type": "pro",
    "vat_flag": false,
-   "deal_pct": -36,
+   "deal_pct": -37,
    "gone": true,
    "also_on": [
     "Marktplaats"
@@ -97750,7 +97898,7 @@
    "status": "rejete",
    "seller_type": "particulier",
    "vat_flag": null,
-   "deal_pct": -6,
+   "deal_pct": -15,
    "gone": false,
    "price_history": [
     [
@@ -97909,7 +98057,7 @@
    "status": "rejete",
    "seller_type": "particulier",
    "vat_flag": false,
-   "deal_pct": -6,
+   "deal_pct": -15,
    "gone": false,
    "doors": null,
    "color": "wit",
@@ -103260,7 +103408,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -6,
+   "deal_pct": -9,
    "gone": false,
    "doors": null,
    "color": null
@@ -106622,7 +106770,7 @@
    "status": "rejete",
    "seller_type": "pro",
    "vat_flag": null,
-   "deal_pct": -32,
+   "deal_pct": -33,
    "gone": true
   },
   {
@@ -106970,7 +107118,7 @@
     "as:00afbbc9-8798-4d67-8e71-abbf4c943fe9",
     "mp:m2472996708"
    ],
-   "deal_pct": -1,
+   "deal_pct": -10,
    "gone": false
   },
   {
@@ -107562,7 +107710,7 @@
    "status": "rejete",
    "seller_type": "pro",
    "vat_flag": false,
-   "deal_pct": -20,
+   "deal_pct": -22,
    "gone": false,
    "also_on": [
     "Marktplaats"
@@ -107950,7 +108098,7 @@
    "status": "rejete",
    "seller_type": "pro",
    "vat_flag": null,
-   "deal_pct": -32,
+   "deal_pct": -33,
    "gone": true,
    "also_on": [
     "AutoScout24"
@@ -108085,7 +108233,7 @@
    "status": "rejete",
    "seller_type": "particulier",
    "vat_flag": false,
-   "deal_pct": 0,
+   "deal_pct": -10,
    "gone": false,
    "doors": 5,
    "color": "grijs Bekleding",
@@ -108313,7 +108461,7 @@
    "status": "rejete",
    "seller_type": "pro",
    "vat_flag": false,
-   "deal_pct": -32,
+   "deal_pct": -33,
    "gone": true,
    "also_on": [
     "Marktplaats"
@@ -108373,7 +108521,7 @@
     "as:3c70c510-bd20-4b7f-89c8-4e0d1662498a",
     "mp:m2475183469"
    ],
-   "deal_pct": -32,
+   "deal_pct": -33,
    "gone": true
   },
   {
@@ -110104,7 +110252,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -3,
+   "deal_pct": -5,
    "gone": false
   },
   {
@@ -110892,7 +111040,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 22,
+   "deal_pct": 10,
    "gone": true,
    "doors": null,
    "color": null
@@ -110933,7 +111081,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -2,
+   "deal_pct": -5,
    "gone": true,
    "doors": 5,
    "color": "Blauw"
@@ -116350,7 +116498,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -2,
+   "deal_pct": -5,
    "gone": false
   },
   {
@@ -116392,7 +116540,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 22,
+   "deal_pct": 10,
    "gone": false
   },
   {
@@ -116434,7 +116582,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 22,
+   "deal_pct": 10,
    "gone": false
   },
   {
@@ -116476,7 +116624,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -17,
+   "deal_pct": -19,
    "gone": false
   },
   {
@@ -116670,7 +116818,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 22,
+   "deal_pct": 10,
    "gone": true,
    "doors": null,
    "color": null
@@ -117205,7 +117353,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 22,
+   "deal_pct": 10,
    "gone": true,
    "also_on": [],
    "dup_group": [
@@ -117257,7 +117405,7 @@
     "2d:m2475518047",
     "2d:m2478056785"
    ],
-   "deal_pct": 22,
+   "deal_pct": 10,
    "gone": false
   },
   {
@@ -120433,7 +120581,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 3,
+   "deal_pct": 18,
    "gone": true
   },
   {
@@ -124911,7 +125059,7 @@
    "status": "rejete",
    "seller_type": "particulier",
    "vat_flag": null,
-   "deal_pct": -15,
+   "deal_pct": -17,
    "gone": true,
    "price_history": [
     [
@@ -125165,7 +125313,7 @@
    "status": "rejete",
    "seller_type": "particulier",
    "vat_flag": null,
-   "deal_pct": -15,
+   "deal_pct": -17,
    "gone": true,
    "doors": null,
    "color": null
@@ -125352,7 +125500,7 @@
    "status": "rejete",
    "seller_type": "particulier",
    "vat_flag": false,
-   "deal_pct": -15,
+   "deal_pct": -17,
    "gone": false,
    "price_history": [
     [
@@ -125454,7 +125602,7 @@
    "seller_type": "particulier",
    "vat_flag": null,
    "body_read": true,
-   "deal_pct": -15,
+   "deal_pct": -17,
    "gone": false,
    "price_history": [
     [
@@ -125508,7 +125656,7 @@
    "seller_type": "particulier",
    "vat_flag": false,
    "body_read": true,
-   "deal_pct": 6,
+   "deal_pct": -5,
    "gone": true
   },
   {
@@ -126512,7 +126660,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 28,
+   "deal_pct": 15,
    "gone": false,
    "doors": null,
    "color": null
@@ -127664,7 +127812,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 2,
+   "deal_pct": 0,
    "gone": false,
    "doors": null,
    "color": null
@@ -128242,7 +128390,7 @@
    "status": "rejete",
    "seller_type": "pro",
    "vat_flag": null,
-   "deal_pct": -14,
+   "deal_pct": -16,
    "gone": true
   },
   {
@@ -134840,7 +134988,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -10,
+   "deal_pct": -11,
    "gone": true
   },
   {
@@ -134861,7 +135009,7 @@
    "seller": "Van Duijn Nottelman Automobielen",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5d8ef5bc-41dd-430a-877c-c41de41d92de?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-11T10:24:15+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": 9876,
@@ -134881,7 +135029,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 12,
+   "deal_pct": 28,
    "gone": false,
    "price_history": [
     [
@@ -134930,7 +135078,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -10,
+   "deal_pct": -11,
    "gone": true
   },
   {
@@ -134972,7 +135120,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -10,
+   "deal_pct": -11,
    "gone": true
   },
   {
@@ -135014,7 +135162,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -10,
+   "deal_pct": -11,
    "gone": true
   },
   {
@@ -135056,7 +135204,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -10,
+   "deal_pct": -11,
    "gone": true
   },
   {
@@ -135098,7 +135246,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -10,
+   "deal_pct": -11,
    "gone": false
   },
   {
@@ -136911,7 +137059,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -9,
+   "deal_pct": -11,
    "gone": false,
    "also_on": [
     "Marktplaats"
@@ -136970,7 +137118,7 @@
     "as:85509f98-6d1b-454e-a469-6baea73d5a65",
     "mp:m2478960866"
    ],
-   "deal_pct": -9,
+   "deal_pct": -11,
    "gone": false
   },
   {
@@ -137092,7 +137240,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 7,
+   "deal_pct": 4,
    "gone": true
   },
   {
@@ -138880,7 +139028,7 @@
    "status": "rejete",
    "seller_type": "pro",
    "vat_flag": false,
-   "deal_pct": -11,
+   "deal_pct": -13,
    "gone": true,
    "doors": null,
    "color": "zwart"
@@ -138970,7 +139118,7 @@
     "as:4c6c3be2-6385-4943-9015-e7851f770fc8",
     "mp:m2460901497"
    ],
-   "deal_pct": -11,
+   "deal_pct": -13,
    "gone": true
   },
   {
@@ -139597,7 +139745,7 @@
    "status": "rejete",
    "seller_type": "particulier",
    "vat_flag": false,
-   "deal_pct": 11,
+   "deal_pct": 0,
    "gone": true,
    "doors": null,
    "color": null
@@ -140668,7 +140816,7 @@
    "status": "rejete",
    "seller_type": "particulier",
    "vat_flag": null,
-   "deal_pct": 14,
+   "deal_pct": 3,
    "gone": true,
    "price_history": [
     [
@@ -145959,7 +146107,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -5,
+   "deal_pct": -7,
    "gone": true
   },
   {
@@ -146499,7 +146647,7 @@
    "seller": "LUXURY MOTORS",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/6b4df1c3-df08-4a19-a61f-5a2de5304e09?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-20T23:41:58+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": true,
    "needs_eval": false,
    "price_ht": 8636,
@@ -146524,7 +146672,7 @@
    "seller_type": "pro",
    "vat_flag": null,
    "body_read": true,
-   "deal_pct": -7,
+   "deal_pct": -9,
    "gone": false
   },
   {
@@ -147209,7 +147357,7 @@
    "status": "rejete",
    "seller_type": "particulier",
    "vat_flag": false,
-   "deal_pct": -21,
+   "deal_pct": -22,
    "gone": true,
    "doors": null,
    "color": "zwart"
@@ -152102,7 +152250,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 22,
+   "deal_pct": 38,
    "gone": true,
    "doors": null,
    "color": null
@@ -155083,7 +155231,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 16,
+   "deal_pct": 13,
    "gone": true,
    "doors": null,
    "color": null,
@@ -155132,7 +155280,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -2,
+   "deal_pct": -3,
    "gone": true,
    "doors": null,
    "color": null
@@ -155670,7 +155818,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -2,
+   "deal_pct": -3,
    "gone": true,
    "also_on": [],
    "dup_group": [
@@ -155717,7 +155865,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 16,
+   "deal_pct": 13,
    "gone": true
   },
   {
@@ -155759,7 +155907,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -2,
+   "deal_pct": -3,
    "gone": false
   },
   {
@@ -155806,7 +155954,7 @@
     "2d:m2474962984",
     "2d:m2479964313"
    ],
-   "deal_pct": -2,
+   "deal_pct": -3,
    "gone": false
   },
   {
@@ -158191,7 +158339,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -2,
+   "deal_pct": -3,
    "gone": false,
    "price_history": [
     [
@@ -158768,7 +158916,7 @@
    "status": "rejete",
    "seller_type": "pro",
    "vat_flag": false,
-   "deal_pct": 22,
+   "deal_pct": 10,
    "gone": true,
    "also_on": [
     "Marktplaats"
@@ -158835,7 +158983,7 @@
     "as:5a369fd2-4f74-407f-b136-550a664f619d",
     "mp:m2476889101"
    ],
-   "deal_pct": 22,
+   "deal_pct": 10,
    "gone": false
   },
   {
@@ -159357,7 +159505,7 @@
    "seller_type": "particulier",
    "vat_flag": null,
    "body_read": true,
-   "deal_pct": -2,
+   "deal_pct": -5,
    "gone": false,
    "price_history": [
     [
@@ -159533,14 +159681,15 @@
    "status": "rejete",
    "seller_type": "pro",
    "vat_flag": null,
-   "deal_pct": 22,
+   "deal_pct": 10,
    "gone": false,
    "also_on": [
     "AutoScout24"
    ],
    "dup_group": [
     "as:efab1952-4332-4856-8285-0749cf2940a6",
-    "mp:m2470387858"
+    "mp:m2470387858",
+    "mp:m2481351710"
    ],
    "doors": null,
    "color": "Zwart"
@@ -159584,17 +159733,69 @@
    "status": "rejete",
    "seller_type": "pro",
    "vat_flag": false,
-   "deal_pct": 22,
+   "deal_pct": 10,
    "gone": false,
    "also_on": [
     "Marktplaats"
    ],
    "dup_group": [
     "as:efab1952-4332-4856-8285-0749cf2940a6",
-    "mp:m2470387858"
+    "mp:m2470387858",
+    "mp:m2481351710"
    ],
    "doors": null,
    "color": "zwart"
+  },
+  {
+   "uid": "mp:m2481351710",
+   "source": "Marktplaats",
+   "country": "NL",
+   "id": "m2481351710",
+   "model": "golf6gti",
+   "family": "golf",
+   "fuel": "Benzine",
+   "title": "Volkswagen Golf 2.0 GTI DSG | Leer | Maxton | Navi | Clima |",
+   "url": "https://www.marktplaats.nl/v/auto-s/volkswagen/m2481351710-volkswagen-golf-2-0-gti-dsg-leer-maxton-navi-clima",
+   "price": 10999,
+   "km": 160000,
+   "year": 2010,
+   "transmission": "Automaat",
+   "city": "Apeldoorn",
+   "seller": "Garage Zuidbroek",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/74bc95bd-2adc-473b-9ddc-95e1f1b87bc9?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": true,
+   "needs_eval": false,
+   "price_ht": 9090,
+   "doors": 4,
+   "color": "Zwart",
+   "cost": 10999,
+   "checks": {
+    "generation": "ok",
+    "auto": "oui",
+    "toit": "non",
+    "portes": "5",
+    "couleur": "Zwart",
+    "tva": "marge"
+   },
+   "reasons": [
+    "pas de toit ouvrant"
+   ],
+   "warnings": [],
+   "status": "rejete",
+   "seller_type": "pro",
+   "vat_flag": null,
+   "body_read": true,
+   "also_on": [
+    "AutoScout24"
+   ],
+   "dup_group": [
+    "as:efab1952-4332-4856-8285-0749cf2940a6",
+    "mp:m2470387858",
+    "mp:m2481351710"
+   ],
+   "deal_pct": 10
   },
   {
    "uid": "as:6374f5ea-303e-41af-b6f1-9f8075cce451",
@@ -159632,7 +159833,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -17,
+   "deal_pct": -18,
    "gone": false,
    "seller_type": "particulier",
    "vat_flag": false,
@@ -159726,7 +159927,7 @@
     "as:d18dc9a3-73cf-4770-9f1b-7189602b0418",
     "mp:m2465785107"
    ],
-   "deal_pct": 22,
+   "deal_pct": 10,
    "gone": false,
    "price_history": [
     [
@@ -160126,7 +160327,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 26,
+   "deal_pct": 44,
    "price_history": [
     [
      "2026-12-10",
@@ -160177,7 +160378,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 26,
+   "deal_pct": 44,
    "gone": true,
    "doors": null,
    "color": null
@@ -160589,7 +160790,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 2,
+   "deal_pct": 0,
    "gone": false,
    "doors": null,
    "color": null
@@ -161717,7 +161918,7 @@
    "seller": "Koudijs Auto's",
    "image": "https://prod.pictures.autoscout24.net/listing-images/f6a0814c-28ef-41b8-ab4c-059826e2975e_c1527e6e-d1c3-41d5-87c9-bfb1f9b4c2c6.jpg/250x188.webp",
    "first_seen": "2026-12-21T19:26:12+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "gone": false,
@@ -164476,7 +164677,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 2,
+   "deal_pct": 0,
    "gone": false,
    "doors": null,
    "color": "zwart"
@@ -166406,7 +166607,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 22,
+   "deal_pct": 20,
    "gone": false
   },
   {
@@ -167664,7 +167865,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 24,
+   "deal_pct": 21,
    "gone": true,
    "doors": null,
    "color": null,
@@ -167719,7 +167920,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 24,
+   "deal_pct": 21,
    "gone": false
   },
   {
@@ -169047,7 +169248,7 @@
     "moteur modifié"
    ],
    "status": "rejete",
-   "deal_pct": 28,
+   "deal_pct": 15,
    "gone": false,
    "seller_type": "particulier",
    "vat_flag": false,
@@ -169133,7 +169334,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": -13,
+   "deal_pct": -14,
    "gone": true,
    "seller_type": "particulier",
    "vat_flag": false
@@ -169176,7 +169377,7 @@
    "status": "rejete",
    "seller_type": "particulier",
    "vat_flag": null,
-   "deal_pct": -13,
+   "deal_pct": -14,
    "gone": true,
    "price_history": [
     [
@@ -169275,7 +169476,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 5,
+   "deal_pct": 4,
    "gone": true,
    "also_on": [],
    "dup_group": [
@@ -170115,7 +170316,7 @@
    "seller": "Autobedrijf P. Martens",
    "image": "https://prod.pictures.autoscout24.net/listing-images/eaf9630e-c58e-4599-abeb-8a154348943b_d719f36d-0c8e-47f2-9a04-b33160331fd1.jpg/250x188.webp",
    "first_seen": "2026-12-12T03:30:17+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": 11528,
@@ -170137,7 +170338,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 5,
+   "deal_pct": 4,
    "gone": false
   },
   {
@@ -173627,7 +173828,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 25,
+   "deal_pct": 22,
    "gone": true,
    "doors": null,
    "color": null
@@ -173752,7 +173953,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 6,
+   "deal_pct": 4,
    "gone": true,
    "doors": null,
    "color": null
@@ -174283,7 +174484,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 6,
+   "deal_pct": 4,
    "gone": false,
    "doors": null,
    "color": "zwart metalli... {"
@@ -174327,7 +174528,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 6,
+   "deal_pct": 4,
    "gone": true
   },
   {
@@ -174369,7 +174570,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 55,
+   "deal_pct": 40,
    "gone": false
   },
   {
@@ -174411,8 +174612,64 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 25,
+   "deal_pct": 22,
    "gone": false
+  },
+  {
+   "uid": "mp:m2465007913",
+   "source": "Marktplaats",
+   "country": "NL",
+   "id": "m2465007913",
+   "model": "golf6gti",
+   "family": "golf",
+   "fuel": "Benzine",
+   "title": "Volkswagen Golf 7 GTI Performance",
+   "url": "https://www.marktplaats.nl/v/auto-s/volkswagen/m2465007913-volkswagen-golf-7-gti-performance",
+   "price": 13995,
+   "km": 126848,
+   "year": 2013,
+   "transmission": "Handgeschakeld",
+   "city": "Reutum",
+   "seller": "Joco21",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f83aa379-e487-4119-91c7-36f6df84312c?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-11-21T11:03:36+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": false,
+   "needs_eval": false,
+   "price_ht": 11566,
+   "cost": 11566,
+   "checks": {
+    "generation": "non",
+    "auto": "non",
+    "toit": "non",
+    "portes": "?",
+    "couleur": "?",
+    "tva": "non indiqué"
+   },
+   "reasons": [
+    "autre version/génération",
+    "pas automatique",
+    "pas de toit ouvrant"
+   ],
+   "warnings": [
+    "vérifier génération"
+   ],
+   "status": "rejete",
+   "deal_pct": 0,
+   "gone": false,
+   "doors": null,
+   "color": null,
+   "price_history": [
+    [
+     "2026-12-05",
+     15000
+    ],
+    [
+     "2026-12-27",
+     14500
+    ]
+   ],
+   "prev_price": 14500
   },
   {
    "uid": "mp:m2467173120",
@@ -174550,7 +174807,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 6,
+   "deal_pct": 4,
    "gone": true,
    "price_history": [
     [
@@ -175001,7 +175258,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 6,
+   "deal_pct": 4,
    "gone": false,
    "also_on": [
     "Marktplaats"
@@ -175059,7 +175316,7 @@
     "as:08f9dae1-c6fe-4cb8-bb90-7a44ec0baa24",
     "mp:m2476889246"
    ],
-   "deal_pct": 6,
+   "deal_pct": 4,
    "gone": false
   },
   {
@@ -179682,7 +179939,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 33,
+   "deal_pct": 20,
    "gone": true,
    "seller_type": "pro",
    "vat_flag": null,
@@ -179733,7 +179990,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 9,
+   "deal_pct": 7,
    "gone": false,
    "doors": 5,
    "color": null
@@ -180208,7 +180465,7 @@
    "status": "rejete",
    "seller_type": "pro",
    "vat_flag": null,
-   "deal_pct": -10,
+   "deal_pct": -11,
    "gone": true,
    "doors": null,
    "color": null
@@ -180254,7 +180511,7 @@
    "seller_type": "pro",
    "vat_flag": null,
    "body_read": true,
-   "deal_pct": -10,
+   "deal_pct": -11,
    "gone": true
   },
   {
@@ -181447,58 +181704,6 @@
    ],
    "deal_pct": null,
    "gone": true
-  },
-  {
-   "uid": "mp:m2465007913",
-   "source": "Marktplaats",
-   "country": "NL",
-   "id": "m2465007913",
-   "model": "golf6gti",
-   "family": "golf",
-   "fuel": "Benzine",
-   "title": "Volkswagen Golf 7 GTI Performance",
-   "url": "https://www.marktplaats.nl/v/auto-s/volkswagen/m2465007913-volkswagen-golf-7-gti-performance",
-   "price": 14500,
-   "km": 126848,
-   "year": 2013,
-   "transmission": "Handgeschakeld",
-   "city": "Reutum",
-   "seller": "Joco21",
-   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f83aa379-e487-4119-91c7-36f6df84312c?rule=ecg_mp_eps$_82.jpg",
-   "first_seen": "2026-11-21T11:03:36+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
-   "detail_done": false,
-   "needs_eval": false,
-   "price_ht": 11983,
-   "cost": 11983,
-   "checks": {
-    "generation": "non",
-    "auto": "non",
-    "toit": "non",
-    "portes": "?",
-    "couleur": "?",
-    "tva": "non indiqué"
-   },
-   "reasons": [
-    "autre version/génération",
-    "pas automatique",
-    "pas de toit ouvrant"
-   ],
-   "warnings": [
-    "vérifier génération"
-   ],
-   "status": "rejete",
-   "deal_pct": 4,
-   "gone": false,
-   "doors": null,
-   "color": null,
-   "price_history": [
-    [
-     "2026-12-05",
-     15000
-    ]
-   ],
-   "prev_price": 15000
   },
   {
    "uid": "mp:m2462590492",
@@ -184076,7 +184281,7 @@
     "as:d18dc9a3-73cf-4770-9f1b-7189602b0418",
     "mp:m2465785107"
    ],
-   "deal_pct": 33,
+   "deal_pct": 20,
    "gone": false,
    "seller_type": "particulier",
    "vat_flag": false,
@@ -194040,7 +194245,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 34,
+   "deal_pct": 30,
    "gone": true,
    "doors": null,
    "color": null,
@@ -195066,7 +195271,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 34,
+   "deal_pct": 30,
    "gone": false
   },
   {
@@ -200912,7 +201117,7 @@
     "moteur modifié"
    ],
    "status": "rejete",
-   "deal_pct": 15,
+   "deal_pct": 13,
    "gone": false,
    "seller_type": "particulier",
    "vat_flag": false,
@@ -200961,7 +201166,7 @@
    "seller_type": "pro",
    "vat_flag": null,
    "body_read": true,
-   "deal_pct": 15,
+   "deal_pct": 13,
    "gone": true
   },
   {
@@ -201239,7 +201444,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 44,
+   "deal_pct": 30,
    "gone": true,
    "seller_type": "pro",
    "vat_flag": null,
@@ -201304,7 +201509,7 @@
     "2d:m2467343621",
     "2d:m2478698908"
    ],
-   "deal_pct": 44,
+   "deal_pct": 30,
    "gone": false
   },
   {
@@ -210348,7 +210553,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 50,
+   "deal_pct": 71,
    "gone": true,
    "doors": 3,
    "color": null,
@@ -211578,7 +211783,7 @@
     "mp:m2468047100",
     "mp:m2479396012"
    ],
-   "deal_pct": 50,
+   "deal_pct": 71,
    "gone": false
   },
   {
@@ -213268,7 +213473,7 @@
     "moteur modifié"
    ],
    "status": "rejete",
-   "deal_pct": 50,
+   "deal_pct": 35,
    "gone": true,
    "price_history": [
     [
@@ -221338,7 +221543,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 25,
+   "deal_pct": 22,
    "gone": true,
    "seller_type": "pro",
    "vat_flag": null,
@@ -221387,7 +221592,7 @@
    "seller_type": "pro",
    "vat_flag": null,
    "body_read": true,
-   "deal_pct": 25,
+   "deal_pct": 22,
    "gone": false
   },
   {
@@ -221431,7 +221636,7 @@
    "seller_type": "pro",
    "vat_flag": null,
    "body_read": true,
-   "deal_pct": 6,
+   "deal_pct": 4,
    "gone": false
   },
   {
@@ -226172,7 +226377,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 60,
+   "deal_pct": 82,
    "gone": true,
    "doors": 5,
    "color": null
@@ -227004,7 +227209,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 60,
+   "deal_pct": 82,
    "gone": false
   },
   {
@@ -230846,7 +231051,7 @@
     "moteur modifié"
    ],
    "status": "rejete",
-   "deal_pct": 9,
+   "deal_pct": 7,
    "gone": true,
    "price_history": [
     [
@@ -233441,7 +233646,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 32,
+   "deal_pct": 30,
    "gone": true
   },
   {
@@ -233483,7 +233688,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 32,
+   "deal_pct": 30,
    "gone": true
   },
   {
@@ -233525,7 +233730,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 32,
+   "deal_pct": 30,
    "gone": true
   },
   {
@@ -233567,7 +233772,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 32,
+   "deal_pct": 30,
    "gone": true
   },
   {
@@ -233609,7 +233814,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 32,
+   "deal_pct": 30,
    "gone": true
   },
   {
@@ -233651,7 +233856,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 32,
+   "deal_pct": 30,
    "gone": true
   },
   {
@@ -233693,7 +233898,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 32,
+   "deal_pct": 30,
    "gone": true,
    "also_on": [],
    "dup_group": [
@@ -233745,7 +233950,7 @@
     "2d:m2477408053",
     "2d:m2478363324"
    ],
-   "deal_pct": 32,
+   "deal_pct": 30,
    "gone": true
   },
   {
@@ -233787,7 +233992,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 32,
+   "deal_pct": 30,
    "gone": true,
    "also_on": [],
    "dup_group": [
@@ -233836,11 +234041,57 @@
    "status": "rejete",
    "also_on": [],
    "dup_group": [
-    "2d:m2479434217",
-    "2d:m2480388716"
+    "2d:m2480388716",
+    "2d:m2481354673"
    ],
-   "deal_pct": 32,
+   "deal_pct": 30,
    "gone": false
+  },
+  {
+   "uid": "2d:m2481354673",
+   "source": "2dehands",
+   "country": "BE",
+   "id": "m2481354673",
+   "model": "golf6gti",
+   "family": "golf",
+   "fuel": "Benzine",
+   "title": "Volkswagen Golf GTI Adidas Edition TUNED19\" JR23 + NWE MOTOR",
+   "url": "https://www.2dehands.be/v/auto-s/volkswagen/m2481354673-volkswagen-golf-gti-adidas-edition-tuned19-jr23-nwe-motor",
+   "price": 17500,
+   "km": 122800,
+   "year": 2012,
+   "transmission": "Handgeschakeld",
+   "city": "Bilzen",
+   "seller": "Mlodzia",
+   "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/93ae5fbd-c1ce-4326-8ea3-5a10e9429d45?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": false,
+   "needs_eval": false,
+   "price_ht": 14463,
+   "doors": null,
+   "color": null,
+   "cost": 14463,
+   "checks": {
+    "generation": "ok",
+    "auto": "non",
+    "toit": "non",
+    "portes": "?",
+    "couleur": "?",
+    "tva": "non indiqué"
+   },
+   "reasons": [
+    "pas automatique",
+    "pas de toit ouvrant"
+   ],
+   "warnings": [],
+   "status": "rejete",
+   "also_on": [],
+   "dup_group": [
+    "2d:m2480388716",
+    "2d:m2481354673"
+   ],
+   "deal_pct": 30
   },
   {
    "uid": "as:2bf5d9c8-ec07-458a-a21b-576f8d20db24",
@@ -243489,7 +243740,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 34,
+   "deal_pct": 30,
    "gone": true,
    "seller_type": "pro",
    "vat_flag": null,
@@ -243537,7 +243788,7 @@
    "seller_type": "pro",
    "vat_flag": null,
    "body_read": true,
-   "deal_pct": 34,
+   "deal_pct": 30,
    "gone": false
   },
   {
@@ -243581,7 +243832,7 @@
    "seller_type": "pro",
    "vat_flag": null,
    "body_read": true,
-   "deal_pct": 13,
+   "deal_pct": 11,
    "gone": false
   },
   {
@@ -257951,7 +258202,7 @@
    "status": "rejete",
    "seller_type": "pro",
    "vat_flag": false,
-   "deal_pct": 21,
+   "deal_pct": 19,
    "gone": false,
    "also_on": [
     "Marktplaats"
@@ -258008,7 +258259,7 @@
     "as:dd6cfd74-f13e-42a2-af5d-91bfb363b71c",
     "mp:m2472116101"
    ],
-   "deal_pct": 21,
+   "deal_pct": 19,
    "gone": false,
    "doors": 3,
    "color": "zwart Metallic"
@@ -258055,7 +258306,7 @@
    "seller_type": "pro",
    "vat_flag": null,
    "body_read": true,
-   "deal_pct": 21,
+   "deal_pct": 19,
    "gone": false
   },
   {
@@ -258095,7 +258346,7 @@
    ],
    "warnings": [],
    "status": "rejete",
-   "deal_pct": 43,
+   "deal_pct": 39,
    "gone": true,
    "seller_type": "pro",
    "vat_flag": null,
@@ -258149,7 +258400,7 @@
    "status": "rejete",
    "seller_type": "pro",
    "vat_flag": false,
-   "deal_pct": 43,
+   "deal_pct": 39,
    "gone": false,
    "also_on": [
     "Marktplaats"
@@ -258207,7 +258458,7 @@
     "as:ff791384-930a-4e13-b2e8-8263be8b7e2e",
     "mp:m2478067997"
    ],
-   "deal_pct": 43,
+   "deal_pct": 39,
    "gone": false
   },
   {
@@ -271771,7 +272022,7 @@
    "seller": "HooG Selections B.V.",
    "image": "https://prod.pictures.autoscout24.net/listing-images/3076b0dc-f46f-4ad8-a6ed-666997667e99_60879432-d7ec-4c27-b162-21c3d22951ef.jpg/250x188.webp",
    "first_seen": "2026-12-08T15:55:13+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": true,
    "needs_eval": false,
    "price_ht": 14008,
@@ -303434,7 +303685,7 @@
    "status": "rejete",
    "seller_type": "pro",
    "vat_flag": null,
-   "deal_pct": 100,
+   "deal_pct": 96,
    "gone": true,
    "doors": null,
    "color": null
@@ -303480,7 +303731,7 @@
    "seller_type": "pro",
    "vat_flag": null,
    "body_read": true,
-   "deal_pct": 100,
+   "deal_pct": 96,
    "gone": true
   },
   {
@@ -303524,7 +303775,7 @@
    "seller_type": "pro",
    "vat_flag": null,
    "body_read": true,
-   "deal_pct": 100,
+   "deal_pct": 96,
    "gone": true
   },
   {
@@ -303568,7 +303819,7 @@
    "seller_type": "pro",
    "vat_flag": null,
    "body_read": true,
-   "deal_pct": 100,
+   "deal_pct": 96,
    "gone": true
   },
   {
@@ -303612,7 +303863,7 @@
    "seller_type": "pro",
    "vat_flag": null,
    "body_read": true,
-   "deal_pct": 100,
+   "deal_pct": 96,
    "gone": true
   },
   {
@@ -303633,7 +303884,7 @@
    "seller": "Z-Motors",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/94070bbe-7eb7-4723-b3d3-84efda96afcc?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": true,
    "needs_eval": false,
    "price_ht": 18595,
@@ -303656,7 +303907,8 @@
    "seller_type": "pro",
    "vat_flag": null,
    "body_read": true,
-   "deal_pct": 100
+   "deal_pct": 96,
+   "gone": false
   },
   {
    "uid": "mp:m2464223211",
@@ -303761,7 +304013,7 @@
    "seller": "Albers Sportscars B.V.",
    "image": "https://prod.pictures.autoscout24.net/listing-images/d6adb4d7-f861-4a97-b11e-01fa0dc9b785_0d5e4fce-266a-4029-8a9d-2b75decf3d9b.jpg/250x188.webp",
    "first_seen": "2026-12-24T14:56:08+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": true,
    "needs_eval": false,
    "price_ht": 20620,
@@ -311524,7 +311776,7 @@
    "seller": "Banier Automotive",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b1600302-961c-43fe-a185-1b9f07c1063c?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-11-12T16:27:50+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -316156,7 +316408,7 @@
    "seller": "rr8745bnr8",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/bb0f76a2-9c89-44b8-8de0-7a1d5c2b9124?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-11-12T16:27:50+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": null,
@@ -321933,7 +322185,7 @@
    "seller": "Nordemeule automotive",
    "image": "https://prod.pictures.autoscout24.net/listing-images/b886573a-3a31-4641-be22-478cb64f8375_34c78a75-b209-43e4-b8d2-99bdb4d22617.jpg/250x188.webp",
    "first_seen": "2026-11-12T16:27:50+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": true,
    "needs_eval": false,
    "gone": false,
@@ -322622,7 +322874,7 @@
    "seller": "HVM Nederland",
    "image": "https://prod.pictures.autoscout24.net/listing-images/c9b2aa7d-d27c-4cec-ac4e-7b1c6c631a6c_879f75c9-24e0-4e23-9458-c4a1c3bc50cc.jpg/250x188.webp",
    "first_seen": "2026-11-12T16:27:50+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": true,
    "needs_eval": false,
    "price_ht": null,
@@ -323609,7 +323861,7 @@
    "seller": "VivanteCars",
    "image": "https://prod.pictures.autoscout24.net/listing-images/4d5adeac-062f-4764-a098-c155515411f2_4aa1c0b4-2b51-48e1-bedb-446aa2910c90.jpg/250x188.webp",
    "first_seen": "2026-11-12T16:27:50+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": null,
@@ -325673,7 +325925,7 @@
    "seller": "CarsPelt",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/b4068d91-9a18-416d-af0e-bd072496941b?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-11-12T17:28:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": null,
@@ -329217,7 +329469,8 @@
    "also_on": [],
    "dup_group": [
     "2d:m2454904496",
-    "2d:m2460718635"
+    "2d:m2460718635",
+    "2d:m2481394207"
    ]
   },
   {
@@ -329270,7 +329523,7 @@
    "seller": "Autobedrijf Hugo Floin",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/ba/ba07c6aa-563f-4c3a-8968-aa66c9477940?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-11-12T17:28:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": null,
@@ -329311,7 +329564,7 @@
    "seller": "H CARS",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/830d0d97-8c3b-46c3-b59b-7e7c6f4d15cf?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-11-12T17:28:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": null,
@@ -329407,7 +329660,7 @@
    "seller": "Cars",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/66/66577826-0027-4a98-992d-c5b54c3571d0?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-11-12T17:28:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": null,
@@ -331173,7 +331426,7 @@
    "seller": "Your Motors",
    "image": "https://prod.pictures.autoscout24.net/listing-images/584300bd-25bf-43bd-a69a-b8b2f4a40a6a_b0cfa8dc-99b4-4367-859f-d50c40150ca8.jpg/250x188.webp",
    "first_seen": "2026-11-12T17:28:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": true,
    "needs_eval": false,
    "gone": false,
@@ -331248,7 +331501,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/99b64da6-62c2-42de-9e43-87f4f8ccdafe_6529d32a-0c1d-408e-a07e-1be803d00fec.jpg/250x188.webp",
    "first_seen": "2026-11-12T17:28:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": null,
@@ -331325,7 +331578,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/284ac796-a2ca-4472-bc06-7734a63d6d80_3da6227b-c639-4c6c-90f2-b0d6017dc2d8.jpg/250x188.webp",
    "first_seen": "2026-11-12T17:28:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": true,
    "needs_eval": false,
    "price_ht": null,
@@ -331420,7 +331673,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/e279dd56-24a4-463d-9533-1101148b9489_376a495f-39f8-4f81-928a-4983ea4ac12a.jpg/250x188.webp",
    "first_seen": "2026-11-12T17:28:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": null,
@@ -331500,7 +331753,7 @@
    "seller": "BB Autohaus",
    "image": "https://prod.pictures.autoscout24.net/listing-images/34db52d6-a4d1-4dea-b996-301ba5c84a52_018fcb11-27ea-45a5-af9b-738ae66ae6ac.jpg/250x188.webp",
    "first_seen": "2026-11-12T17:28:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": true,
    "needs_eval": false,
    "price_ht": null,
@@ -331577,7 +331830,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/1d98fdd2-9362-4ecb-b0fa-6aad6d26df48_8e6a75c2-9248-4040-8000-1995f305c53a.jpg/250x188.webp",
    "first_seen": "2026-11-12T17:28:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": null,
@@ -331612,7 +331865,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/d076c8ca-7696-4dd9-b5b3-d84483740f9d_5f057db1-2ad9-4a3e-95cc-cd2223a71848.jpg/250x188.webp",
    "first_seen": "2026-11-12T17:28:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": true,
    "needs_eval": false,
    "price_ht": null,
@@ -331750,7 +332003,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/36d8fd94-7705-45ad-a535-0ef114ca7147_eea4bbbb-0c13-4d6a-8091-8920cdf68833.jpg/250x188.webp",
    "first_seen": "2026-11-12T17:28:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": true,
    "needs_eval": false,
    "price_ht": null,
@@ -331792,7 +332045,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/30dfd00a-2696-42df-9ca0-03359ed4ed81_b025e746-dd79-4219-8914-1f2df9a0a567.jpg/250x188.webp",
    "first_seen": "2026-11-12T17:28:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": true,
    "needs_eval": false,
    "price_ht": null,
@@ -331904,7 +332157,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/a5edd282-297e-4e83-b1b9-577d4a016e21_39bc4082-a318-4a81-8515-3ad5e65d93f4.jpg/250x188.webp",
    "first_seen": "2026-11-12T17:28:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -331937,7 +332190,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/be4a53d3-5eeb-4a91-8ca2-5218c6e07988_ceff6763-0235-4ec5-b349-9a4e43134a1e.jpg/250x188.webp",
    "first_seen": "2026-11-12T17:28:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": true,
    "needs_eval": false,
    "price_ht": null,
@@ -332059,7 +332312,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/06b61cb2-5c8e-4d1b-8a76-ec501d8958d4_afac9c6e-2947-43ae-a1fe-a4edcf47c745.jpg/250x188.webp",
    "first_seen": "2026-11-12T17:28:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": null,
@@ -332092,7 +332345,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/b921146c-a070-4920-834e-5a8ddd649256_81ceb40d-e3c2-41e2-a14a-759a877d0e59.jpg/250x188.webp",
    "first_seen": "2026-11-12T17:28:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": null,
@@ -332134,7 +332387,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/3494f26c-5172-49eb-a1ce-29c79e67d41b_249d6316-e674-4589-975e-507271682f24.jpg/250x188.webp",
    "first_seen": "2026-11-12T17:28:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": true,
    "needs_eval": false,
    "price_ht": null,
@@ -332174,7 +332427,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/1368aab4-5867-4d8f-b605-e584b5c9777b_846eb560-58be-400f-9b39-c7ec5281651d.jpg/250x188.webp",
    "first_seen": "2026-11-12T17:28:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": null,
@@ -332249,7 +332502,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/41f6db69-15c4-41da-88c2-f6ceef69e6a7_8555627d-d2c3-4da9-9f5f-b67c585d7c04.jpg/250x188.webp",
    "first_seen": "2026-11-12T17:28:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": true,
    "needs_eval": false,
    "price_ht": null,
@@ -332291,7 +332544,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/b8d14c8b-8115-4b90-b012-d0feeb05b732_df3b66ae-4b23-4349-a707-3ebe035a5069.jpg/250x188.webp",
    "first_seen": "2026-11-12T17:28:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": true,
    "needs_eval": false,
    "price_ht": null,
@@ -332383,7 +332636,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/dc9a9b05-98c6-4ebb-a8ab-179009ac21b7_0fb6a4a3-b7f8-4078-86fa-322e61a37dc8.jpg/250x188.webp",
    "first_seen": "2026-11-12T17:28:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": null,
@@ -332418,7 +332671,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/c598d9d8-f3be-4bd9-9538-da1ea2d7befe_089c635d-0f13-4f8b-bbdb-6a63cd5956bb.jpg/250x188.webp",
    "first_seen": "2026-11-12T17:28:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": true,
    "needs_eval": false,
    "price_ht": null,
@@ -332453,7 +332706,7 @@
    "seller": "GOLD CARS SRL",
    "image": "https://prod.pictures.autoscout24.net/listing-images/0441e46d-8f08-4aa9-897e-9ec52e376379_f33bc504-3bfe-4335-90e1-6f9a91382fef.jpg/250x188.webp",
    "first_seen": "2026-11-12T17:28:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": null,
@@ -332502,7 +332755,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/250674c1-b87d-4961-bc4f-e355bed57da0_665e38cb-d9dd-43cf-ab3e-a4af95f59f21.jpg/250x188.webp",
    "first_seen": "2026-11-12T17:28:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": true,
    "needs_eval": false,
    "price_ht": null,
@@ -332704,7 +332957,7 @@
    "seller": "Concept Automobile",
    "image": "https://prod.pictures.autoscout24.net/listing-images/3b128532-7d64-4c63-a67a-6925a8b91021_7f97cb69-b144-4f4e-9379-32d46fd2fd53.jpg/250x188.webp",
    "first_seen": "2026-11-12T17:28:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": true,
    "needs_eval": false,
    "price_ht": null,
@@ -333762,7 +334015,8 @@
    "also_on": [],
    "dup_group": [
     "2d:m2454904496",
-    "2d:m2460718635"
+    "2d:m2460718635",
+    "2d:m2481394207"
    ],
    "deal_pct": null,
    "gone": false
@@ -338547,7 +338801,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/58249901-c236-4c08-9830-e010fd7210cf_7f97534b-c286-498d-8edf-fd1dcc9ba56e.jpg/250x188.webp",
    "first_seen": "2026-11-14T14:56:52+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": null,
@@ -345159,7 +345413,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/5a27cbb2-ffcf-4b6e-8f1e-29af59d17ac3_737ef9f2-2784-4ad3-9f1f-a57576a84a8e.jpg/250x188.webp",
    "first_seen": "2026-11-18T18:53:43+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": true,
    "needs_eval": false,
    "price_ht": null,
@@ -345205,7 +345459,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/b64caf6f-d09c-4b4a-9411-ea0748371069_de40e849-aa88-4826-ba8e-2007a6dcd544.jpg/250x188.webp",
    "first_seen": "2026-11-18T18:53:43+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": null,
@@ -349350,7 +349604,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/6d060cc7-0e21-4c91-a746-cc57c5a590c4_99cf2690-8682-42b1-99b9-ae7c8f0c2d1c.jpg/250x188.webp",
    "first_seen": "2026-11-20T15:45:12+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": null,
@@ -354758,7 +355012,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/a51a4df6-178b-4aeb-bee5-4156277bb6d4_80d2bebb-944c-4733-a7fc-cde99fe14e71.jpg/250x188.webp",
    "first_seen": "2026-11-21T11:03:36+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": null,
@@ -354831,7 +355085,7 @@
    "seller": "E.S.C. SPRL",
    "image": "https://prod.pictures.autoscout24.net/listing-images/e6183c80-83ba-4304-b9f0-ac070d6e625e_c3d834ea-154e-4e4a-9bff-970b9f95ba25.jpg/250x188.webp",
    "first_seen": "2026-11-21T11:03:36+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": null,
@@ -354864,7 +355118,7 @@
    "seller": "Garage Valepin",
    "image": "https://prod.pictures.autoscout24.net/listing-images/83a0db91-25e6-41e7-af48-e6c9604a76f5_aa00dbb5-4cd9-4575-b6c8-80634b50c50b.jpg/250x188.webp",
    "first_seen": "2026-11-21T11:03:36+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": null,
@@ -354897,7 +355151,7 @@
    "seller": "Ardi Automobile",
    "image": "https://prod.pictures.autoscout24.net/listing-images/8bfe1250-18eb-465a-b986-616e6cfb95f9_e590b993-d84b-4b2a-9882-a6ddfa0184e8.jpg/250x188.webp",
    "first_seen": "2026-11-21T11:03:36+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": null,
@@ -354930,7 +355184,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/823b83ca-2c11-4fb5-92af-802e787e123f_ea129c65-61fc-4e7d-addb-2db703ee155a.jpg/250x188.webp",
    "first_seen": "2026-11-21T11:03:36+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": null,
@@ -354970,7 +355224,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/f55ba0dc-1e11-45c9-99e3-972e443c0c84_cd4eea40-d34a-42ec-ba9e-b1b82798d49a.jpg/250x188.webp",
    "first_seen": "2026-11-21T11:03:36+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": null,
@@ -355003,7 +355257,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/27ad675a-9ff4-4b0a-9102-7c55e036d0a1_763b0e12-83a9-4018-b421-6196e713e08a.jpg/250x188.webp",
    "first_seen": "2026-11-21T11:03:36+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": null,
@@ -355043,7 +355297,7 @@
    "seller": "Vak Garage - Autobedrijf Bellens",
    "image": "https://prod.pictures.autoscout24.net/listing-images/c2f906d7-d601-4cd7-9b32-9f24157d302f_2b0ee665-7765-43bf-83d1-f78ca53de690.jpg/250x188.webp",
    "first_seen": "2026-11-21T11:03:36+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -355964,7 +356218,7 @@
    "seller": "Sam",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f2652ac9-91e1-49f7-9c2b-99be9fe3960b?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-11-21T18:06:36+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": null,
@@ -356552,7 +356806,7 @@
    "seller": "Hoetink Automotive",
    "image": "https://prod.pictures.autoscout24.net/listing-images/da8d9ff2-5ce0-407a-96b2-a6ab51d1ba3c_9caff5e9-c90b-4fb9-8609-cd6b494e548d.jpg/250x188.webp",
    "first_seen": "2026-11-21T18:06:36+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -360886,7 +361140,7 @@
    "seller": "Spain Classics",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b8a5ad4d-0954-4c31-a890-ddedbd428965?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-11-24T01:43:53+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "price_ht": null,
@@ -362460,7 +362714,7 @@
    "seller": "Quality Cars",
    "image": "https://prod.pictures.autoscout24.net/listing-images/0f2df2c9-5ecf-4c2a-b702-62d48a671a2a_ebbe1819-6591-41db-9700-50ccbdce2ff5.jpg/250x188.webp",
    "first_seen": "2026-11-24T01:43:53+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": true,
    "needs_eval": false,
    "price_ht": null,
@@ -368201,7 +368455,12 @@
    "price_ht": null,
    "cost": null,
    "deal_pct": null,
-   "gone": false
+   "gone": false,
+   "also_on": [],
+   "dup_group": [
+    "mp:m2470362753",
+    "mp:m2481324189"
+   ]
   },
   {
    "uid": "mp:m2470355091",
@@ -368237,7 +368496,8 @@
    "also_on": [],
    "dup_group": [
     "mp:m2470355091",
-    "mp:m2475446041"
+    "mp:m2475446041",
+    "mp:m2481314828"
    ]
   },
   {
@@ -368258,7 +368518,7 @@
    "seller": "De Sleutelbloem Auto's",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e5b4506f-642f-46d1-a510-1fa7cceef631?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-11-26T15:46:07+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -370146,7 +370406,12 @@
    "price_ht": null,
    "cost": null,
    "deal_pct": null,
-   "gone": false
+   "gone": false,
+   "also_on": [],
+   "dup_group": [
+    "mp:m2470401430",
+    "mp:m2481366717"
+   ]
   },
   {
    "uid": "mp:m2470400352",
@@ -370210,7 +370475,12 @@
    "price_ht": null,
    "cost": null,
    "deal_pct": null,
-   "gone": false
+   "gone": false,
+   "also_on": [],
+   "dup_group": [
+    "mp:m2470399186",
+    "mp:m2481363800"
+   ]
   },
   {
    "uid": "mp:m2470389923",
@@ -370262,7 +370532,7 @@
    "seller": "AutoCentrum Leeuwarden",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ba5e1347-43d1-4419-b278-47aa5ec27160?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-11-27T00:01:50+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -374222,7 +374492,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/20af094c-ce13-4744-86b4-b4419e899c05_bc3bd944-0447-4143-a947-acc5b6374ed7.jpg/250x188.webp",
    "first_seen": "2026-11-28T00:41:13+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -375193,7 +375463,7 @@
    "seller": "K.V.",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ece6aea6-c34f-44d9-b06d-33373afce696?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-11-28T17:02:13+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -375951,7 +376221,7 @@
    "seller": "Artar Motors",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/a195f7f9-3792-4788-aa4b-9c37aea9621d?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-11-28T17:02:13+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -377238,7 +377508,7 @@
    "seller": "Euromax Auto's B.V.",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e2d1ca2b-506e-49b4-a485-28eef84c5fa2?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-11-29T12:12:16+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -377666,7 +377936,7 @@
    "seller": "Autohandel Ivan BV",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/f5b84263-cd78-406d-ade0-6d148e155011?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-11-29T12:12:16+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -378345,7 +378615,7 @@
    "seller": "Ruud",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6fbed787-93fd-4f6d-ac85-b496a238c533?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-11-29T20:41:54+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -380781,7 +381051,7 @@
    "seller": "Car Outlet Hoogeveen BV",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/0b25f783-481b-4915-b36d-6b3b6bf4ca23?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-01T01:35:31+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -382750,7 +383020,7 @@
    "seller": "Your Motors",
    "image": "https://prod.pictures.autoscout24.net/listing-images/c45af7cb-219e-4c11-9ef4-0354747a9a78_f518e23f-458b-4b58-b0f0-e46fa68b2507.jpg/250x188.webp",
    "first_seen": "2026-12-01T18:05:26+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -382896,7 +383166,7 @@
    "seller": "Kortenray Auto's",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2c3d6e39-c364-4ca8-922a-42af1f7b9736?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-02T15:02:34+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -384259,7 +384529,7 @@
    "seller": "Euromax Auto's",
    "image": "https://prod.pictures.autoscout24.net/listing-images/8486ff4e-1fd5-47b0-8a54-39e44879073c_aa53627c-14f2-400a-8011-56f9e55787ba.jpg/250x188.webp",
    "first_seen": "2026-12-02T15:02:34+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "gone": false,
@@ -384748,7 +385018,7 @@
    "seller": "Autobedrijf Huisman De Graaf",
    "image": "https://prod.pictures.autoscout24.net/listing-images/44658d39-1cfc-447f-9a7d-e78484107363_61e69337-3dda-4a17-9fed-733bc9381987.jpg/250x188.webp",
    "first_seen": "2026-12-02T15:02:34+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "gone": false,
@@ -386813,7 +387083,7 @@
    "seller": "M. Van der Weele Auto's",
    "image": "https://prod.pictures.autoscout24.net/listing-images/10b3dd65-9564-4ba2-810c-0ff008aacdf1_5203ee51-76ff-4252-bfa4-644339a87287.jpg/250x188.webp",
    "first_seen": "2026-12-02T15:02:34+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -389053,7 +389323,7 @@
    "seller": "Autobedrijf Roode",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/bc62e6d8-055c-471a-96cf-fa59af8762bf?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-02T15:22:26+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -390303,7 +390573,7 @@
    "seller": "KM Autobedrijf",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/9b152b9d-20a5-420e-a63d-9503b15cb03e?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-02T15:22:26+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -394966,7 +395236,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/0e1dedc7-6814-444d-a861-153bccd6bbff_e8922f7a-ff57-4974-8097-4766da3e3f2e.jpg/250x188.webp",
    "first_seen": "2026-12-03T17:12:40+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -395358,7 +395628,7 @@
    "seller": "Ben de Rooy B.V.",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e9208e62-6cc5-46b9-83fe-ecee64389fab?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-04T09:12:39+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -396324,7 +396594,7 @@
    "seller": "ORC Cars",
    "image": "https://prod.pictures.autoscout24.net/listing-images/d6d30b22-6699-4d5e-9ec5-9023bfc6dfc3_46d75b86-d6f9-4065-99e0-7158e87942d1.jpg/250x188.webp",
    "first_seen": "2026-12-04T09:12:39+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -397332,7 +397602,7 @@
    "seller": "Vink Auto's",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6e8e9704-4d83-4668-a9a0-099ce8fab68a?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-04T18:09:06+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -398836,7 +399106,7 @@
    "seller": "BB Autohaus",
    "image": "https://prod.pictures.autoscout24.net/listing-images/9bc76dac-1716-4bf2-8861-5219d49ee1ae_60947972-5aa0-495b-a5ed-62c0af2f6014.jpg/250x188.webp",
    "first_seen": "2026-12-04T18:09:06+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -399415,7 +399685,7 @@
    "seller": "Uck automobile",
    "image": "https://prod.pictures.autoscout24.net/listing-images/5f096ab9-bbdf-4bfd-b203-1b01584bb26d_bc23a507-5c60-4368-811c-8905a5244c25.jpg/250x188.webp",
    "first_seen": "2026-12-05T01:04:52+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -400085,7 +400355,7 @@
    "seller": "KM Autobedrijf",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/03c02c76-97a7-4660-b8f0-9a489993b44d?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-05T17:51:23+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -401564,7 +401834,7 @@
    "seller": "ALPHA CARS SPRL",
    "image": "https://prod.pictures.autoscout24.net/listing-images/059e8685-2f1b-4e46-b0e8-d874b8835dae_2623d430-9dc0-4f4c-a973-52506f99e832.jpg/250x188.webp",
    "first_seen": "2026-12-05T17:51:23+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -401628,7 +401898,7 @@
    "seller": "LDK automotive",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/0baad0d4-4c5e-4a22-843b-728f309e52db?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-05T23:55:44+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -404317,7 +404587,7 @@
    "seller": "LDK automotive",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/54e6b931-3e0f-424d-a195-a1be56e31dab?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-07T15:44:54+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -405498,7 +405768,7 @@
    "seller": "LDK Automotive",
    "image": "https://prod.pictures.autoscout24.net/listing-images/b45052c5-5720-429a-b701-9f64e4e750a2_fb74fe07-06b9-4820-b19d-3c8174b14e63.jpg/250x188.webp",
    "first_seen": "2026-12-07T15:44:54+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -405539,7 +405809,7 @@
    "seller": "Autovero.nl",
    "image": "https://prod.pictures.autoscout24.net/listing-images/fad0fe41-1fb5-4d9c-9cc8-64e5479cfdeb_ff24107c-1499-4b3f-a259-cedbf29ec21c.jpg/250x188.webp",
    "first_seen": "2026-12-07T15:44:54+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -405590,7 +405860,7 @@
    "seller": "Zwanink & Liefting Bedrijfswagens",
    "image": "https://prod.pictures.autoscout24.net/listing-images/a9a8f00e-5660-423d-b7de-84f6d4cb01b3_79d38b36-2121-41cc-ac16-d4d3720b0fc6.jpg/250x188.webp",
    "first_seen": "2026-12-07T15:44:54+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -408539,7 +408809,7 @@
    "seller": "Wagenwereld",
    "image": "https://prod.pictures.autoscout24.net/listing-images/d2b7c66c-324d-4cd3-8c3a-cc7fd4df84a6_f125d5b4-4a66-4abd-8786-aca5d2c09f7e.jpg/250x188.webp",
    "first_seen": "2026-12-08T15:55:13+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -411057,7 +411327,7 @@
    "seller": "Van Leeuwen Auto's Assen B.V.",
    "image": "https://prod.pictures.autoscout24.net/listing-images/9230bd9b-7216-493c-b63b-eaf6e07b7495_8f3574ee-37d3-4870-81ef-8ba68bbbb303.jpg/250x188.webp",
    "first_seen": "2026-12-09T13:40:48+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -411631,7 +411901,8 @@
    "also_on": [],
    "dup_group": [
     "mp:m2470355091",
-    "mp:m2475446041"
+    "mp:m2475446041",
+    "mp:m2481314828"
    ],
    "deal_pct": null,
    "gone": false
@@ -411811,15 +412082,15 @@
    "fuel": "Benzine",
    "title": "Volkswagen Golf 1.4 TSI /PANO/MASSAGEST/PARKASS/AIRCO/NWAPK/",
    "url": "https://www.marktplaats.nl/v/auto-s/volkswagen/m2475447874-volkswagen-golf-1-4-tsi-pano-massagest-parkass-airco-nwapk",
-   "price": 9495,
+   "price": 9295,
    "km": 154122,
    "year": 2013,
    "transmission": "Handgeschakeld",
    "city": "Udenhout",
    "seller": "AKB CARS",
-   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a3681348-b637-4a56-98a9-0aa730f7eadd?rule=ecg_mp_eps$_82.jpg",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6c61f8d5-1896-4ac9-8dff-dc50650de2dd?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-10T04:35:24+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -411831,7 +412102,14 @@
    "price_ht": null,
    "cost": null,
    "deal_pct": null,
-   "gone": false
+   "gone": false,
+   "price_history": [
+    [
+     "2026-12-27",
+     9495
+    ]
+   ],
+   "prev_price": 9495
   },
   {
    "uid": "mp:m2475429460",
@@ -412722,7 +413000,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/0c77ca73-a40f-4ae3-81aa-463e0c0ce07d_f6c1f0b0-59e2-4c0c-9409-9acd64041697.jpg/250x188.webp",
    "first_seen": "2026-12-10T04:35:24+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -412746,7 +413024,7 @@
    "fuel": "Benzine",
    "title": "Volkswagen Golf Golf 1.4 TSI Highline DSG",
    "url": "https://www.autoscout24.be/nl/aanbod/volkswagen-golf-golf-1-4-tsi-highline-dsg-benzine-cat_ma74mo2084-1c9c967d-1005-4135-aa57-b3eed99b8b1d",
-   "price": 3200,
+   "price": 2900,
    "km": 145000,
    "year": 2009,
    "first_reg": "04-2009",
@@ -412755,7 +413033,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/1c9c967d-1005-4135-aa57-b3eed99b8b1d_41442dd0-8e1f-4881-a089-370ed3ff0723.jpg/250x188.webp",
    "first_seen": "2026-12-10T04:35:24+00:00",
-   "last_seen": "2026-12-26T21:04:39+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -412767,7 +413045,7 @@
    "price_ht": null,
    "cost": null,
    "deal_pct": null,
-   "gone": true,
+   "gone": false,
    "price_history": [
     [
      "2026-12-12",
@@ -412776,9 +413054,13 @@
     [
      "2026-12-26",
      3450
+    ],
+    [
+     "2026-12-27",
+     3200
     ]
    ],
-   "prev_price": 3450
+   "prev_price": 3200
   },
   {
    "uid": "mp:m2475601659",
@@ -414514,7 +414796,14 @@
    "price_ht": null,
    "cost": null,
    "deal_pct": null,
-   "gone": false
+   "gone": false,
+   "also_on": [
+    "AutoScout24.be"
+   ],
+   "dup_group": [
+    "2d:m2475627741",
+    "asbe:8a36771a-0e65-4c53-bcc9-cdd2de7b7b9b"
+   ]
   },
   {
    "uid": "2d:m2475662857",
@@ -415230,7 +415519,7 @@
    "seller": "Autofarm Sijbrandaburen B.V.",
    "image": "https://prod.pictures.autoscout24.net/listing-images/d6b022c6-efb3-459a-9333-7d0cf04c69c5_09f4360b-00b4-4634-a358-9dfe79030afc.jpg/250x188.webp",
    "first_seen": "2026-12-10T20:13:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -415588,7 +415877,7 @@
    "seller": "J. Donderwinkel auto's",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8d4cae93-eab4-4b45-85dc-b6c30e107de5?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-11T10:24:15+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -416445,7 +416734,7 @@
    "seller": "Autobedrijf Gerdes",
    "image": "https://prod.pictures.autoscout24.net/listing-images/2e599547-d1e3-4a80-b18b-713aba0164c7_6c98f53e-d0b5-4f25-a52b-3a7c81acfd97.jpg/250x188.webp",
    "first_seen": "2026-12-11T10:24:15+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "gone": false,
@@ -416485,7 +416774,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/b402dbce-d487-4b4a-b476-a3a051f4efe6_d17625a2-eb47-49ed-a56f-177e661ec37d.jpg/250x188.webp",
    "first_seen": "2026-12-11T10:24:15+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -416556,7 +416845,7 @@
    "seller": "Autobedrijf Kaatsland",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/fa28314b-6523-41bf-8e7c-c9f5d56b3151?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-12T03:30:17+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -417324,7 +417613,7 @@
    "seller": "Car Outlet Hoogeveen BV",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/84d0c0b1-6772-472d-b911-1d8fb205f573?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-12T03:30:17+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -418766,7 +419055,7 @@
    "seller": "Autobedrijf R&H",
    "image": "https://prod.pictures.autoscout24.net/listing-images/12b5f85b-abde-475e-ba64-8cbe2eb8fd3e_58588ded-3903-4d4e-b7d9-2044b0e92588.jpg/250x188.webp",
    "first_seen": "2026-12-12T03:30:17+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -418806,7 +419095,7 @@
    "seller": "STM Auto's B.V.",
    "image": "https://prod.pictures.autoscout24.net/listing-images/5790e7b1-fbea-4fa2-a0ef-d67e722ed784_fb2c966d-2cc6-4164-bc1c-5c4a80c7f5a9.jpg/250x188.webp",
    "first_seen": "2026-12-12T03:30:17+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -419664,7 +419953,7 @@
    "seller": "Dessler BV/SRL",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/b0ee2e0b-52a3-426f-992e-f3dda9ea060e?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-12T18:55:17+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -420493,9 +420782,9 @@
    "transmission": "Handgeschakeld",
    "city": "Harelbeke",
    "seller": "Bel-Car",
-   "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/70f85d58-01ed-4b4f-a9d5-270ae6b0d0cb?rule=ecg_mp_eps$_82.jpg",
+   "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/aba32223-749d-4fb7-9580-e9e1aa32929b?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-12T18:55:17+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -421111,7 +421400,7 @@
    "seller": "Auto Vogue",
    "image": "https://prod.pictures.autoscout24.net/listing-images/9041ba35-e37c-4db9-bca7-5e814eac259b_aed78d17-cac6-4e0e-9018-23fde7d677ba.jpg/250x188.webp",
    "first_seen": "2026-12-12T18:55:17+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -421151,7 +421440,7 @@
    "seller": "Van Hunnik Automotive B.V.",
    "image": "https://prod.pictures.autoscout24.net/listing-images/d06f5efc-a4ae-499d-a852-f55d390dd073_a9cf68ed-23ab-4be6-a2ff-1a605625843b.jpg/250x188.webp",
    "first_seen": "2026-12-12T18:55:17+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -422708,7 +422997,7 @@
    "seller": "Noelle",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b1f7b8ae-ed85-47f6-ba69-817f86c12722?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-13T23:37:57+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -424086,7 +424375,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/3a99758c-4d87-4b64-a217-fe9e81059b19_5d9ae6c7-db64-40db-8ecf-fe23089995d7.jpg/250x188.webp",
    "first_seen": "2026-12-13T23:37:57+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -424168,7 +424457,7 @@
    "seller": "Autobedrijf Kaatsland",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/04494d60-ce47-42db-ad8b-dc96541dccaf?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-14T10:59:45+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -424303,7 +424592,7 @@
    "seller": "Loyaal Auto's",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b012f61b-4dba-41df-bc9b-f81d7ceeb3b7?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-14T10:59:45+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -426080,7 +426369,7 @@
    "seller": "Autobedrijf Flevocenter",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/27632586-45c7-4416-84bc-9e2c2cb93507?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-15T08:25:40+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -426498,7 +426787,12 @@
    "price_ht": null,
    "cost": null,
    "deal_pct": null,
-   "gone": false
+   "gone": false,
+   "also_on": [],
+   "dup_group": [
+    "2d:m2477012646",
+    "2d:m2481402788"
+   ]
   },
   {
    "uid": "2d:m2476973980",
@@ -426944,7 +427238,7 @@
    "seller": "LC Cars Lanaken",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/2bdb606f-0752-4a42-b039-2ddd57b82842?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-15T08:25:40+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -428088,7 +428382,7 @@
    "seller": "Breider Automotive",
    "image": "https://prod.pictures.autoscout24.net/listing-images/32579c88-f358-43b9-803c-05769ef93008_b4832a1d-7ff3-42d2-bc42-042d9cf5023b.jpg/250x188.webp",
    "first_seen": "2026-12-15T08:25:40+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -428161,7 +428455,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/ce915f27-d3d4-444b-9e7c-7630962dfc7b_130f3490-cada-4fbf-8332-8b967ef9c42f.jpg/250x188.webp",
    "first_seen": "2026-12-15T08:25:40+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -428454,7 +428748,7 @@
    "seller": "Selles Auto's Kamperzeedijk B.V.",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/48892ae9-1bef-4056-b585-d84a2c337cf5?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-16T03:49:30+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -428589,7 +428883,7 @@
    "seller": "RF de Wit Auto's",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a5193dc0-bee6-4029-8baf-b53df459c94e?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-16T03:49:30+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -429123,7 +429417,7 @@
    "seller": "Renshof",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/230dee0b-7713-4f3d-a15e-137929635bc4?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-16T03:49:30+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -429977,7 +430271,7 @@
    "seller": "Romeo",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/790143c9-1d90-45b5-9f19-f381bd9e8749?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-16T03:49:30+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -430524,7 +430818,7 @@
    "seller": "Auto Arjan Enschede",
    "image": "https://prod.pictures.autoscout24.net/listing-images/b04731d6-17fe-4666-95e7-a429cab5ea29_c679acee-51f9-4c31-988f-c5405b529900.jpg/250x188.webp",
    "first_seen": "2026-12-16T03:49:30+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -432581,7 +432875,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/bce57473-d006-4ff9-ba65-5d6532ebc60f_415712d4-468b-4774-bb9c-49b3aa23519e.jpg/250x188.webp",
    "first_seen": "2026-12-16T15:13:23+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -432621,7 +432915,7 @@
    "seller": "AutoMotive Oost B.V.",
    "image": "https://prod.pictures.autoscout24.net/listing-images/7978e65f-9c82-4730-9154-c8c9897e32f2_e2e20c5b-dbf3-42b4-970a-a64c5d4a487e.jpg/250x188.webp",
    "first_seen": "2026-12-16T15:13:23+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -432834,7 +433128,7 @@
    "seller": "bram",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/defada01-cb46-4220-af91-6bce73a8b6a8?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-16T22:40:49+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -434274,7 +434568,7 @@
    "seller": "Autobedrijf Rik van de Burgt B.V.",
    "image": "https://prod.pictures.autoscout24.net/listing-images/64a9bb0b-dec5-4e46-8dc8-9da5ddd6db67_e5663fb3-6633-46e5-aba8-f045707b0736.jpg/250x188.webp",
    "first_seen": "2026-12-17T09:29:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -434551,7 +434845,7 @@
    "seller": "gkk64ycjmr",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f6895405-f47a-4696-998f-1be90113f6cb?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-17T16:03:00+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -434768,7 +435062,7 @@
    "seller": "De Automakelaar Compact Cars",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8ec7084c-157f-4f81-8d20-16e87342a9db?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-17T16:03:00+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -434831,7 +435125,7 @@
    "fuel": "Benzine",
    "title": "Volkswagen Golf 1.2 TSI 77KW 5D 2013 Zwart",
    "url": "https://www.marktplaats.nl/v/auto-s/volkswagen/m2478007459-volkswagen-golf-1-2-tsi-77kw-5d-2013-zwart",
-   "price": 7900,
+   "price": 7300,
    "km": 165096,
    "year": 2013,
    "transmission": "Handgeschakeld",
@@ -434839,7 +435133,7 @@
    "seller": "Rens Blok",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f7d06ff1-57e3-40fb-bb77-903b3dd35cd4?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-17T16:03:00+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -434858,7 +435152,14 @@
    "dup_group": [
     "2d:m2478159372",
     "mp:m2478007459"
-   ]
+   ],
+   "price_history": [
+    [
+     "2026-12-27",
+     7900
+    ]
+   ],
+   "prev_price": 7900
   },
   {
    "uid": "mp:m2477979012",
@@ -435659,7 +435960,7 @@
    "seller": "Autobedrijf Dierdonk",
    "image": "https://prod.pictures.autoscout24.net/listing-images/fb452fef-8bd6-4116-81df-33ce31b2102d_c26c5e09-08cb-40b0-a3ac-185f5aa69c95.jpg/250x188.webp",
    "first_seen": "2026-12-17T16:03:00+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -435781,7 +436082,7 @@
    "seller": "Handelsonderneming Ambergen",
    "image": "https://prod.pictures.autoscout24.net/listing-images/66559a46-cc67-40f4-82bb-4e4c02aca9c7_39f5e91c-bbd5-4467-8b4d-0cd4be78019b.jpg/250x188.webp",
    "first_seen": "2026-12-17T16:03:00+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -436564,7 +436865,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/802e727b-a10f-4946-a71f-1c1eb0fde7a4_374f4911-89ae-40ff-a459-1cb8f6f4fdb1.jpg/250x188.webp",
    "first_seen": "2026-12-17T20:26:36+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -436611,7 +436912,7 @@
    "seller": "M.V.CARS",
    "image": "https://prod.pictures.autoscout24.net/listing-images/80f69ba4-3b16-4be2-a52d-0a236b93e20e_a308ee6d-dfb5-4085-a735-1e4a0fe12649.jpg/250x188.webp",
    "first_seen": "2026-12-17T20:26:36+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -436860,7 +437161,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/68f6563b-18ae-4c04-8c38-35b590d891a2_4f28a112-72b0-4be1-ad93-223e2cd62d86.jpg/250x188.webp",
    "first_seen": "2026-12-17T23:43:50+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -437068,7 +437369,7 @@
    "seller": "KM Autobedrijf",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/391f9c55-81aa-47d2-9da5-5169a3bb7580?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-18T08:49:11+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -437573,7 +437874,7 @@
    "seller": "Keizer & Van Mozzel",
    "image": "https://prod.pictures.autoscout24.net/listing-images/93d232e4-7cee-4f3f-b574-3751192818ba_8d6b4377-de36-4170-bc00-7ef8f6d1fe73.jpg/250x188.webp",
    "first_seen": "2026-12-18T08:49:11+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -437669,7 +437970,7 @@
    "seller": "Auto Garderen",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/082ebb8b-bb36-4dcc-88c2-4f50fd594fc2?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-18T15:40:28+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -439205,7 +439506,7 @@
    "seller": "Auto Er",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/fd88c598-3e0e-438b-b37e-9c26dd5f2816?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-18T15:40:28+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -439237,7 +439538,7 @@
    "seller": "Auto Er",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/8e7aa752-f786-4b64-9d83-d5e572c5024a?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-18T15:40:28+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -439333,7 +439634,7 @@
    "seller": "Auto Er",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/9ae844a4-3c8e-48e4-9a25-353a4f39c7cf?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-18T15:40:28+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -439602,7 +439903,7 @@
    "seller": "Van Dam Automotive",
    "image": "https://prod.pictures.autoscout24.net/listing-images/8c33bff5-66ff-4b1e-bb9b-5d886b8c1426_db5d4501-e7a5-4fec-a98a-9216721574f5.jpg/250x188.webp",
    "first_seen": "2026-12-18T15:40:28+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -440412,7 +440713,7 @@
    "seller": "Auto Ben",
    "image": "https://prod.pictures.autoscout24.net/listing-images/7753146b-04d0-4292-b033-532cd3ac1095_f5b2439c-2489-4688-99ce-80d5b44a76bd.jpg/250x188.webp",
    "first_seen": "2026-12-18T20:01:46+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -440659,7 +440960,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/6384e450-32f3-4f2f-9507-ce06d6e01fb5_8212d541-f9ea-45bd-9d8d-ec25b1716828.jpg/250x188.webp",
    "first_seen": "2026-12-18T23:27:58+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -440692,7 +440993,7 @@
    "seller": "BB Autohaus",
    "image": "https://prod.pictures.autoscout24.net/listing-images/aeca652d-4e46-4398-b819-a46842a3fcf8_ac16a6b2-7b82-4042-bea3-9ff06e2aca44.jpg/250x188.webp",
    "first_seen": "2026-12-18T23:27:58+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "gone": false,
@@ -442280,7 +442581,7 @@
    "seller": "RF MOTORS",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/efea246a-61e8-48cc-90c8-28f2a6412774?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-19T14:38:04+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -442657,9 +442958,9 @@
    "transmission": "Automatisch",
    "city": "Geldrop",
    "seller": "Eurocars",
-   "image": "https://prod.pictures.autoscout24.net/listing-images/0841b6d2-b090-47ef-b4f6-f81c60ca65eb_9226877e-6f75-46c5-9778-1eaa0892da5e.jpg/250x188.webp",
+   "image": "https://prod.pictures.autoscout24.net/listing-images/0841b6d2-b090-47ef-b4f6-f81c60ca65eb_9225a40c-416f-42c0-b9f4-f23e4d29b8f0.jpg/250x188.webp",
    "first_seen": "2026-12-19T14:38:04+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -442699,7 +443000,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/0bd0af8c-48d1-40a2-9ff7-4f6e00450a16_fe79ee7a-aabb-4934-9979-ae859e01c2fd.jpg/250x188.webp",
    "first_seen": "2026-12-19T14:38:04+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -442764,7 +443065,7 @@
    "seller": "Hab Weld",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c9edd463-768e-4d59-8db3-24d9f14a96f0?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-19T18:49:04+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -443505,7 +443806,7 @@
    "seller": "Renaultdealer Dijt B.V.",
    "image": "https://prod.pictures.autoscout24.net/listing-images/cbdb994c-a10e-43a2-90d5-91b1b5ca12ee_6baf25e9-13d4-4e7c-baa3-5d1352bb43e7.jpg/250x188.webp",
    "first_seen": "2026-12-19T18:49:04+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -445405,7 +445706,7 @@
    "seller": "A&C Automobile",
    "image": "https://prod.pictures.autoscout24.net/listing-images/15c4ca98-b2ee-460d-86a7-72c6319b00e6_65e97a84-ce62-4904-bb0f-6f86ec282ebf.jpg/250x188.webp",
    "first_seen": "2026-12-20T16:14:07+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -446369,9 +446670,9 @@
    "transmission": "Automaat",
    "city": "Ter Aar",
    "seller": "Adequaat Auto's B.V.",
-   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/1e947b60-f2c6-4d28-bbad-ae3540524810?rule=ecg_mp_eps$_82.jpg",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/1170f990-dc39-4117-9e3e-b7086aeadfdb?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-21T09:39:40+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -447167,7 +447468,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/f96908c9-487b-44ce-8eaa-dc9c880e7d4e_b656e199-76b5-49ad-81d2-0bf7d2c7bb34.jpg/250x188.webp",
    "first_seen": "2026-12-21T09:39:40+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -447410,7 +447711,7 @@
    "seller": "Stadsauto Twente",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/72635529-2479-43a5-8c7d-c4604666a852?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-21T19:26:12+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -447548,7 +447849,7 @@
    "seller": "Meierij Automotive",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/59f578ce-15a6-4f5c-b360-fce1cdf5923e?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-21T19:26:12+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -447679,9 +447980,9 @@
    "transmission": "Automaat",
    "city": "Ter Aar",
    "seller": "Adequaat Auto's B.V.",
-   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/09e296bc-3a16-4413-8c5c-5baa1106671f?rule=ecg_mp_eps$_82.jpg",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a356e22c-4554-4840-bcff-bfcb0275b514?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-21T19:26:12+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -448915,7 +449216,7 @@
    "seller": "Sam",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/782b484f-964f-4ce6-a0b7-f96f556238bd?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-21T19:26:12+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -448963,7 +449264,7 @@
    "seller": "Emmanuel Kareman",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/3f789fa0-b6fa-4c51-91e3-1fd8cdf85203?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-21T19:26:12+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -449124,7 +449425,7 @@
    "seller": "Billy Cars",
    "image": "https://prod.pictures.autoscout24.net/listing-images/a1ce7b6c-af8b-4de3-aef5-9a2a3a163b27_5caafdab-47b0-421a-ac42-7977dc86f326.jpg/250x188.webp",
    "first_seen": "2026-12-21T19:26:12+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "gone": false,
@@ -449206,7 +449507,7 @@
    "seller": "BN Auto's",
    "image": "https://prod.pictures.autoscout24.net/listing-images/2cd325e0-8178-4c2b-bb70-a1c78c883c53_92235a2a-8da6-42d6-be14-6b76845117ad.jpg/250x188.webp",
    "first_seen": "2026-12-21T19:26:12+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -449246,7 +449547,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/cec03516-ebc8-4722-a769-d00a1d030a0f_5db324b9-fe01-467e-8a5e-30da1a8c2b30.jpg/250x188.webp",
    "first_seen": "2026-12-21T19:26:12+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -449286,7 +449587,7 @@
    "seller": "WK Cars bvba",
    "image": "https://prod.pictures.autoscout24.net/listing-images/3ce1ad8e-f1bf-4aa8-bf62-d8b6b4ef5f2b_39c589ea-2155-4a80-9ab3-84e2483fa59f.jpg/250x188.webp",
    "first_seen": "2026-12-21T19:26:12+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -449400,7 +449701,7 @@
    "seller": "Djemiel",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/31b7870a-a522-43e7-9925-40b7f0c35973?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-22T01:40:34+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -450221,7 +450522,7 @@
    "seller": "Autobedrijf Hans Drouen",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/4c62fb43-9ea9-45c5-8f64-501a334c6864?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-22T15:41:37+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -450530,7 +450831,7 @@
    "seller": "|| Autobedrijf van den Dragt ||",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f4b3fe3b-3884-42ec-96c8-a1f464c9b398?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-22T15:41:37+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -451824,7 +452125,7 @@
    "seller": "Groevenbeek Auto",
    "image": "https://prod.pictures.autoscout24.net/listing-images/23d220a3-c802-44d0-9800-e65044f85a25_a70d6606-a294-4fdc-92d3-d0f4f607707d.jpg/250x188.webp",
    "first_seen": "2026-12-22T15:41:37+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -451864,7 +452165,7 @@
    "seller": "Autobedrijf van den Dragt",
    "image": "https://prod.pictures.autoscout24.net/listing-images/078971c3-e276-4c46-b30b-1d57e88ab3a5_8e28cf5b-3db4-449a-acc9-97b5ddb0d120.jpg/250x188.webp",
    "first_seen": "2026-12-22T15:41:37+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -451911,7 +452212,7 @@
    "seller": "Auto Douwes B.V.",
    "image": "https://prod.pictures.autoscout24.net/listing-images/5c332655-dcf5-42a5-a35f-c8b51f745449_80799d6d-2b55-4462-8cc8-e6b3825c5340.jpg/250x188.webp",
    "first_seen": "2026-12-22T15:41:37+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -451951,7 +452252,7 @@
    "seller": "Garage Adv Cars",
    "image": "https://prod.pictures.autoscout24.net/listing-images/a12297cc-d822-4b69-b8f1-b450efa961d9_61f8cddd-18b0-4ad4-85ce-03ef14e62242.jpg/250x188.webp",
    "first_seen": "2026-12-22T15:41:37+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -453505,7 +453806,7 @@
    "seller": "MS Bandenservice",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/20534d36-4902-4ae2-b7ad-94b7f34d48e7?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-23T14:59:30+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -453657,7 +453958,7 @@
    "seller": "Seldenrijk B.V.",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/44fff3a8-07ae-414f-93e0-27347ced364c?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-23T14:59:30+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -453824,7 +454125,7 @@
    "seller": "Autohuis de Vaart",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/4ff00db2-a96d-4a6a-9671-409447b38ecc?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-23T14:59:30+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -454823,7 +455124,7 @@
    "seller": "Kwinkelenberg Automotive B.V.",
    "image": "https://prod.pictures.autoscout24.net/listing-images/4a5a62a7-9db5-42b3-9ec7-0ec4bcea65cc_f016e868-aa84-4e28-8dae-2caee8a03f12.jpg/250x188.webp",
    "first_seen": "2026-12-23T14:59:30+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -454863,7 +455164,7 @@
    "seller": "MS bandenservice",
    "image": "https://prod.pictures.autoscout24.net/listing-images/55d875ac-dc1c-4836-81e8-047fadaba7ce_b2de683c-1342-4a5b-9fbd-638c8816a16d.jpg/250x188.webp",
    "first_seen": "2026-12-23T14:59:30+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -454903,7 +455204,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/c3241c14-e704-4540-a041-2dc67e5ad30f_dbd9c0ae-3ff2-49f3-892c-ea9dc83f90d6.jpg/250x188.webp",
    "first_seen": "2026-12-23T14:59:30+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -454936,7 +455237,7 @@
    "seller": "Seldenrijk B.V.",
    "image": "https://prod.pictures.autoscout24.net/listing-images/f0fd76e9-a290-434c-8519-4a89d44601d6_fad4acb8-5f49-4bc1-9e37-c31b99b64103.jpg/250x188.webp",
    "first_seen": "2026-12-23T14:59:30+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -455076,7 +455377,7 @@
    "seller": "Ride4All",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/9c1eef3a-7c7b-4e8d-bb29-a5860bf973cb?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-23T20:29:49+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -455187,7 +455488,7 @@
    "seller": "Bergs B.V.",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7533da1c-8031-4a69-98a3-882dec862729?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-23T20:29:49+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -455368,7 +455669,7 @@
    "seller": "Hassan Andouh",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/e390b7ca-e43f-46bd-92fc-585534c3b84f?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-23T20:29:49+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -455766,7 +456067,7 @@
    "seller": "Autobedrijf Bogers",
    "image": "https://prod.pictures.autoscout24.net/listing-images/f7876a9e-fb72-45e3-a2bc-6cb22d46466d_0718bb81-b790-482c-8c2e-477dc12055a4.jpg/250x188.webp",
    "first_seen": "2026-12-23T20:29:49+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -456481,7 +456782,7 @@
    "seller": "Rozali",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/6638a8f6-189e-46e0-ba1e-0c043e15fba8?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-24T07:12:37+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -457392,7 +457693,7 @@
    "seller": "romeo",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/2f28cf3f-3d09-46f8-b014-162d4c729573?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-24T14:56:08+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -457993,7 +458294,7 @@
    "seller": "Peek's Automotive",
    "image": "https://prod.pictures.autoscout24.net/listing-images/5b08b2ac-70a1-473d-b4ee-0216a2f78c04_1a5a8c41-5705-4f8e-a525-cb19ef346400.jpg/250x188.webp",
    "first_seen": "2026-12-24T14:56:08+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -458167,7 +458468,7 @@
    "seller": "Verbeek Auto's B.V.",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2170bca8-f7a5-471b-9878-341addf056cf?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-24T20:30:35+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -458452,7 +458753,7 @@
    "seller": "Lu***",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/77169859-2c96-4f22-9364-2a0fefd008f7?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-24T20:30:35+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -458905,7 +459206,7 @@
    "seller": "Verbeek Auto's",
    "image": "https://prod.pictures.autoscout24.net/listing-images/f5fb8921-bc97-43fc-9716-56722849c1a6_7682ead0-7513-4cb0-84a8-cf99493864cb.jpg/250x188.webp",
    "first_seen": "2026-12-24T20:30:35+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -458945,7 +459246,7 @@
    "seller": "Hoeve auto's",
    "image": "https://prod.pictures.autoscout24.net/listing-images/5c43beaa-c6c2-4d13-ba63-0d08f5927a3d_f44a56dc-677b-4968-b8fe-a631b2a5c3c0.jpg/250x188.webp",
    "first_seen": "2026-12-24T20:30:35+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -458985,7 +459286,7 @@
    "seller": "J. de Vries Occasions",
    "image": "https://prod.pictures.autoscout24.net/listing-images/5928c248-3f1c-4b20-a79b-4d90b2109bce_58582a59-d026-4e2b-9089-df2ae8bb8376.jpg/250x188.webp",
    "first_seen": "2026-12-24T20:30:35+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -459026,7 +459327,7 @@
    "seller": "DESA Motors",
    "image": "https://prod.pictures.autoscout24.net/listing-images/77818c2f-b37c-4e21-9b1e-12cfb4db82d0_44c59721-f710-4592-a7a9-c46f53e835fe.jpg/250x188.webp",
    "first_seen": "2026-12-24T20:30:35+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -459275,7 +459576,7 @@
    "seller": "Verswijvelen",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/0ca4bdc1-56ca-457e-811c-1634d7d598fa?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-25T00:44:53+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -459627,7 +459928,7 @@
    "seller": "Vilerij Auto's",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/3632dbc1-e0ba-47a1-9992-d73349f26c0b?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-25T14:37:07+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -459649,7 +459950,7 @@
    "model": null,
    "family": "golf",
    "fuel": "Benzine",
-   "title": "Volkswagen Eos 1.4 TSI 90KW 2010 Grijs",
+   "title": "Volkswagen Eos 1.4 TSI Highline | NAP | Trekhaak | Zeer net!",
    "url": "https://www.marktplaats.nl/v/auto-s/volkswagen/m2480546041-volkswagen-eos-1-4-tsi-90kw-2010-grijs",
    "price": 5750,
    "km": 136776,
@@ -459659,7 +459960,7 @@
    "seller": "TSAuto's",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/3a413da6-4fd9-4742-9587-9b7ddd2f6cad?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-25T14:37:07+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -460878,9 +461179,9 @@
    "transmission": "Handgeschakeld",
    "city": "Diepenheim",
    "seller": "Autobedrijf Neplenbroek",
-   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/1a5adeae-6c10-40db-85fb-c2b7b1b6efb1?rule=ecg_mp_eps$_82.jpg",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/13a1c761-cbf0-4b1d-a59d-3eea2d181756?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-25T20:06:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -461255,7 +461556,7 @@
    "seller": "yanis",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/b81d4641-5bbc-4c9e-9ed2-c2518f4a2504?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-25T20:06:18+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -462252,7 +462553,7 @@
    "seller": "Dijk en Waard occasions",
    "image": "https://www.hzcdn.io/aurora/res/images/placeholder/photo_waiting_82.png",
    "first_seen": "2026-12-26T11:47:26+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -463193,7 +463494,7 @@
    "fuel": "Benzine",
    "title": "Volkswagen Golf 1.4 TSI Trendline DSG",
    "url": "https://www.autoscout24.be/nl/aanbod/volkswagen-golf-1-4-tsi-trendline-dsg-benzine-cat_ma74mo2084-8a36771a-0e65-4c53-bcc9-cdd2de7b7b9b",
-   "price": 7000,
+   "price": 7500,
    "km": 102600,
    "year": 2011,
    "first_reg": "04-2011",
@@ -463202,7 +463503,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/8a36771a-0e65-4c53-bcc9-cdd2de7b7b9b_d428c85d-43aa-48cf-9b08-497d22a16a70.jpg/250x188.webp",
    "first_seen": "2026-12-26T11:47:26+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -463214,7 +463515,21 @@
    "price_ht": null,
    "cost": null,
    "deal_pct": null,
-   "gone": false
+   "gone": false,
+   "price_history": [
+    [
+     "2026-12-27",
+     7000
+    ]
+   ],
+   "prev_price": 7000,
+   "also_on": [
+    "2dehands"
+   ],
+   "dup_group": [
+    "2d:m2475627741",
+    "asbe:8a36771a-0e65-4c53-bcc9-cdd2de7b7b9b"
+   ]
   },
   {
    "uid": "mp:m2481046427",
@@ -463234,7 +463549,7 @@
    "seller": "MKF Automotive",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f0a867d4-c55d-4f6d-a84d-ad607589894b?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T17:32:15+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -463266,7 +463581,7 @@
    "seller": "Auto Garderen",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/01a8e98c-e3e0-4bc5-9a6b-fee34b20a350?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T17:32:15+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -463290,7 +463605,7 @@
    "fuel": "Benzine",
    "title": "Volkswagen Golf 7 1.4 TSI | Luxe uitvoering | 6-Bak",
    "url": "https://www.marktplaats.nl/v/auto-s/volkswagen/m2481031100-volkswagen-golf-7-1-4-tsi-luxe-uitvoering-6-bak",
-   "price": 7195,
+   "price": 7194,
    "km": 164030,
    "year": 2013,
    "transmission": "Handgeschakeld",
@@ -463298,7 +463613,7 @@
    "seller": "Masis",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ba865bf4-4010-4aff-b22a-c26c3ddb8919?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T17:32:15+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -463310,7 +463625,14 @@
    "price_ht": null,
    "cost": null,
    "deal_pct": null,
-   "gone": false
+   "gone": false,
+   "price_history": [
+    [
+     "2026-12-27",
+     7195
+    ]
+   ],
+   "prev_price": 7195
   },
   {
    "uid": "mp:m2481006556",
@@ -463330,7 +463652,7 @@
    "seller": "Garage Zuidbroek",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6aa538b0-6af7-47fa-a148-9056dd4657f3?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T17:32:15+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -463369,7 +463691,7 @@
    "seller": "Autohuis Amstel",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b59687b2-3a97-43be-b746-eac552e04a65?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T17:32:15+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -463401,7 +463723,7 @@
    "seller": "occasionhuis zoetermeer",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/54b9fb81-47a1-4b24-a580-e3f53f1d150c?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T17:32:15+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -463433,7 +463755,7 @@
    "seller": "Pater Automotive Hoogeveen",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/fcec9140-4675-4228-8c6c-de027594d06a?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T17:32:15+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -463472,7 +463794,7 @@
    "seller": "'t Bergse Autohuis",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/1d832b41-9459-4477-9516-05869c6bc040?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T17:32:15+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -463504,7 +463826,7 @@
    "seller": "Autobedrijf de Graaf v.o.f.",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/86f9a02a-1720-4605-993f-17b76631ea84?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T17:32:15+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -463533,7 +463855,7 @@
    "model": "golf6",
    "family": "golf",
    "fuel": "Benzine",
-   "title": "Vw Golf Plus 72700 Km",
+   "title": "VW Golf Plus 72700 km",
    "url": "https://www.2dehands.be/v/auto-s/volkswagen/m2480996017-vw-golf-plus-72700-km",
    "price": 6000,
    "km": 72700,
@@ -463543,7 +463865,7 @@
    "seller": "Quentin",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/724acf29-c622-4f9e-8168-c0fae5f6925d?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T17:32:15+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -463575,7 +463897,7 @@
    "seller": "Yahia",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/0a496de5-8981-4e69-a340-a601995ace6f?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T17:32:15+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -463614,7 +463936,7 @@
    "seller": "A2Z Cars",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/28123f30-dbc6-4746-99d2-2a7d908e1602?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T17:32:15+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -463651,7 +463973,7 @@
    "seller": "Shahan Auto",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/15621ea7-78f5-4079-b10b-3c8edaa80c90?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T17:32:15+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -463688,7 +464010,7 @@
    "seller": "Unlu-cars",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/2978ba9a-6290-4475-b69e-c7543052c8c8?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T17:32:15+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -463725,7 +464047,7 @@
    "seller": "Adam",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/a976501d-ba7f-4e7d-87ca-72c430a86dac?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T17:32:15+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -463789,7 +464111,7 @@
    "seller": "ZR Group",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/232ffe5a-6e31-4c4a-9df1-e814fe78c8e4?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T17:32:15+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -463821,7 +464143,7 @@
    "seller": "ZR Group",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/05f3de2c-fc92-4ef2-a73a-a949fb518b84?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T17:32:15+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -463895,7 +464217,7 @@
    "seller": "ZR Group",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/8bc40541-b316-496d-9d08-5066adfdfa28?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T17:32:15+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -463969,7 +464291,7 @@
    "seller": "ZR Group",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/dd71d050-14ef-4ad9-9fb9-e522e74008d1?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T17:32:15+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -464019,8 +464341,8 @@
    "cost": null,
    "also_on": [],
    "dup_group": [
-    "2d:m2480680101",
-    "2d:m2480987192"
+    "2d:m2480987192",
+    "2d:m2481389445"
    ],
    "deal_pct": null,
    "gone": false
@@ -464055,7 +464377,12 @@
    "price_ht": null,
    "cost": null,
    "deal_pct": null,
-   "gone": false
+   "gone": false,
+   "also_on": [],
+   "dup_group": [
+    "2d:m2480984500",
+    "2d:m2481385831"
+   ]
   },
   {
    "uid": "2d:m2480981828",
@@ -464075,7 +464402,7 @@
    "seller": "Victor",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/f5996d93-3dbc-47a1-8926-c742eb77f245?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T17:32:15+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -464115,7 +464442,7 @@
    "seller": "Adam Kagermanov",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/0765b6ed-77b9-4531-9a3d-bd8868765017?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T17:32:15+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -464147,7 +464474,7 @@
    "seller": "CTOK",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/60991c55-9918-49a1-ad14-b76f9206ddc2?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T17:32:15+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -464158,10 +464485,12 @@
    "warnings": [],
    "price_ht": null,
    "cost": null,
-   "also_on": [],
+   "also_on": [
+    "Marktplaats"
+   ],
    "dup_group": [
-    "2d:m2479738862",
-    "2d:m2480978275"
+    "2d:m2480978275",
+    "mp:m2481326050"
    ],
    "deal_pct": null,
    "gone": false
@@ -464323,7 +464652,7 @@
    "seller": "Handelsonderneming Nico Pater",
    "image": "https://prod.pictures.autoscout24.net/listing-images/287e07a9-1666-4fb4-a288-74dd5455a413_573d5c3a-bb47-4d42-8391-e86ddbe4b254.jpg/250x188.webp",
    "first_seen": "2026-12-26T17:32:15+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -464362,7 +464691,7 @@
    "seller": "Car Trading Almere",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/bd9ee9a7-61d1-4894-b0f6-7f7703084936?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T21:04:39+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -464394,7 +464723,7 @@
    "seller": "ADK Auto's",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d67b1d04-59ef-4d3a-a4bf-8b95fb624381?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T21:04:39+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -464426,7 +464755,7 @@
    "seller": "Autostad Den Haag",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b0517734-b370-4597-b25a-8282e3993373?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T21:04:39+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -464458,7 +464787,7 @@
    "seller": "Bouman Automotive",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ac5b65d4-42f8-43bc-9ec6-4cd7b8b46bd2?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T21:04:39+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -464490,7 +464819,7 @@
    "seller": "Johannes",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/9b134461-dbff-4ab8-b233-0af352b5cb7f?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T21:04:39+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -464522,7 +464851,7 @@
    "seller": "DR CAR SOLUTION",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/1271eb1a-d344-4e9d-800c-945f8c7d06f0?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T21:04:39+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -464554,7 +464883,7 @@
    "seller": "JLT CARS",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/2d3c262a-1428-4ce1-88b8-ab58977ee332?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T21:04:39+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -464605,7 +464934,12 @@
    "price_ht": null,
    "cost": null,
    "deal_pct": null,
-   "gone": false
+   "gone": false,
+   "also_on": [],
+   "dup_group": [
+    "2d:m2481051953",
+    "2d:m2481403520"
+   ]
   },
   {
    "uid": "2d:m2481083611",
@@ -464625,7 +464959,7 @@
    "seller": "JkM-motors",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/87d5436d-2c2b-4c49-8d8d-86353bb1f75e?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-26T21:04:39+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -464696,7 +465030,7 @@
    "seller": "Biesland Auto’s",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f5ff2915-e45a-469b-8740-aad6dbc4845e?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T00:33:49+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -464735,7 +465069,7 @@
    "seller": "SAMEX CARS",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/cda6b3a6-065e-433c-8bfe-a5204003fd7a?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T00:33:49+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -464772,7 +465106,7 @@
    "seller": "Handyman",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/c70743b8-70da-49d6-a372-1163d9182091?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T00:33:49+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -464804,7 +465138,7 @@
    "seller": "Ali",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/1a759df4-f0c6-4aec-b8d7-101819975ca9?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T00:33:49+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -464841,7 +465175,7 @@
    "seller": "RRcars Hamont",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/49a1bc00-3b3c-4b82-9c19-80bc502cc763?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T06:33:30+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -464905,7 +465239,7 @@
    "seller": "YOUR MOTORS",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/ef0125bc-5f9d-4721-a98a-62c20ce1fee7?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T06:33:30+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -464937,7 +465271,7 @@
    "seller": "Car Luxe",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/da6b858a-6ca8-4c12-aca0-6e9b37be45f2?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T06:33:30+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -464969,7 +465303,7 @@
    "seller": "YOUR MOTORS",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/4adfd15c-17a9-4da6-9318-d30cd1e2da3a?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T06:33:30+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465040,7 +465374,7 @@
    "seller": "ADM Auto's",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/3def41f0-2995-47c6-82a4-cf7e010b599e?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465056,7 +465390,8 @@
     "mp:m2480470429",
     "mp:m2481266254"
    ],
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "mp:m2481181262",
@@ -465076,7 +465411,7 @@
    "seller": "Andreas Auto's B.V.",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b937fa81-45a6-457f-8028-d64929c93887?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465092,7 +465427,8 @@
     "mp:m2479997343",
     "mp:m2481181262"
    ],
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "mp:m2481155533",
@@ -465112,7 +465448,7 @@
    "seller": "Autobedrijf Comfort",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7755a2ef-2c0b-44f2-bcd0-783375494575?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465123,7 +465459,8 @@
    "warnings": [],
    "price_ht": null,
    "cost": null,
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "mp:m2481185446",
@@ -465143,7 +465480,7 @@
    "seller": "Garagebedrijf Wolters",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/9c232b66-2a94-4ffd-81b8-d850a9cbf4ee?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465159,7 +465496,8 @@
     "mp:m2474971418",
     "mp:m2481185446"
    ],
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "mp:m2481180663",
@@ -465179,7 +465517,7 @@
    "seller": "Andreas Auto's B.V.",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b5cc0a8e-adeb-40df-bef2-e5464e5c0b2a?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465190,7 +465528,8 @@
    "warnings": [],
    "price_ht": null,
    "cost": null,
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "mp:m2481289805",
@@ -465210,7 +465549,7 @@
    "seller": "Auto Garage Aalsmeer",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/1c0ef4bc-3d91-4b54-83ec-c5dfcca9aef6?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465229,7 +465568,8 @@
     "as:ac1c1370-de0f-41b1-b61f-1dc5bb6bfade",
     "mp:m2481289805"
    ],
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "mp:m2481143499",
@@ -465249,7 +465589,7 @@
    "seller": "Jamelle",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c57791e3-1450-429c-918b-2698dcfee08c?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465260,7 +465600,8 @@
    "warnings": [],
    "price_ht": null,
    "cost": null,
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "2d:m2481176714",
@@ -465280,7 +465621,7 @@
    "seller": "Eliyas",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/a5f4fe46-b696-4f11-b327-6d28b9ca4dbc?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465291,7 +465632,8 @@
    "warnings": [],
    "price_ht": null,
    "cost": null,
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "2d:m2481213317",
@@ -465311,7 +465653,7 @@
    "seller": "QUALITY CARS ZAVENTEM BV",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/cf182a8a-60be-45d8-9959-88748140891a?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465322,7 +465664,8 @@
    "warnings": [],
    "price_ht": null,
    "cost": null,
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "2d:m2481281745",
@@ -465342,7 +465685,7 @@
    "seller": "S&c",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/62b82b2f-2b44-468e-b8af-be0719c50819?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465353,7 +465696,8 @@
    "warnings": [],
    "price_ht": null,
    "cost": null,
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "2d:m2481227518",
@@ -465373,7 +465717,7 @@
    "seller": "Kimo",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/171adeb9-d86a-43d5-9f99-9632ff7c7fe8?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465384,7 +465728,8 @@
    "warnings": [],
    "price_ht": null,
    "cost": null,
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "2d:m2481174598",
@@ -465404,7 +465749,7 @@
    "seller": "Garage KL Motors",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/35b4bc34-17d8-4e59-b784-c1e5ba48e857?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465415,7 +465760,8 @@
    "warnings": [],
    "price_ht": null,
    "cost": null,
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "2d:m2481153586",
@@ -465435,7 +465781,7 @@
    "seller": "Yesil",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/537faf29-b659-41e7-8528-7089303700af?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465446,7 +465792,8 @@
    "warnings": [],
    "price_ht": null,
    "cost": null,
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "2d:m2481257313",
@@ -465466,7 +465813,7 @@
    "seller": "M&H",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/fc215b47-e3b2-4e48-a498-b63b8eab5022?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465477,7 +465824,8 @@
    "warnings": [],
    "price_ht": null,
    "cost": null,
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "2d:m2481187573",
@@ -465497,7 +465845,7 @@
    "seller": "Alx",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/e44209ed-fbbd-413e-a750-49b51ad06f0f?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465516,7 +465864,8 @@
     "2d:m2481187573",
     "mp:m2477749799"
    ],
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "2d:m2481251013",
@@ -465567,7 +465916,7 @@
    "seller": "B & O MOTORS bv",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/e06f4e15-1e7a-428d-aff1-439351322e55?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465578,7 +465927,8 @@
    "warnings": [],
    "price_ht": null,
    "cost": null,
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "2d:m2481291881",
@@ -465598,7 +465948,7 @@
    "seller": "DESAMOTORS BV",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/a2d19ca1-4401-4e9d-bfdb-aee6bcb30459?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465609,7 +465959,8 @@
    "warnings": [],
    "price_ht": null,
    "cost": null,
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "2d:m2481214966",
@@ -465629,7 +465980,7 @@
    "seller": "QUALITY CARS ZAVENTEM BV",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/da05af52-cbe9-4938-85c6-4eef16220705?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465647,7 +465998,8 @@
     "2d:m2481214966",
     "asbe:0f2df2c9-5ecf-4c2a-b702-62d48a671a2a"
    ],
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "2d:m2481214087",
@@ -465667,7 +466019,7 @@
    "seller": "EK",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/41c7bfed-c4e5-4588-a28e-debb0c162bcc?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465678,7 +466030,8 @@
    "warnings": [],
    "price_ht": null,
    "cost": null,
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "2d:m2481207696",
@@ -465698,7 +466051,7 @@
    "seller": "Osama",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/f5c43eca-ff2e-448d-a659-e18237134413?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465714,7 +466067,8 @@
     "2d:m2478358016",
     "2d:m2481207696"
    ],
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "2d:m2481186290",
@@ -465734,7 +466088,7 @@
    "seller": "ABMS",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/0f31e456-0379-4d74-98e2-2dcb45337200?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465753,7 +466107,8 @@
     "2d:m2481186290",
     "mp:m2479067584"
    ],
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "2d:m2481179660",
@@ -465773,7 +466128,7 @@
    "seller": "B & O MOTORS bv",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/8c649d35-7f95-4fd8-bcff-4af72f9ca2c4?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465784,7 +466139,8 @@
    "warnings": [],
    "price_ht": null,
    "cost": null,
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "2d:m2481142295",
@@ -465804,7 +466160,7 @@
    "seller": "AutoMaison Berchem",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/21cce06e-9ce6-4b79-a970-4009ebe2f4bf?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465815,7 +466171,8 @@
    "warnings": [],
    "price_ht": null,
    "cost": null,
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "2d:m2481220697",
@@ -465846,7 +466203,12 @@
    "warnings": [],
    "price_ht": null,
    "cost": null,
-   "deal_pct": null
+   "deal_pct": null,
+   "also_on": [],
+   "dup_group": [
+    "2d:m2481220697",
+    "2d:m2481391133"
+   ]
   },
   {
    "uid": "2d:m2481203905",
@@ -465866,7 +466228,7 @@
    "seller": "YQ Autosport",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/36682577-4df9-40ce-8822-16fa5ed5152a?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465877,7 +466239,8 @@
    "warnings": [],
    "price_ht": null,
    "cost": null,
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "2d:m2481179598",
@@ -465897,7 +466260,7 @@
    "seller": "B & O MOTORS bv",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/34f3005c-2729-4c39-aa12-33d8ed605bea?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465908,7 +466271,8 @@
    "warnings": [],
    "price_ht": null,
    "cost": null,
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "2d:m2481179574",
@@ -465928,7 +466292,7 @@
    "seller": "B & O MOTORS bv",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/3645cb54-d6d2-4ee0-b81e-e9d864cec226?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465939,7 +466303,8 @@
    "warnings": [],
    "price_ht": null,
    "cost": null,
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "2d:m2481276707",
@@ -465959,7 +466324,7 @@
    "seller": "Premium Car Center",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/1f6f40c2-ce4d-4b58-a39c-b28addffc36d?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -465977,7 +466342,8 @@
     "2d:m2481276707",
     "mp:m2476226489"
    ],
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "2d:m2481248460",
@@ -465997,7 +466363,7 @@
    "seller": "Auto'S Carma",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/93c59392-7d1c-404d-8912-a5fc66035e0d?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -466008,7 +466374,8 @@
    "warnings": [],
    "price_ht": null,
    "cost": null,
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "2d:m2481213982",
@@ -466028,7 +466395,7 @@
    "seller": "Dann",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/b3782c27-e739-4d7b-a848-2ec10bc6ef94?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -466039,7 +466406,8 @@
    "warnings": [],
    "price_ht": null,
    "cost": null,
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "2d:m2481206799",
@@ -466059,7 +466427,7 @@
    "seller": "YQ Autosport",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/9009ce1c-4b9f-40ad-95a8-804304ba6d13?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -466070,7 +466438,8 @@
    "warnings": [],
    "price_ht": null,
    "cost": null,
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "2d:m2481179728",
@@ -466090,7 +466459,7 @@
    "seller": "B & O MOTORS bv",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/280d711a-bd42-48f7-9d41-7f5f22c70db8?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -466101,7 +466470,8 @@
    "warnings": [],
    "price_ht": null,
    "cost": null,
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "2d:m2481179564",
@@ -466121,7 +466491,7 @@
    "seller": "B & O MOTORS bv",
    "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/5a3cd2fd-e74b-473c-99be-b108a56bd551?rule=ecg_mp_eps$_82.jpg",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -466132,7 +466502,8 @@
    "warnings": [],
    "price_ht": null,
    "cost": null,
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "asbe:08b26d49-db13-4304-ac84-82021d122a3d",
@@ -466153,7 +466524,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/08b26d49-db13-4304-ac84-82021d122a3d_90aa13ef-146f-4dff-8328-9c54b59f8db4.jpg/250x188.webp",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -466164,7 +466535,8 @@
    "warnings": [],
    "price_ht": null,
    "cost": null,
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "asbe:f0a739bf-8d31-4521-958b-3a6a428a14c6",
@@ -466185,7 +466557,7 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/f0a739bf-8d31-4521-958b-3a6a428a14c6_b6d2239d-22cb-48ee-a4e2-0dacccf014d7.jpg/250x188.webp",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
@@ -466196,7 +466568,8 @@
    "warnings": [],
    "price_ht": null,
    "cost": null,
-   "deal_pct": null
+   "deal_pct": null,
+   "gone": false
   },
   {
    "uid": "asbe:46561b24-a29f-401b-b1f7-39c60d9b7ca6",
@@ -466217,12 +466590,786 @@
    "seller": null,
    "image": "https://prod.pictures.autoscout24.net/listing-images/46561b24-a29f-401b-b1f7-39c60d9b7ca6_ad9aae40-a357-40e2-aedf-63b9e0f7dc7c.jpg/250x188.webp",
    "first_seen": "2026-12-27T13:58:01+00:00",
-   "last_seen": "2026-12-27T13:58:01+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
    "detail_done": false,
    "needs_eval": false,
    "status": "rejete",
    "reasons": [
     "Golf 5 non GTI"
+   ],
+   "checks": {},
+   "warnings": [],
+   "price_ht": null,
+   "cost": null,
+   "deal_pct": null,
+   "gone": false
+  },
+  {
+   "uid": "mp:m2481412899",
+   "source": "Marktplaats",
+   "country": "NL",
+   "id": "m2481412899",
+   "model": "golf6",
+   "family": "golf",
+   "fuel": "Benzine",
+   "title": "Volkswagen Golf Cabriolet 1.4 TSI",
+   "url": "https://www.marktplaats.nl/v/auto-s/volkswagen/m2481412899-volkswagen-golf-cabriolet-1-4-tsi",
+   "price": 7950,
+   "km": 137260,
+   "year": 2013,
+   "transmission": "Automaat",
+   "city": "Baexem",
+   "seller": "Hoogmans Auto's",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/19e7c16d-85de-4a66-a4d4-53b8af19002d?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": false,
+   "needs_eval": false,
+   "status": "rejete",
+   "reasons": [
+    "recherche arrêtée"
+   ],
+   "checks": {},
+   "warnings": [],
+   "price_ht": null,
+   "cost": null,
+   "deal_pct": null
+  },
+  {
+   "uid": "mp:m2481387345",
+   "source": "Marktplaats",
+   "country": "NL",
+   "id": "m2481387345",
+   "model": "golf6",
+   "family": "golf",
+   "fuel": "Benzine",
+   "title": "Volkswagen Golf Variant 1.4 TSI Trendline",
+   "url": "https://www.marktplaats.nl/v/auto-s/volkswagen/m2481387345-volkswagen-golf-variant-1-4-tsi-trendline",
+   "price": 5999,
+   "km": 120940,
+   "year": 2011,
+   "transmission": "Handgeschakeld",
+   "city": "Wierden",
+   "seller": "Andy Autobedrijf",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/31774bce-0f26-45d7-ba3b-a70ab1f431d4?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": false,
+   "needs_eval": false,
+   "status": "rejete",
+   "reasons": [
+    "recherche arrêtée"
+   ],
+   "checks": {},
+   "warnings": [],
+   "price_ht": null,
+   "cost": null,
+   "deal_pct": null
+  },
+  {
+   "uid": "mp:m2481366717",
+   "source": "Marktplaats",
+   "country": "NL",
+   "id": "m2481366717",
+   "model": "golf5",
+   "family": "golf",
+   "fuel": "Benzine",
+   "title": "Volkswagen Golf Plus 1.6 Sportline|Climatecontrol|Stoelverwa",
+   "url": "https://www.marktplaats.nl/v/auto-s/volkswagen/m2481366717-volkswagen-golf-plus-1-6-sportline-climatecontrol-stoelverwa",
+   "price": 3950,
+   "km": 190884,
+   "year": 2006,
+   "transmission": "Handgeschakeld",
+   "city": "Hengelo",
+   "seller": "Thorsten Cars",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/04209d83-d5e4-4a00-b544-556a682a39b6?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": false,
+   "needs_eval": false,
+   "status": "rejete",
+   "reasons": [
+    "Golf 5 non GTI"
+   ],
+   "checks": {},
+   "warnings": [],
+   "price_ht": null,
+   "cost": null,
+   "also_on": [],
+   "dup_group": [
+    "mp:m2470401430",
+    "mp:m2481366717"
+   ],
+   "deal_pct": null
+  },
+  {
+   "uid": "mp:m2481363800",
+   "source": "Marktplaats",
+   "country": "NL",
+   "id": "m2481363800",
+   "model": "golf6",
+   "family": "golf",
+   "fuel": "Benzine",
+   "title": "Volkswagen Golf Plus 1.2 TSI Comfortline BlueMotion | Cruise",
+   "url": "https://www.marktplaats.nl/v/auto-s/volkswagen/m2481363800-volkswagen-golf-plus-1-2-tsi-comfortline-bluemotion-cruise",
+   "price": 4999,
+   "km": 163210,
+   "year": 2011,
+   "transmission": "Handgeschakeld",
+   "city": "Joure",
+   "seller": "Autobedrijf Jentje Zantema",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6eb9be18-968b-47ac-a466-7f5da07da6d9?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": false,
+   "needs_eval": false,
+   "status": "rejete",
+   "reasons": [
+    "recherche arrêtée"
+   ],
+   "checks": {},
+   "warnings": [],
+   "price_ht": null,
+   "cost": null,
+   "also_on": [],
+   "dup_group": [
+    "mp:m2470399186",
+    "mp:m2481363800"
+   ],
+   "deal_pct": null
+  },
+  {
+   "uid": "mp:m2481326050",
+   "source": "Marktplaats",
+   "country": "NL",
+   "id": "m2481326050",
+   "model": "golf6",
+   "family": "golf",
+   "fuel": "Benzine",
+   "title": "Volkswagen GOLF 1.2 TSI Trendline",
+   "url": "https://www.marktplaats.nl/v/auto-s/volkswagen/m2481326050-volkswagen-golf-1-2-tsi-trendline",
+   "price": 5499,
+   "km": 165514,
+   "year": 2012,
+   "transmission": "Handgeschakeld",
+   "city": "Sittard",
+   "seller": "RZ.Autobedrijf",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ecb27412-6c32-4998-9acc-0b326a06fd19?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": false,
+   "needs_eval": false,
+   "status": "rejete",
+   "reasons": [
+    "recherche arrêtée"
+   ],
+   "checks": {},
+   "warnings": [],
+   "price_ht": null,
+   "cost": null,
+   "also_on": [
+    "2dehands"
+   ],
+   "dup_group": [
+    "2d:m2480978275",
+    "mp:m2481326050"
+   ],
+   "deal_pct": null
+  },
+  {
+   "uid": "mp:m2481324189",
+   "source": "Marktplaats",
+   "country": "NL",
+   "id": "m2481324189",
+   "model": "golf6",
+   "family": "golf",
+   "fuel": "Benzine",
+   "title": "Volkswagen Golf 1.4 TSI Maxton! Black! Clima! (bj 2009)",
+   "url": "https://www.marktplaats.nl/v/auto-s/volkswagen/m2481324189-volkswagen-golf-1-4-tsi-maxton-black-clima-bj-2009",
+   "price": 8450,
+   "km": 159892,
+   "year": 2009,
+   "transmission": "Handgeschakeld",
+   "city": "Apeldoorn",
+   "seller": "Garage Zuidbroek",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5a52f91b-926d-46dd-a727-ede8d9b9474e?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": false,
+   "needs_eval": false,
+   "status": "rejete",
+   "reasons": [
+    "recherche arrêtée"
+   ],
+   "checks": {},
+   "warnings": [],
+   "price_ht": null,
+   "cost": null,
+   "also_on": [],
+   "dup_group": [
+    "mp:m2470362753",
+    "mp:m2481324189"
+   ],
+   "deal_pct": null
+  },
+  {
+   "uid": "mp:m2481314828",
+   "source": "Marktplaats",
+   "country": "NL",
+   "id": "m2481314828",
+   "model": "golf6",
+   "family": "golf",
+   "fuel": "Benzine",
+   "title": "Volkswagen Golf Plus 1.4 TSI Highline (bj 2012)",
+   "url": "https://www.marktplaats.nl/v/auto-s/volkswagen/m2481314828-volkswagen-golf-plus-1-4-tsi-highline-bj-2012",
+   "price": 5950,
+   "km": 161860,
+   "year": 2012,
+   "transmission": "Handgeschakeld",
+   "city": "Joure",
+   "seller": "Auto Joure XL",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/3ada4742-9b71-4d7f-9834-6c2f5c4dca91?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": false,
+   "needs_eval": false,
+   "status": "rejete",
+   "reasons": [
+    "recherche arrêtée"
+   ],
+   "checks": {},
+   "warnings": [],
+   "price_ht": null,
+   "cost": null,
+   "also_on": [],
+   "dup_group": [
+    "mp:m2470355091",
+    "mp:m2475446041",
+    "mp:m2481314828"
+   ],
+   "deal_pct": null
+  },
+  {
+   "uid": "2d:m2481402788",
+   "source": "2dehands",
+   "country": "BE",
+   "id": "m2481402788",
+   "model": "golf5",
+   "family": "golf",
+   "fuel": "Benzine",
+   "title": "Volkswagen Golf 5 1.4 benzine gekeurd",
+   "url": "https://www.2dehands.be/v/auto-s/volkswagen/m2481402788-volkswagen-golf-5-1-4-benzine-gekeurd",
+   "price": 3950,
+   "km": 137000,
+   "year": 2004,
+   "transmission": "",
+   "city": "As",
+   "seller": "SK",
+   "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/a7f0e2c7-d5b8-45cb-ab6f-81d9173cadcb?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": false,
+   "needs_eval": false,
+   "status": "rejete",
+   "reasons": [
+    "Golf 5 non GTI"
+   ],
+   "checks": {},
+   "warnings": [],
+   "price_ht": null,
+   "cost": null,
+   "also_on": [],
+   "dup_group": [
+    "2d:m2477012646",
+    "2d:m2481402788"
+   ],
+   "deal_pct": null
+  },
+  {
+   "uid": "2d:m2481346024",
+   "source": "2dehands",
+   "country": "BE",
+   "id": "m2481346024",
+   "model": "golf6",
+   "family": "golf",
+   "fuel": "Diesel",
+   "title": "Golf 6   1.6 TDI (149000 km)",
+   "url": "https://www.2dehands.be/v/auto-s/volkswagen/m2481346024-golf-6-1-6-tdi-149000-km",
+   "price": 5000,
+   "km": 149000,
+   "year": 2011,
+   "transmission": "Handgeschakeld",
+   "city": "Gent",
+   "seller": "Rewie",
+   "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/aa072ec4-84cb-418f-9e49-fa522b2ffedd?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": false,
+   "needs_eval": false,
+   "status": "rejete",
+   "reasons": [
+    "recherche arrêtée"
+   ],
+   "checks": {},
+   "warnings": [],
+   "price_ht": null,
+   "cost": null,
+   "deal_pct": null
+  },
+  {
+   "uid": "2d:m2481403520",
+   "source": "2dehands",
+   "country": "BE",
+   "id": "m2481403520",
+   "model": "golf6",
+   "family": "golf",
+   "fuel": "Benzine",
+   "title": "Vw Golf 6 Match || 1.2 TSi || airco carplay || 152Dkm 2012",
+   "url": "https://www.2dehands.be/v/auto-s/volkswagen/m2481403520-vw-golf-6-match-1-2-tsi-airco-carplay-152dkm-2012",
+   "price": 5950,
+   "km": 152000,
+   "year": 2012,
+   "transmission": "Handgeschakeld",
+   "city": "Kruibeke",
+   "seller": "DR CAR SOLUTION",
+   "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/6a00d84d-0f69-441f-a507-6c20928821bb?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": false,
+   "needs_eval": false,
+   "status": "rejete",
+   "reasons": [
+    "recherche arrêtée"
+   ],
+   "checks": {},
+   "warnings": [],
+   "price_ht": null,
+   "cost": null,
+   "also_on": [],
+   "dup_group": [
+    "2d:m2481051953",
+    "2d:m2481403520"
+   ],
+   "deal_pct": null
+  },
+  {
+   "uid": "2d:m2481394207",
+   "source": "2dehands",
+   "country": "BE",
+   "id": "m2481394207",
+   "model": "golf5",
+   "family": "golf",
+   "fuel": "Diesel",
+   "title": "Volkswagen golf 5",
+   "url": "https://www.2dehands.be/v/auto-s/volkswagen/m2481394207-volkswagen-golf-5",
+   "price": 4500,
+   "km": 168000,
+   "year": 2005,
+   "transmission": "Handgeschakeld",
+   "city": "Braine-Le-Chateau",
+   "seller": "Flo",
+   "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/2c682123-b495-4121-be3d-34625587f70e?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": false,
+   "needs_eval": false,
+   "status": "rejete",
+   "reasons": [
+    "Golf 5 non GTI"
+   ],
+   "checks": {},
+   "warnings": [],
+   "price_ht": null,
+   "cost": null,
+   "also_on": [],
+   "dup_group": [
+    "2d:m2454904496",
+    "2d:m2460718635",
+    "2d:m2481394207"
+   ],
+   "deal_pct": null
+  },
+  {
+   "uid": "2d:m2481391133",
+   "source": "2dehands",
+   "country": "BE",
+   "id": "m2481391133",
+   "model": "golf6",
+   "family": "golf",
+   "fuel": "Diesel",
+   "title": "vw golf 6 cabrıo bj 2012 (aırco) blanco gekeurd",
+   "url": "https://www.2dehands.be/v/auto-s/volkswagen/m2481391133-vw-golf-6-cabrio-bj-2012-airco-blanco-gekeurd",
+   "price": 5500,
+   "km": 200000,
+   "year": 2012,
+   "transmission": "",
+   "city": "Heusden",
+   "seller": "gkn",
+   "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/12c0a736-34e4-49d6-9dc8-df4350815414?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": false,
+   "needs_eval": false,
+   "status": "rejete",
+   "reasons": [
+    "recherche arrêtée"
+   ],
+   "checks": {},
+   "warnings": [],
+   "price_ht": null,
+   "cost": null,
+   "also_on": [],
+   "dup_group": [
+    "2d:m2481220697",
+    "2d:m2481391133"
+   ],
+   "deal_pct": null
+  },
+  {
+   "uid": "2d:m2481389445",
+   "source": "2dehands",
+   "country": "BE",
+   "id": "m2481389445",
+   "model": "golf5",
+   "family": "golf",
+   "fuel": "Benzine",
+   "title": "Volkswagen Golf Plus 1.6 FSI AUTOMAAT-AIRCO-CRUISE-GEKEURD!",
+   "url": "https://www.2dehands.be/v/auto-s/volkswagen/m2481389445-volkswagen-golf-plus-1-6-fsi-automaat-airco-cruise-gekeurd",
+   "price": 5250,
+   "km": 93000,
+   "year": 2005,
+   "transmission": "Automaat",
+   "city": "Kapellen",
+   "seller": "Low Budget Cars Kapellen",
+   "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/444443c7-5e1c-4ab8-b29b-69236fdcd3a4?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": false,
+   "needs_eval": false,
+   "status": "rejete",
+   "reasons": [
+    "Golf 5 non GTI"
+   ],
+   "checks": {},
+   "warnings": [],
+   "price_ht": null,
+   "cost": null,
+   "also_on": [],
+   "dup_group": [
+    "2d:m2480987192",
+    "2d:m2481389445"
+   ],
+   "deal_pct": null
+  },
+  {
+   "uid": "2d:m2481387516",
+   "source": "2dehands",
+   "country": "BE",
+   "id": "m2481387516",
+   "model": "golf6",
+   "family": "golf",
+   "fuel": "Benzine",
+   "title": "Volkswagen golf 6 1.4 benzine euro5",
+   "url": "https://www.2dehands.be/v/auto-s/volkswagen/m2481387516-volkswagen-golf-6-1-4-benzine-euro5",
+   "price": 2850,
+   "km": 199000,
+   "year": 2010,
+   "transmission": "Handgeschakeld",
+   "city": "Deurne",
+   "seller": "Merc",
+   "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/f08fa22e-5abd-49b4-8e5a-337fa49575bd?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": false,
+   "needs_eval": false,
+   "status": "rejete",
+   "reasons": [
+    "recherche arrêtée"
+   ],
+   "checks": {},
+   "warnings": [],
+   "price_ht": null,
+   "cost": null,
+   "deal_pct": null
+  },
+  {
+   "uid": "2d:m2481385831",
+   "source": "2dehands",
+   "country": "BE",
+   "id": "m2481385831",
+   "model": "golf6",
+   "family": "golf",
+   "fuel": "Benzine",
+   "title": "VW Golf VI 1.4-16V Trendline EURO5!-AIRCO!-GEKEURD VR.VRKP!",
+   "url": "https://www.2dehands.be/v/auto-s/volkswagen/m2481385831-vw-golf-vi-1-4-16v-trendline-euro5-airco-gekeurd-vr-vrkp",
+   "price": 4750,
+   "km": 164000,
+   "year": 2008,
+   "transmission": "Handgeschakeld",
+   "city": "Kapellen",
+   "seller": "Low Budget Cars Kapellen",
+   "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/8500e581-dea9-4718-8109-2c259183e01b?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": false,
+   "needs_eval": false,
+   "status": "rejete",
+   "reasons": [
+    "recherche arrêtée"
+   ],
+   "checks": {},
+   "warnings": [],
+   "price_ht": null,
+   "cost": null,
+   "also_on": [],
+   "dup_group": [
+    "2d:m2480984500",
+    "2d:m2481385831"
+   ],
+   "deal_pct": null
+  },
+  {
+   "uid": "2d:m2481383039",
+   "source": "2dehands",
+   "country": "BE",
+   "id": "m2481383039",
+   "model": "golf5",
+   "family": "golf",
+   "fuel": "Benzine",
+   "title": "Volkswagen golf plus (1.4 benzine) te koop!",
+   "url": "https://www.2dehands.be/v/auto-s/volkswagen/m2481383039-volkswagen-golf-plus-1-4-benzine-te-koop",
+   "price": 2500,
+   "km": 191000,
+   "year": 2007,
+   "transmission": "Handgeschakeld",
+   "city": "Boom",
+   "seller": "Autoventa",
+   "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/5d508cf7-a9c4-427d-a6d9-be4e9329f169?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": false,
+   "needs_eval": false,
+   "status": "rejete",
+   "reasons": [
+    "Golf 5 non GTI"
+   ],
+   "checks": {},
+   "warnings": [],
+   "price_ht": null,
+   "cost": null,
+   "deal_pct": null
+  },
+  {
+   "uid": "2d:m2481317313",
+   "source": "2dehands",
+   "country": "BE",
+   "id": "m2481317313",
+   "model": "golf6",
+   "family": "golf",
+   "fuel": "Benzine",
+   "title": "Golf 6 • 1.4 tsi • Handgeschakeld • Benzine",
+   "url": "https://www.2dehands.be/v/auto-s/volkswagen/m2481317313-golf-6-1-4-tsi-handgeschakeld-benzine",
+   "price": 6490,
+   "km": 133000,
+   "year": 2010,
+   "transmission": "Handgeschakeld",
+   "city": "Sint-Pieters-Leeuw",
+   "seller": "BB Automobile",
+   "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/69209790-7da4-4a41-8d29-f2726457261f?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": false,
+   "needs_eval": false,
+   "status": "rejete",
+   "reasons": [
+    "recherche arrêtée"
+   ],
+   "checks": {},
+   "warnings": [],
+   "price_ht": null,
+   "cost": null,
+   "deal_pct": null
+  },
+  {
+   "uid": "2d:m2481309903",
+   "source": "2dehands",
+   "country": "BE",
+   "id": "m2481309903",
+   "model": "golf6",
+   "family": "golf",
+   "fuel": "Benzine",
+   "title": "Golf 6 • 1.2 tsi • Handgeschakeld • Benzine",
+   "url": "https://www.2dehands.be/v/auto-s/volkswagen/m2481309903-golf-6-1-2-tsi-handgeschakeld-benzine",
+   "price": 5990,
+   "km": 153000,
+   "year": 2011,
+   "transmission": "Handgeschakeld",
+   "city": "Sint-Pieters-Leeuw",
+   "seller": "BB Automobile",
+   "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/98100833-dc6b-4c05-9b44-4b13dca9f19a?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": false,
+   "needs_eval": false,
+   "status": "rejete",
+   "reasons": [
+    "recherche arrêtée"
+   ],
+   "checks": {},
+   "warnings": [],
+   "price_ht": null,
+   "cost": null,
+   "deal_pct": null
+  },
+  {
+   "uid": "2d:m2481303002",
+   "source": "2dehands",
+   "country": "BE",
+   "id": "m2481303002",
+   "model": "golf5",
+   "family": "golf",
+   "fuel": "Benzine",
+   "title": "Volkswagen Golf Plus 1.6FSi",
+   "url": "https://www.2dehands.be/v/auto-s/volkswagen/m2481303002-volkswagen-golf-plus-1-6fsi",
+   "price": 3250,
+   "km": 170000,
+   "year": 2006,
+   "transmission": "Handgeschakeld",
+   "city": "Turnhout",
+   "seller": "WielWonder",
+   "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/a73a70b4-71a1-4e42-84d5-f391546317d1?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": false,
+   "needs_eval": false,
+   "status": "rejete",
+   "reasons": [
+    "Golf 5 non GTI"
+   ],
+   "checks": {},
+   "warnings": [],
+   "price_ht": null,
+   "cost": null,
+   "deal_pct": null
+  },
+  {
+   "uid": "2d:m2481298895",
+   "source": "2dehands",
+   "country": "BE",
+   "id": "m2481298895",
+   "model": "golf5",
+   "family": "golf",
+   "fuel": "Benzine",
+   "title": "Vw Golf plus 1.6 benzine 2005 139000 km",
+   "url": "https://www.2dehands.be/v/auto-s/volkswagen/m2481298895-vw-golf-plus-1-6-benzine-2005-139000-km",
+   "price": 3250,
+   "km": 139000,
+   "year": 2005,
+   "transmission": "Handgeschakeld",
+   "city": "Aartselaar",
+   "seller": "Sani-cars",
+   "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/8044e7a8-ff38-435d-ae35-0fc9e3a404ee?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": false,
+   "needs_eval": false,
+   "status": "rejete",
+   "reasons": [
+    "Golf 5 non GTI"
+   ],
+   "checks": {},
+   "warnings": [],
+   "price_ht": null,
+   "cost": null,
+   "deal_pct": null
+  },
+  {
+   "uid": "2d:m2481298644",
+   "source": "2dehands",
+   "country": "BE",
+   "id": "m2481298644",
+   "model": null,
+   "family": "golf",
+   "fuel": "Benzine",
+   "title": "Volkswagen GolfPlus 1.4 Benzine Bj 2006 161000 km Goedestaat",
+   "url": "https://www.2dehands.be/v/auto-s/volkswagen/m2481298644-volkswagen-golfplus-1-4-benzine-bj-2006-161000-km-goedestaat",
+   "price": 2950,
+   "km": 161000,
+   "year": 2006,
+   "transmission": "Handgeschakeld",
+   "city": "Aartselaar",
+   "seller": "Sani-cars",
+   "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/6e27df1c-48fa-479d-8abd-bbe87574958a?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": false,
+   "needs_eval": false,
+   "status": "rejete",
+   "reasons": [
+    "modèle"
+   ],
+   "checks": {},
+   "warnings": [],
+   "price_ht": null,
+   "cost": null,
+   "deal_pct": null
+  },
+  {
+   "uid": "2d:m2481298571",
+   "source": "2dehands",
+   "country": "BE",
+   "id": "m2481298571",
+   "model": "golf6",
+   "family": "golf",
+   "fuel": "Benzine",
+   "title": "Volkswagen Golf 6 1.4 benzine in 2009 123000 km goede staat",
+   "url": "https://www.2dehands.be/v/auto-s/volkswagen/m2481298571-volkswagen-golf-6-1-4-benzine-in-2009-123000-km-goede-staat",
+   "price": 5650,
+   "km": 123000,
+   "year": 2009,
+   "transmission": "Handgeschakeld",
+   "city": "Aartselaar",
+   "seller": "Sani-cars",
+   "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/1d19358b-a2bc-4347-9efd-65d2365d6d66?rule=ecg_mp_eps$_82.jpg",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": false,
+   "needs_eval": false,
+   "status": "rejete",
+   "reasons": [
+    "recherche arrêtée"
+   ],
+   "checks": {},
+   "warnings": [],
+   "price_ht": null,
+   "cost": null,
+   "deal_pct": null
+  },
+  {
+   "uid": "asbe:e112d7de-0887-4f01-8736-16b626a0f919",
+   "source": "AutoScout24.be",
+   "country": "BE",
+   "id": "e112d7de-0887-4f01-8736-16b626a0f919",
+   "model": "golf6",
+   "family": "golf",
+   "fuel": "Benzine",
+   "title": "Volkswagen Golf 1.4 TSI Highline DSG⁸",
+   "url": "https://www.autoscout24.be/nl/aanbod/volkswagen-golf-1-4-tsi-highline-dsg-benzine-cat_ma74mo2084-e112d7de-0887-4f01-8736-16b626a0f919",
+   "price": 28000,
+   "km": 24758,
+   "year": 2012,
+   "first_reg": "03-2012",
+   "transmission": "Automatisch",
+   "city": "Tournai",
+   "seller": null,
+   "image": "https://prod.pictures.autoscout24.net/listing-images/e112d7de-0887-4f01-8736-16b626a0f919_68640a15-d797-4aad-a0e0-5a05962c8fb6.jpg/250x188.webp",
+   "first_seen": "2026-12-27T18:45:38+00:00",
+   "last_seen": "2026-12-27T18:45:38+00:00",
+   "detail_done": false,
+   "needs_eval": false,
+   "status": "rejete",
+   "reasons": [
+    "recherche arrêtée"
    ],
    "checks": {},
    "warnings": [],
