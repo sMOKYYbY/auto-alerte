@@ -914,6 +914,19 @@ def _send(name, fn):
     return False
 
 
+def greenapi_state():
+    """État du compte WhatsApp lié à Green-API : 'authorized' si les messages partent vraiment."""
+    E = os.environ.get
+    if not (E("GREENAPI_ID") and E("GREENAPI_TOKEN")):
+        return None
+    base = (E("GREENAPI_URL") or "https://api.greenapi.com").rstrip("/")
+    try:
+        r = requests.get(f"{base}/waInstance{E('GREENAPI_ID')}/getStateInstance/{E('GREENAPI_TOKEN')}", timeout=20)
+        return (r.json() or {}).get("stateInstance") if r.status_code == 200 else f"HTTP {r.status_code}"
+    except (requests.RequestException, ValueError) as e:
+        return f"erreur {type(e).__name__}"
+
+
 def whatsapp(text, dry=False):
     """Envoie sur chaque canal configuré (secrets GitHub) : Green-API, CallMeBot, Telegram."""
     E = os.environ.get
@@ -997,7 +1010,8 @@ def export(db, state):
         d = {k: v for k, v in c.items() if k not in ("text",)}
         public.append(d)
     save(DOCS / "listings.json", {"updated": NOW_ISO, "config": {k: v for k, v in CONFIG.items() if not k.startswith("_")},
-                                  "sources": state.get("source_status", {}), "listings": public})
+                                  "sources": state.get("source_status", {}),
+                                  "whatsapp": state.get("whatsapp_state"), "listings": public})
     with open(DOCS / "listings.csv", "w", newline="", encoding="utf-8-sig", errors="replace") as f:
         w = csv.writer(f, delimiter=";")
         w.writerow(CSV_COLS)
@@ -1245,6 +1259,11 @@ def main():
             # disparaît et une réévaluation plus tard — baisse de prix — écarterait l'annonce à tort)
             t = c.get("text") or ""
             c["text"] = t if len(t) <= 5000 else t[:5000] + " … " + key_snippets(t[5000:], 3000)
+    wa = greenapi_state()
+    if wa is not None:
+        if wa != "authorized":
+            log(f"  ⚠️ WhatsApp NON CONNECTÉ (Green-API : {wa}) : les alertes ne partent pas. Rescanner le QR code.")
+        state["whatsapp_state"] = wa
     state["last_run"] = NOW_ISO
     save(DATA / "db.json", db)
     save(DATA / "state.json", state)

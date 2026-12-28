@@ -272,6 +272,7 @@ fetch('listings.json?' + Date.now()).then(r => r.json()).then(j => {
   const live = DATA.filter(c => !c.gone);
   const ok = live.filter(c => c.status === 'match').length, chk = live.filter(c => c.status === 'a_verifier').length;
   $('#scan').innerHTML = `Dernier scan ${ago(j.updated)}. <b>${ok}</b> voiture${ok > 1 ? 's cochent' : ' coche'} tout, <b>${chk}</b> à vérifier, sur ${n(live.length)} annonces lues aux Pays-Bas et en Belgique.`;
+  if (j.whatsapp && j.whatsapp !== 'authorized') $('#scan').innerHTML += ` <span style="color:var(--be)"><b>⚠️ WhatsApp déconnecté : les alertes ne partent plus.</b> Rescanne le QR code sur console.green-api.com.</span>`;
   $('#sources').innerHTML = Object.entries(j.sources || {}).map(([k, v]) =>
     `<span class="src ${v.ok ? '' : 'down'}" title="${v.ok ? 'Répond' : 'Ne répond plus'}"><i></i>${esc(k)}${v.ok ? '' : ' ne répond plus'}</span>`).join('');
   const models = CONF.models || {};
