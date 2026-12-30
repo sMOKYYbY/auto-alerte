@@ -411,7 +411,7 @@ def with_real_config(fn):
 
 @with_real_config
 def test_real_config_only_gti_searched():
-    assert set(scan.active_models()) == {"golf6gti", "golf5gti"}
+    assert set(scan.active_models()) == {"golf6gti", "golf5gti", "golf6"}
     assert scan.active_families() == ["golf"]
     assert scan.search_budget_incl("golf") is None          # budget illimité
     assert scan.family_years("golf") == (2004, 2013)
@@ -427,8 +427,8 @@ def test_real_config_golf6_gti_rules():
     assert big["status"] == "match"                                                    # pas de plafond de prix
     assert scan.evaluate(base(title="Volkswagen Golf 2.0 GTI", year=2011, price=8000,
                               transmission="Handgeschakeld", text="Marge"))["status"] == "rejete"
-    assert scan.evaluate(base(title="Volkswagen Golf 1.4 TSI Highline DSG schuifdak", year=2011,
-                              text="Marge"))["reasons"] == ["recherche arrêtée"]
+    g6 = scan.evaluate(base(title="Volkswagen Golf 1.4 TSI Highline DSG schuifdak", year=2011, text="Marge"))
+    assert g6["model"] == "golf6" and g6["status"] == "match"                          # Golf 6 hors GTI cherchée aussi
     assert scan.evaluate(base(family="polo", title="Volkswagen Polo 1.0 TSI DSG", year=2019,
                               text="Marge"))["reasons"] == ["recherche arrêtée"]
     c5 = scan.evaluate(base(title="Volkswagen Golf 2.0 TFSI GTI DSG schuifdak", year=2007, price=7500, text="Marge"))
