@@ -9,6 +9,7 @@ des annonces et t'envoie un **WhatsApp** à chaque nouvelle annonce qui colle à
 |---|---|---|---|---|---|---|
 | Golf 6 GTI | 2009–2013 | 200 000 | illimité | DSG | obligatoire | 5 portes, pas blanche |
 | Golf 5 GTI | 2004–2009 | 200 000 | illimité | DSG | obligatoire | 5 portes, pas blanche |
+| Golf 6 essence (hors GTI) | 2009–2013 | 200 000 | illimité | automatique | obligatoire | 5 portes, pas blanche |
 
 Portes et couleur : l'annonce n'est écartée que si elle indique 3 portes ou blanc ; si rien n'est indiqué, elle reste (« portes ? »).
 

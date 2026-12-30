@@ -30,6 +30,20 @@
       "exclude_colors": [
         "blanc"
       ]
+    },
+    "golf6": {
+      "years": [
+        2009,
+        2013
+      ],
+      "max_km": 200000,
+      "budget": null,
+      "vat_required": false,
+      "roof_required": true,
+      "min_doors": 5,
+      "exclude_colors": [
+        "blanc"
+      ]
     }
   },
   "_models_aide": "Seuls les modèles listés ici sont recherchés. Modèles possibles : golf6gti, golf5gti, golf6, golf7, gti7, a3, polo6. budget = coût max (null = illimité) (HT si TVA récupérable, sinon prix affiché) ; vat_required true = TVA récupérable obligatoire ; roof_required false = toit ouvrant pas obligatoire",
