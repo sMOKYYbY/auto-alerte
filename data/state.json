@@ -2,26 +2,26 @@
  "source_status": {
   "Marktplaats": {
    "fails": 0,
-   "last_count": 982,
-   "last_run": "2027-01-01T18:47:06+00:00",
+   "last_count": 90,
+   "last_run": "2027-01-02T00:14:35+00:00",
    "ok": true
   },
   "AutoScout24": {
    "fails": 0,
-   "last_count": 273,
-   "last_run": "2027-01-01T18:47:06+00:00",
+   "last_count": 60,
+   "last_run": "2027-01-02T00:14:35+00:00",
    "ok": true
   },
   "2dehands": {
    "fails": 0,
-   "last_count": 498,
-   "last_run": "2027-01-01T18:47:06+00:00",
+   "last_count": 90,
+   "last_run": "2027-01-02T00:14:35+00:00",
    "ok": true
   },
   "AutoScout24.be": {
    "fails": 0,
-   "last_count": 64,
-   "last_run": "2027-01-01T18:47:06+00:00",
+   "last_count": 60,
+   "last_run": "2027-01-02T00:14:35+00:00",
    "ok": true
   }
  },
@@ -80,6 +80,7 @@
   "as:17908df5-ea6a-45e4-b469-a5f7f0de2dbd",
   "as:1a32ea8a-3f1d-47f1-aa97-5a6f3b630e67",
   "as:1f02a4db-9ad8-4e86-afb5-de24dc6d975c",
+  "as:2342a6b2-d5c2-444b-9010-21a4fb2260e3",
   "as:29bfd204-8f12-4093-a4ce-53c5b0b15ffe",
   "as:2ff91322-4251-4ea4-9348-174a2c527d9a",
   "as:30a11c3e-c87b-4b3e-8782-0e28902c62ff",
@@ -221,7 +222,7 @@
   "mp:m2482145710",
   "mp:m2482192881"
  ],
- "last_run": "2027-01-01T18:47:06+00:00",
+ "last_run": "2027-01-02T00:14:35+00:00",
  "sources_bootstrapped": [
   "Marktplaats",
   "AutoScout24",
